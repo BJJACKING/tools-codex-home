@@ -1,0 +1,2027 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/opatpg",
+    "id": "opatpg",
+    "slide": 3,
+    "layoutId": "731f0c31-8cf1-4569-a1cd-0ecf88bd6e39",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "25acd4c0-cfa9-4606-a955-4ddadf1ca41d",
+    "masterLayoutName": "Master",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "+mn-lt"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "731f0c31-8cf1-4569-a1cd-0ecf88bd6e39",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "25acd4c0-cfa9-4606-a955-4ddadf1ca41d",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "25acd4c0-cfa9-4606-a955-4ddadf1ca41d",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/7mp0bi9s",
+      "id": "1",
+      "name": "light-root",
+      "bbox": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0"
+      },
+      "geometry": "rect",
+      "fillColor": "#F6F3ED"
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/w7mp0bi9",
+      "id": "2",
+      "name": "headline-Where GPT-5.5 is supposed to be stronger",
+      "bbox": [
+        88,
+        68,
+        858,
+        140
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.0.0"
+      },
+      "geometry": "rect",
+      "text": "Where GPT-5.5 is supposed to be stronger",
+      "textPreview": "Where GPT-5.5 is supposed to be stronger",
+      "resolvedFontSize": 58,
+      "resolvedTextStyle": {
+        "fontSize": 58,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Where GPT-5.5 is supposed to"
+          },
+          {
+            "index": 2,
+            "text": "be stronger"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Where GPT-5.5 is supposed to be stronger",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Where GPT-5.5 is supposed to be stronger",
+              "fontSize": 58,
+              "color": "#111318",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/psfil0rq",
+      "id": "3",
+      "name": "subtitle-Where GPT-5.5 is supposed to be stronger",
+      "bbox": [
+        88,
+        224,
+        1142,
+        30
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.0.1"
+      },
+      "geometry": "rect",
+      "text": "The article spreads the story across four domains and supports each one with concrete examples or evals.",
+      "textPreview": "The article spreads the story across four domains and supports each one with concrete examples or evals.",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "The article spreads the story across four domains and supports each one with concrete examples or"
+          },
+          {
+            "index": 2,
+            "text": "evals."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "The article spreads the story across four domains and supports each one with concrete examples or evals.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "The article spreads the story across four domains and supports each one with concrete examples or evals.",
+              "fontSize": 24,
+              "color": "#111318"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/epkzupwb",
+      "id": "4",
+      "name": "capability-kicker",
+      "bbox": [
+        974,
+        68,
+        858,
+        184
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.1"
+      },
+      "geometry": "rect",
+      "text": "Concrete examples from the release",
+      "textPreview": "Concrete examples from the release",
+      "resolvedFontSize": 22,
+      "resolvedTextStyle": {
+        "fontSize": 22,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Concrete examples from the release"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Concrete examples from the release",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Concrete examples from the release",
+              "fontSize": 22,
+              "color": "#7ED7F7",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/7adsji5s",
+      "id": "5",
+      "name": "matrix-Agentic coding",
+      "bbox": [
+        88,
+        274,
+        858,
+        340.4
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.2"
+      },
+      "geometry": "rect",
+      "fillColor": "#D9F5FF"
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/wval87ed",
+      "id": "6",
+      "name": "matrix-title-Agentic coding",
+      "bbox": [
+        112,
+        298,
+        810,
+        28
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.2.0.0"
+      },
+      "geometry": "rect",
+      "text": "Agentic coding",
+      "textPreview": "Agentic coding",
+      "resolvedFontSize": 22,
+      "resolvedTextStyle": {
+        "fontSize": 22,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Agentic coding"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Agentic coding",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Agentic coding",
+              "fontSize": 22,
+              "color": "#111318",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/pg3ex0nu",
+      "id": "7",
+      "name": "matrix-body-Agentic coding",
+      "bbox": [
+        112,
+        334,
+        810,
+        44
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.2.0.1"
+      },
+      "geometry": "rect",
+      "text": "Terminal-Bench 2.0: 82.7%. SWE-Bench Pro: 58.6%. The article emphasizes implementation, refactors, debugging, testing, validation, and longer-horizon engineering autonomy.",
+      "textPreview": "Terminal-Bench 2.0: 82.7%. SWE-Bench Pro: 58.6%. The article emphasizes implementation, refactors, debugging, testing, validation, and lo...",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "fontSize": 18,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Terminal-Bench 2.0: 82.7%. SWE-Bench Pro: 58.6%. The article emphasizes implementation,"
+          },
+          {
+            "index": 2,
+            "text": "refactors, debugging, testing, validation, and longer-horizon engineering autonomy."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Terminal-Bench 2.0: 82.7%. SWE-Bench Pro: 58.6%. The article emphasizes implementation, refactors, debugging, testing, validation, and longer-horizon engineering autonomy.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Terminal-Bench 2.0: 82.7%. SWE-Bench Pro: 58.6%. The article emphasizes implementation, refactors, debugging, testing, validation, and longer-horizon engineering autonomy.",
+              "fontSize": 18,
+              "color": "#111318"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/eloj2t83",
+      "id": "8",
+      "name": "matrix-Knowledge work",
+      "bbox": [
+        974,
+        274,
+        858,
+        340.4
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.3"
+      },
+      "geometry": "rect",
+      "fillColor": "#FFE2D8"
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/36hcrmhk",
+      "id": "9",
+      "name": "matrix-title-Knowledge work",
+      "bbox": [
+        998,
+        298,
+        810,
+        28
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.3.0.0"
+      },
+      "geometry": "rect",
+      "text": "Knowledge work",
+      "textPreview": "Knowledge work",
+      "resolvedFontSize": 22,
+      "resolvedTextStyle": {
+        "fontSize": 22,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Knowledge work"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Knowledge work",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Knowledge work",
+              "fontSize": 22,
+              "color": "#111318",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/fil0rqd4",
+      "id": "10",
+      "name": "matrix-body-Knowledge work",
+      "bbox": [
+        998,
+        334,
+        810,
+        44
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.3.0.1"
+      },
+      "geometry": "rect",
+      "text": "OpenAI says GPT-5.5 is better at producing documents, spreadsheets, and slide presentations. More than 85% of OpenAI reportedly uses Codex every week across functions.",
+      "textPreview": "OpenAI says GPT-5.5 is better at producing documents, spreadsheets, and slide presentations. More than 85% of OpenAI reportedly uses Code...",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "fontSize": 18,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "OpenAI says GPT-5.5 is better at producing documents, spreadsheets, and slide presentations."
+          },
+          {
+            "index": 2,
+            "text": "More than 85% of OpenAI reportedly uses Codex every week across functions."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "OpenAI says GPT-5.5 is better at producing documents, spreadsheets, and slide presentations. More than 85% of OpenAI reportedly uses Codex every week across functions.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "OpenAI says GPT-5.5 is better at producing documents, spreadsheets, and slide presentations. More than 85% of OpenAI reportedly uses Codex every week across functions.",
+              "fontSize": 18,
+              "color": "#111318"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/qxs72x4n",
+      "id": "11",
+      "name": "matrix-Computer use and tools",
+      "bbox": [
+        88,
+        636.4,
+        858,
+        340.4
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.4"
+      },
+      "geometry": "rect",
+      "fillColor": "#EDF9D5"
+    },
+    {
+      "order": 12,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/xobm58z2",
+      "id": "12",
+      "name": "matrix-title-Computer use and tools",
+      "bbox": [
+        112,
+        660,
+        810,
+        28
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.4.0.0"
+      },
+      "geometry": "rect",
+      "text": "Computer use and tools",
+      "textPreview": "Computer use and tools",
+      "resolvedFontSize": 22,
+      "resolvedTextStyle": {
+        "fontSize": 22,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Computer use and tools"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Computer use and tools",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Computer use and tools",
+              "fontSize": 22,
+              "color": "#111318",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/83itgfml",
+      "id": "13",
+      "name": "matrix-body-Computer use and tools",
+      "bbox": [
+        112,
+        696,
+        810,
+        44
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.4.0.1"
+      },
+      "geometry": "rect",
+      "text": "The release highlights screen understanding, clicking, typing, interface navigation, and moving across tools. OSWorld-Verified reaches 78.7%.",
+      "textPreview": "The release highlights screen understanding, clicking, typing, interface navigation, and moving across tools. OSWorld-Verified reaches 78...",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "fontSize": 18,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "The release highlights screen understanding, clicking, typing, interface navigation, and moving"
+          },
+          {
+            "index": 2,
+            "text": "across tools. OSWorld-Verified reaches 78.7%."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "The release highlights screen understanding, clicking, typing, interface navigation, and moving across tools. OSWorld-Verified reaches 78.7%.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "The release highlights screen understanding, clicking, typing, interface navigation, and moving across tools. OSWorld-Verified reaches 78.7%.",
+              "fontSize": 18,
+              "color": "#111318"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/fu18jqh0",
+      "id": "14",
+      "name": "matrix-Scientific research",
+      "bbox": [
+        974,
+        636.4,
+        858,
+        340.4
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.5"
+      },
+      "geometry": "rect",
+      "fillColor": "#FFF0CB"
+    },
+    {
+      "order": 15,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/m94fu18j",
+      "id": "15",
+      "name": "matrix-title-Scientific research",
+      "bbox": [
+        998,
+        660,
+        810,
+        28
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.5.0.0"
+      },
+      "geometry": "rect",
+      "text": "Scientific research",
+      "textPreview": "Scientific research",
+      "resolvedFontSize": 22,
+      "resolvedTextStyle": {
+        "fontSize": 22,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Scientific research"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Scientific research",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Scientific research",
+              "fontSize": 22,
+              "color": "#111318",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/x0nuxc3y",
+      "id": "16",
+      "name": "matrix-body-Scientific research",
+      "bbox": [
+        998,
+        696,
+        810,
+        44
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.5.0.1"
+      },
+      "geometry": "rect",
+      "text": "Examples include analyzing a 62-sample, 28,000-gene dataset and building an algebraic-geometry app from one prompt in 11 minutes.",
+      "textPreview": "Examples include analyzing a 62-sample, 28,000-gene dataset and building an algebraic-geometry app from one prompt in 11 minutes.",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "fontSize": 18,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Examples include analyzing a 62-sample, 28,000-gene dataset and building an algebraic-geometry"
+          },
+          {
+            "index": 2,
+            "text": "app from one prompt in 11 minutes."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Examples include analyzing a 62-sample, 28,000-gene dataset and building an algebraic-geometry app from one prompt in 11 minutes.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Examples include analyzing a 62-sample, 28,000-gene dataset and building an algebraic-geometry app from one prompt in 11 minutes.",
+              "fontSize": 18,
+              "color": "#111318"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/4fu18jqh",
+      "id": "17",
+      "name": "source-Sources: article sec",
+      "bbox": [
+        88,
+        998,
+        858,
+        14
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.6"
+      },
+      "geometry": "rect",
+      "text": "Sources: article sections on Model capabilities, Knowledge work, and Scientific research; lines 230-243 and 249-268.",
+      "textPreview": "Sources: article sections on Model capabilities, Knowledge work, and Scientific research; lines 230-243 and 249-268.",
+      "resolvedFontSize": 11,
+      "resolvedTextStyle": {
+        "fontSize": 11,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Sources: article sections on Model capabilities, Knowledge work, and Scientific research; lines 230-243 and 249-268."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Sources: article sections on Model capabilities, Knowledge work, and Scientific research; lines 230-243 and 249-268.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Sources: article sections on Model capabilities, Knowledge work, and Scientific research; lines 230-243 and 249-268.",
+              "fontSize": 11,
+              "color": "#5E6675"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "composeRuns": [
+    {
+      "index": 1,
+      "frame": {
+        "left": 0,
+        "top": 0,
+        "width": 1920,
+        "height": 1080
+      },
+      "baseUnit": 8,
+      "root": {
+        "path": "0",
+        "kind": "panel",
+        "name": "light-root",
+        "requestedSize": {
+          "width": {
+            "mode": "fill",
+            "value": 1
+          },
+          "height": {
+            "mode": "fill",
+            "value": 1
+          }
+        },
+        "intrinsicSize": {
+          "width": 0,
+          "height": 0
+        },
+        "frame": {
+          "left": 0,
+          "top": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "snappedFrame": {
+          "left": 0,
+          "top": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "children": [
+          {
+            "path": "0.0",
+            "kind": "grid",
+            "name": "capability-grid",
+            "requestedSize": {
+              "width": {
+                "mode": "fill",
+                "value": 1
+              },
+              "height": {
+                "mode": "fill",
+                "value": 1
+              }
+            },
+            "intrinsicSize": {
+              "width": 204,
+              "height": 329.6
+            },
+            "frame": {
+              "left": 0,
+              "top": 0,
+              "width": 1920,
+              "height": 1080
+            },
+            "children": [
+              {
+                "path": "0.0.0",
+                "kind": "column",
+                "name": "title-Where GPT-5.5 is supposed to be stronger",
+                "requestedSize": {
+                  "width": {
+                    "mode": "fill",
+                    "value": 1
+                  },
+                  "height": {
+                    "mode": "hug"
+                  }
+                },
+                "intrinsicSize": {
+                  "width": 1142.43,
+                  "height": 114.4
+                },
+                "frame": {
+                  "left": 88,
+                  "top": 68,
+                  "width": 858,
+                  "height": 184
+                },
+                "children": [
+                  {
+                    "path": "0.0.0.0",
+                    "kind": "text",
+                    "name": "headline-Where GPT-5.5 is supposed to be stronger",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fill",
+                        "value": 1
+                      },
+                      "height": {
+                        "mode": "hug"
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 0,
+                      "height": 69.6
+                    },
+                    "frame": {
+                      "left": 88,
+                      "top": 68,
+                      "width": 858,
+                      "height": 139.2
+                    },
+                    "snappedFrame": {
+                      "left": 88,
+                      "top": 68,
+                      "width": 858,
+                      "height": 140
+                    },
+                    "children": [],
+                    "text": "Where GPT-5.5 is supposed to be stronger",
+                    "transform": "none",
+                    "element": {
+                      "aid": "sh/w7mp0bi9",
+                      "id": "2",
+                      "kind": "shape"
+                    }
+                  },
+                  {
+                    "path": "0.0.0.1",
+                    "kind": "text",
+                    "name": "subtitle-Where GPT-5.5 is supposed to be stronger",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "wrap",
+                        "max": 1320
+                      },
+                      "height": {
+                        "mode": "hug"
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 1142.43,
+                      "height": 28.8
+                    },
+                    "frame": {
+                      "left": 88,
+                      "top": 223.2,
+                      "width": 1142.43,
+                      "height": 28.8
+                    },
+                    "snappedFrame": {
+                      "left": 88,
+                      "top": 224,
+                      "width": 1142,
+                      "height": 30
+                    },
+                    "children": [],
+                    "text": "The article spreads the story across four domains and supports each one with concrete examples or evals.",
+                    "transform": "none",
+                    "element": {
+                      "aid": "sh/psfil0rq",
+                      "id": "3",
+                      "kind": "shape"
+                    }
+                  }
+                ],
+                "padding": {
+                  "top": 0,
+                  "right": 0,
+                  "bottom": 0,
+                  "left": 0
+                },
+                "gap": 16,
+                "effectiveGap": 16,
+                "justifyOffset": 0,
+                "align": "start",
+                "justify": "start",
+                "contentFrame": {
+                  "left": 88,
+                  "top": 68,
+                  "width": 858,
+                  "height": 184
+                },
+                "items": [
+                  {
+                    "path": "0.0.0.0",
+                    "frame": {
+                      "left": 88,
+                      "top": 68,
+                      "width": 858,
+                      "height": 139.2
+                    }
+                  },
+                  {
+                    "path": "0.0.0.1",
+                    "frame": {
+                      "left": 88,
+                      "top": 223.2,
+                      "width": 1142.43,
+                      "height": 28.8
+                    }
+                  }
+                ]
+              },
+              {
+                "path": "0.0.1",
+                "kind": "text",
+                "name": "capability-kicker",
+                "requestedSize": {
+                  "width": {
+                    "mode": "fill",
+                    "value": 1
+                  },
+                  "height": {
+                    "mode": "hug"
+                  }
+                },
+                "intrinsicSize": {
+                  "width": 0,
+                  "height": 26.4
+                },
+                "frame": {
+                  "left": 974,
+                  "top": 68,
+                  "width": 858,
+                  "height": 184
+                },
+                "snappedFrame": {
+                  "left": 974,
+                  "top": 68,
+                  "width": 858,
+                  "height": 184
+                },
+                "children": [],
+                "text": "Concrete examples from the release",
+                "transform": "none",
+                "element": {
+                  "aid": "sh/epkzupwb",
+                  "id": "4",
+                  "kind": "shape"
+                }
+              },
+              {
+                "path": "0.0.2",
+                "kind": "panel",
+                "name": "matrix-Agentic coding",
+                "requestedSize": {
+                  "width": {
+                    "mode": "fill",
+                    "value": 1
+                  },
+                  "height": {
+                    "mode": "fill",
+                    "value": 1
+                  }
+                },
+                "intrinsicSize": {
+                  "width": 48,
+                  "height": 48
+                },
+                "frame": {
+                  "left": 88,
+                  "top": 274,
+                  "width": 858,
+                  "height": 340.4
+                },
+                "snappedFrame": {
+                  "left": 88,
+                  "top": 274,
+                  "width": 858,
+                  "height": 340.4
+                },
+                "children": [
+                  {
+                    "path": "0.0.2.0",
+                    "kind": "column",
+                    "name": "matrix-col-Agentic coding",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fill",
+                        "value": 1
+                      },
+                      "height": {
+                        "mode": "fill",
+                        "value": 1
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 0,
+                      "height": 58
+                    },
+                    "frame": {
+                      "left": 112,
+                      "top": 298,
+                      "width": 810,
+                      "height": 292.4
+                    },
+                    "children": [
+                      {
+                        "path": "0.0.2.0.0",
+                        "kind": "text",
+                        "name": "matrix-title-Agentic coding",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "hug"
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 0,
+                          "height": 26.4
+                        },
+                        "frame": {
+                          "left": 112,
+                          "top": 298,
+                          "width": 810,
+                          "height": 26.4
+                        },
+                        "snappedFrame": {
+                          "left": 112,
+                          "top": 298,
+                          "width": 810,
+                          "height": 28
+                        },
+                        "children": [],
+                        "text": "Agentic coding",
+                        "transform": "none",
+                        "element": {
+                          "aid": "sh/wval87ed",
+                          "id": "6",
+                          "kind": "shape"
+                        }
+                      },
+                      {
+                        "path": "0.0.2.0.1",
+                        "kind": "text",
+                        "name": "matrix-body-Agentic coding",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "hug"
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 0,
+                          "height": 21.6
+                        },
+                        "frame": {
+                          "left": 112,
+                          "top": 334.4,
+                          "width": 810,
+                          "height": 43.2
+                        },
+                        "snappedFrame": {
+                          "left": 112,
+                          "top": 334,
+                          "width": 810,
+                          "height": 44
+                        },
+                        "children": [],
+                        "text": "Terminal-Bench 2.0: 82.7%. SWE-Bench Pro: 58.6%. The article emphasizes implementation, refactors, debugging, testing, validation, and longer-horizon engineering autonomy.",
+                        "transform": "none",
+                        "element": {
+                          "aid": "sh/pg3ex0nu",
+                          "id": "7",
+                          "kind": "shape"
+                        }
+                      }
+                    ],
+                    "padding": {
+                      "top": 0,
+                      "right": 0,
+                      "bottom": 0,
+                      "left": 0
+                    },
+                    "gap": 10,
+                    "effectiveGap": 10,
+                    "justifyOffset": 0,
+                    "align": "start",
+                    "justify": "start",
+                    "contentFrame": {
+                      "left": 112,
+                      "top": 298,
+                      "width": 810,
+                      "height": 292.4
+                    },
+                    "items": [
+                      {
+                        "path": "0.0.2.0.0",
+                        "frame": {
+                          "left": 112,
+                          "top": 298,
+                          "width": 810,
+                          "height": 26.4
+                        }
+                      },
+                      {
+                        "path": "0.0.2.0.1",
+                        "frame": {
+                          "left": 112,
+                          "top": 334.4,
+                          "width": 810,
+                          "height": 43.2
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "padding": {
+                  "top": 24,
+                  "right": 24,
+                  "bottom": 24,
+                  "left": 24
+                },
+                "align": "start",
+                "justify": "start",
+                "contentFrame": {
+                  "left": 112,
+                  "top": 298,
+                  "width": 810,
+                  "height": 292.4
+                },
+                "element": {
+                  "aid": "sh/7adsji5s",
+                  "id": "5",
+                  "kind": "shape"
+                }
+              },
+              {
+                "path": "0.0.3",
+                "kind": "panel",
+                "name": "matrix-Knowledge work",
+                "requestedSize": {
+                  "width": {
+                    "mode": "fill",
+                    "value": 1
+                  },
+                  "height": {
+                    "mode": "fill",
+                    "value": 1
+                  }
+                },
+                "intrinsicSize": {
+                  "width": 48,
+                  "height": 48
+                },
+                "frame": {
+                  "left": 974,
+                  "top": 274,
+                  "width": 858,
+                  "height": 340.4
+                },
+                "snappedFrame": {
+                  "left": 974,
+                  "top": 274,
+                  "width": 858,
+                  "height": 340.4
+                },
+                "children": [
+                  {
+                    "path": "0.0.3.0",
+                    "kind": "column",
+                    "name": "matrix-col-Knowledge work",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fill",
+                        "value": 1
+                      },
+                      "height": {
+                        "mode": "fill",
+                        "value": 1
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 0,
+                      "height": 58
+                    },
+                    "frame": {
+                      "left": 998,
+                      "top": 298,
+                      "width": 810,
+                      "height": 292.4
+                    },
+                    "children": [
+                      {
+                        "path": "0.0.3.0.0",
+                        "kind": "text",
+                        "name": "matrix-title-Knowledge work",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "hug"
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 0,
+                          "height": 26.4
+                        },
+                        "frame": {
+                          "left": 998,
+                          "top": 298,
+                          "width": 810,
+                          "height": 26.4
+                        },
+                        "snappedFrame": {
+                          "left": 998,
+                          "top": 298,
+                          "width": 810,
+                          "height": 28
+                        },
+                        "children": [],
+                        "text": "Knowledge work",
+                        "transform": "none",
+                        "element": {
+                          "aid": "sh/36hcrmhk",
+                          "id": "9",
+                          "kind": "shape"
+                        }
+                      },
+                      {
+                        "path": "0.0.3.0.1",
+                        "kind": "text",
+                        "name": "matrix-body-Knowledge work",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "hug"
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 0,
+                          "height": 21.6
+                        },
+                        "frame": {
+                          "left": 998,
+                          "top": 334.4,
+                          "width": 810,
+                          "height": 43.2
+                        },
+                        "snappedFrame": {
+                          "left": 998,
+                          "top": 334,
+                          "width": 810,
+                          "height": 44
+                        },
+                        "children": [],
+                        "text": "OpenAI says GPT-5.5 is better at producing documents, spreadsheets, and slide presentations. More than 85% of OpenAI reportedly uses Codex every week across functions.",
+                        "transform": "none",
+                        "element": {
+                          "aid": "sh/fil0rqd4",
+                          "id": "10",
+                          "kind": "shape"
+                        }
+                      }
+                    ],
+                    "padding": {
+                      "top": 0,
+                      "right": 0,
+                      "bottom": 0,
+                      "left": 0
+                    },
+                    "gap": 10,
+                    "effectiveGap": 10,
+                    "justifyOffset": 0,
+                    "align": "start",
+                    "justify": "start",
+                    "contentFrame": {
+                      "left": 998,
+                      "top": 298,
+                      "width": 810,
+                      "height": 292.4
+                    },
+                    "items": [
+                      {
+                        "path": "0.0.3.0.0",
+                        "frame": {
+                          "left": 998,
+                          "top": 298,
+                          "width": 810,
+                          "height": 26.4
+                        }
+                      },
+                      {
+                        "path": "0.0.3.0.1",
+                        "frame": {
+                          "left": 998,
+                          "top": 334.4,
+                          "width": 810,
+                          "height": 43.2
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "padding": {
+                  "top": 24,
+                  "right": 24,
+                  "bottom": 24,
+                  "left": 24
+                },
+                "align": "start",
+                "justify": "start",
+                "contentFrame": {
+                  "left": 998,
+                  "top": 298,
+                  "width": 810,
+                  "height": 292.4
+                },
+                "element": {
+                  "aid": "sh/eloj2t83",
+                  "id": "8",
+                  "kind": "shape"
+                }
+              },
+              {
+                "path": "0.0.4",
+                "kind": "panel",
+                "name": "matrix-Computer use and tools",
+                "requestedSize": {
+                  "width": {
+                    "mode": "fill",
+                    "value": 1
+                  },
+                  "height": {
+                    "mode": "fill",
+                    "value": 1
+                  }
+                },
+                "intrinsicSize": {
+                  "width": 48,
+                  "height": 48
+                },
+                "frame": {
+                  "left": 88,
+                  "top": 636.4,
+                  "width": 858,
+                  "height": 340.4
+                },
+                "snappedFrame": {
+                  "left": 88,
+                  "top": 636.4,
+                  "width": 858,
+                  "height": 340.4
+                },
+                "children": [
+                  {
+                    "path": "0.0.4.0",
+                    "kind": "column",
+                    "name": "matrix-col-Computer use and tools",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fill",
+                        "value": 1
+                      },
+                      "height": {
+                        "mode": "fill",
+                        "value": 1
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 0,
+                      "height": 58
+                    },
+                    "frame": {
+                      "left": 112,
+                      "top": 660.4,
+                      "width": 810,
+                      "height": 292.4
+                    },
+                    "children": [
+                      {
+                        "path": "0.0.4.0.0",
+                        "kind": "text",
+                        "name": "matrix-title-Computer use and tools",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "hug"
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 0,
+                          "height": 26.4
+                        },
+                        "frame": {
+                          "left": 112,
+                          "top": 660.4,
+                          "width": 810,
+                          "height": 26.4
+                        },
+                        "snappedFrame": {
+                          "left": 112,
+                          "top": 660,
+                          "width": 810,
+                          "height": 28
+                        },
+                        "children": [],
+                        "text": "Computer use and tools",
+                        "transform": "none",
+                        "element": {
+                          "aid": "sh/xobm58z2",
+                          "id": "12",
+                          "kind": "shape"
+                        }
+                      },
+                      {
+                        "path": "0.0.4.0.1",
+                        "kind": "text",
+                        "name": "matrix-body-Computer use and tools",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "hug"
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 0,
+                          "height": 21.6
+                        },
+                        "frame": {
+                          "left": 112,
+                          "top": 696.8,
+                          "width": 810,
+                          "height": 43.2
+                        },
+                        "snappedFrame": {
+                          "left": 112,
+                          "top": 696,
+                          "width": 810,
+                          "height": 44
+                        },
+                        "children": [],
+                        "text": "The release highlights screen understanding, clicking, typing, interface navigation, and moving across tools. OSWorld-Verified reaches 78.7%.",
+                        "transform": "none",
+                        "element": {
+                          "aid": "sh/83itgfml",
+                          "id": "13",
+                          "kind": "shape"
+                        }
+                      }
+                    ],
+                    "padding": {
+                      "top": 0,
+                      "right": 0,
+                      "bottom": 0,
+                      "left": 0
+                    },
+                    "gap": 10,
+                    "effectiveGap": 10,
+                    "justifyOffset": 0,
+                    "align": "start",
+                    "justify": "start",
+                    "contentFrame": {
+                      "left": 112,
+                      "top": 660.4,
+                      "width": 810,
+                      "height": 292.4
+                    },
+                    "items": [
+                      {
+                        "path": "0.0.4.0.0",
+                        "frame": {
+                          "left": 112,
+                          "top": 660.4,
+                          "width": 810,
+                          "height": 26.4
+                        }
+                      },
+                      {
+                        "path": "0.0.4.0.1",
+                        "frame": {
+                          "left": 112,
+                          "top": 696.8,
+                          "width": 810,
+                          "height": 43.2
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "padding": {
+                  "top": 24,
+                  "right": 24,
+                  "bottom": 24,
+                  "left": 24
+                },
+                "align": "start",
+                "justify": "start",
+                "contentFrame": {
+                  "left": 112,
+                  "top": 660.4,
+                  "width": 810,
+                  "height": 292.4
+                },
+                "element": {
+                  "aid": "sh/qxs72x4n",
+                  "id": "11",
+                  "kind": "shape"
+                }
+              },
+              {
+                "path": "0.0.5",
+                "kind": "panel",
+                "name": "matrix-Scientific research",
+                "requestedSize": {
+                  "width": {
+                    "mode": "fill",
+                    "value": 1
+                  },
+                  "height": {
+                    "mode": "fill",
+                    "value": 1
+                  }
+                },
+                "intrinsicSize": {
+                  "width": 48,
+                  "height": 48
+                },
+                "frame": {
+                  "left": 974,
+                  "top": 636.4,
+                  "width": 858,
+                  "height": 340.4
+                },
+                "snappedFrame": {
+                  "left": 974,
+                  "top": 636.4,
+                  "width": 858,
+                  "height": 340.4
+                },
+                "children": [
+                  {
+                    "path": "0.0.5.0",
+                    "kind": "column",
+                    "name": "matrix-col-Scientific research",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fill",
+                        "value": 1
+                      },
+                      "height": {
+                        "mode": "fill",
+                        "value": 1
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 0,
+                      "height": 58
+                    },
+                    "frame": {
+                      "left": 998,
+                      "top": 660.4,
+                      "width": 810,
+                      "height": 292.4
+                    },
+                    "children": [
+                      {
+                        "path": "0.0.5.0.0",
+                        "kind": "text",
+                        "name": "matrix-title-Scientific research",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "hug"
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 0,
+                          "height": 26.4
+                        },
+                        "frame": {
+                          "left": 998,
+                          "top": 660.4,
+                          "width": 810,
+                          "height": 26.4
+                        },
+                        "snappedFrame": {
+                          "left": 998,
+                          "top": 660,
+                          "width": 810,
+                          "height": 28
+                        },
+                        "children": [],
+                        "text": "Scientific research",
+                        "transform": "none",
+                        "element": {
+                          "aid": "sh/m94fu18j",
+                          "id": "15",
+                          "kind": "shape"
+                        }
+                      },
+                      {
+                        "path": "0.0.5.0.1",
+                        "kind": "text",
+                        "name": "matrix-body-Scientific research",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "hug"
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 0,
+                          "height": 21.6
+                        },
+                        "frame": {
+                          "left": 998,
+                          "top": 696.8,
+                          "width": 810,
+                          "height": 43.2
+                        },
+                        "snappedFrame": {
+                          "left": 998,
+                          "top": 696,
+                          "width": 810,
+                          "height": 44
+                        },
+                        "children": [],
+                        "text": "Examples include analyzing a 62-sample, 28,000-gene dataset and building an algebraic-geometry app from one prompt in 11 minutes.",
+                        "transform": "none",
+                        "element": {
+                          "aid": "sh/x0nuxc3y",
+                          "id": "16",
+                          "kind": "shape"
+                        }
+                      }
+                    ],
+                    "padding": {
+                      "top": 0,
+                      "right": 0,
+                      "bottom": 0,
+                      "left": 0
+                    },
+                    "gap": 10,
+                    "effectiveGap": 10,
+                    "justifyOffset": 0,
+                    "align": "start",
+                    "justify": "start",
+                    "contentFrame": {
+                      "left": 998,
+                      "top": 660.4,
+                      "width": 810,
+                      "height": 292.4
+                    },
+                    "items": [
+                      {
+                        "path": "0.0.5.0.0",
+                        "frame": {
+                          "left": 998,
+                          "top": 660.4,
+                          "width": 810,
+                          "height": 26.4
+                        }
+                      },
+                      {
+                        "path": "0.0.5.0.1",
+                        "frame": {
+                          "left": 998,
+                          "top": 696.8,
+                          "width": 810,
+                          "height": 43.2
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "padding": {
+                  "top": 24,
+                  "right": 24,
+                  "bottom": 24,
+                  "left": 24
+                },
+                "align": "start",
+                "justify": "start",
+                "contentFrame": {
+                  "left": 998,
+                  "top": 660.4,
+                  "width": 810,
+                  "height": 292.4
+                },
+                "element": {
+                  "aid": "sh/fu18jqh0",
+                  "id": "14",
+                  "kind": "shape"
+                }
+              },
+              {
+                "path": "0.0.6",
+                "kind": "text",
+                "name": "source-Sources: article sec",
+                "requestedSize": {
+                  "width": {
+                    "mode": "fill",
+                    "value": 1
+                  },
+                  "height": {
+                    "mode": "hug"
+                  }
+                },
+                "intrinsicSize": {
+                  "width": 0,
+                  "height": 13.2
+                },
+                "frame": {
+                  "left": 88,
+                  "top": 998.8,
+                  "width": 858,
+                  "height": 13.2
+                },
+                "snappedFrame": {
+                  "left": 88,
+                  "top": 998,
+                  "width": 858,
+                  "height": 14
+                },
+                "children": [],
+                "text": "Sources: article sections on Model capabilities, Knowledge work, and Scientific research; lines 230-243 and 249-268.",
+                "transform": "none",
+                "element": {
+                  "aid": "sh/4fu18jqh",
+                  "id": "17",
+                  "kind": "shape"
+                }
+              }
+            ],
+            "padding": {
+              "top": 68,
+              "right": 88,
+              "bottom": 68,
+              "left": 88
+            },
+            "columnGap": 28,
+            "rowGap": 22,
+            "alignItems": "stretch",
+            "justifyItems": "stretch",
+            "contentFrame": {
+              "left": 88,
+              "top": 68,
+              "width": 1744,
+              "height": 944
+            },
+            "columns": [
+              {
+                "mode": "fr",
+                "value": 1
+              },
+              {
+                "mode": "fr",
+                "value": 1
+              }
+            ],
+            "rows": [
+              "auto",
+              {
+                "mode": "fr",
+                "value": 1
+              },
+              {
+                "mode": "fr",
+                "value": 1
+              },
+              "auto"
+            ],
+            "autoRows": "auto",
+            "resolvedRows": [
+              "auto",
+              {
+                "mode": "fr",
+                "value": 1
+              },
+              {
+                "mode": "fr",
+                "value": 1
+              },
+              "auto"
+            ],
+            "columnSizes": [
+              858,
+              858
+            ],
+            "rowSizes": [
+              184,
+              340.4,
+              340.4,
+              13.2
+            ],
+            "cells": [
+              {
+                "path": "0.0.0",
+                "column": 0,
+                "row": 0,
+                "columnSpan": 1,
+                "rowSpan": 1,
+                "cellFrame": {
+                  "left": 88,
+                  "top": 68,
+                  "width": 858,
+                  "height": 184
+                }
+              },
+              {
+                "path": "0.0.1",
+                "column": 1,
+                "row": 0,
+                "columnSpan": 1,
+                "rowSpan": 1,
+                "cellFrame": {
+                  "left": 974,
+                  "top": 68,
+                  "width": 858,
+                  "height": 184
+                }
+              },
+              {
+                "path": "0.0.2",
+                "column": 0,
+                "row": 1,
+                "columnSpan": 1,
+                "rowSpan": 1,
+                "cellFrame": {
+                  "left": 88,
+                  "top": 274,
+                  "width": 858,
+                  "height": 340.4
+                }
+              },
+              {
+                "path": "0.0.3",
+                "column": 1,
+                "row": 1,
+                "columnSpan": 1,
+                "rowSpan": 1,
+                "cellFrame": {
+                  "left": 974,
+                  "top": 274,
+                  "width": 858,
+                  "height": 340.4
+                }
+              },
+              {
+                "path": "0.0.4",
+                "column": 0,
+                "row": 2,
+                "columnSpan": 1,
+                "rowSpan": 1,
+                "cellFrame": {
+                  "left": 88,
+                  "top": 636.4,
+                  "width": 858,
+                  "height": 340.4
+                }
+              },
+              {
+                "path": "0.0.5",
+                "column": 1,
+                "row": 2,
+                "columnSpan": 1,
+                "rowSpan": 1,
+                "cellFrame": {
+                  "left": 974,
+                  "top": 636.4,
+                  "width": 858,
+                  "height": 340.4
+                }
+              },
+              {
+                "path": "0.0.6",
+                "column": 0,
+                "row": 3,
+                "columnSpan": 1,
+                "rowSpan": 1,
+                "cellFrame": {
+                  "left": 88,
+                  "top": 998.8,
+                  "width": 858,
+                  "height": 13.2
+                }
+              }
+            ]
+          }
+        ],
+        "padding": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "align": "start",
+        "justify": "start",
+        "contentFrame": {
+          "left": 0,
+          "top": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "element": {
+          "aid": "sh/7mp0bi9s",
+          "id": "1",
+          "kind": "shape"
+        }
+      }
+    }
+  ]
+}

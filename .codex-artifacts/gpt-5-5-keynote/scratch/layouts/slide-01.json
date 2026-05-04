@@ -1,0 +1,2042 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/ox8dxi",
+    "id": "ox8dxi",
+    "slide": 1,
+    "layoutId": "731f0c31-8cf1-4569-a1cd-0ecf88bd6e39",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "25acd4c0-cfa9-4606-a955-4ddadf1ca41d",
+    "masterLayoutName": "Master",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "+mn-lt"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "731f0c31-8cf1-4569-a1cd-0ecf88bd6e39",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "25acd4c0-cfa9-4606-a955-4ddadf1ca41d",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "25acd4c0-cfa9-4606-a955-4ddadf1ca41d",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/udg7adsj",
+      "id": "1",
+      "name": "dark-root",
+      "bbox": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0"
+      },
+      "geometry": "rect",
+      "fillColor": "#10151F"
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/54zidony",
+      "id": "2",
+      "name": "cover-kicker",
+      "bbox": [
+        88,
+        72,
+        890,
+        22
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.0"
+      },
+      "geometry": "rect",
+      "text": "OPENAI RELEASE BRIEF",
+      "textPreview": "OPENAI RELEASE BRIEF",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "fontSize": 18,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "OPENAI RELEASE BRIEF"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "OPENAI RELEASE BRIEF",
+          "runs": [
+            {
+              "index": 1,
+              "text": "OPENAI RELEASE BRIEF",
+              "fontSize": 18,
+              "color": "#7ED7F7",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/cj6tovah",
+      "id": "3",
+      "name": "cover-date",
+      "bbox": [
+        1026,
+        72,
+        806,
+        22
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.1"
+      },
+      "geometry": "rect",
+      "text": "Published April 23, 2026. API update on April 24, 2026.",
+      "textPreview": "Published April 23, 2026. API update on April 24, 2026.",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "fontSize": 18,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Published April 23, 2026. API update on April 24, 2026."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Published April 23, 2026. API update on April 24, 2026.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Published April 23, 2026. API update on April 24, 2026.",
+              "fontSize": 18,
+              "color": "#A6B1C4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/nap4r65w",
+      "id": "4",
+      "name": "cover-title",
+      "bbox": [
+        88,
+        118,
+        1744,
+        136
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.2.0"
+      },
+      "geometry": "rect",
+      "text": "GPT-5.5",
+      "textPreview": "GPT-5.5",
+      "resolvedFontSize": 112,
+      "resolvedTextStyle": {
+        "fontSize": 112,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "GPT-5.5"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "GPT-5.5",
+          "runs": [
+            {
+              "index": 1,
+              "text": "GPT-5.5",
+              "fontSize": 112,
+              "color": "#F7FAFC",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/upwb2hwf",
+      "id": "5",
+      "name": "cover-subtitle",
+      "bbox": [
+        88,
+        270,
+        600,
+        42
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.2.1"
+      },
+      "geometry": "rect",
+      "text": "A new class of intelligence for real work",
+      "textPreview": "A new class of intelligence for real work",
+      "resolvedFontSize": 34,
+      "resolvedTextStyle": {
+        "fontSize": 34,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "A new class of intelligence for real work"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "A new class of intelligence for real work",
+          "runs": [
+            {
+              "index": 1,
+              "text": "A new class of intelligence for real work",
+              "fontSize": 34,
+              "color": "#D5DCE8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/5gbq1ory",
+      "id": "6",
+      "name": "cover-summary-body",
+      "bbox": [
+        88,
+        334,
+        890,
+        88
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.3.0"
+      },
+      "geometry": "rect",
+      "text": "OpenAI positions GPT-5.5 as a model that understands intent faster, carries more of the task itself, and preserves GPT-5.4-class latency while improving capability and token efficiency.",
+      "textPreview": "OpenAI positions GPT-5.5 as a model that understands intent faster, carries more of the task itself, and preserves GPT-5.4-class latency ...",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 3,
+        "lines": [
+          {
+            "index": 1,
+            "text": "OpenAI positions GPT-5.5 as a model that understands intent faster, carries more"
+          },
+          {
+            "index": 2,
+            "text": "of the task itself, and preserves GPT-5.4-class latency while improving capability"
+          },
+          {
+            "index": 3,
+            "text": "and token efficiency."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "OpenAI positions GPT-5.5 as a model that understands intent faster, carries more of the task itself, and preserves GPT-5.4-class latency while improving capability and token efficiency.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "OpenAI positions GPT-5.5 as a model that understands intent faster, carries more of the task itself, and preserves GPT-5.4-class latency while improving capability and token efficiency.",
+              "fontSize": 24,
+              "color": "#EEF2F8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/cvixczed",
+      "id": "7",
+      "name": "chip-Agentic coding",
+      "bbox": [
+        88,
+        439.2,
+        165.29,
+        67.2
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.3.1.0"
+      },
+      "geometry": "rect",
+      "fillColor": "#D9F5FF"
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/jm1cfa9w",
+      "id": "8",
+      "name": "chip-text-Agentic coding",
+      "bbox": [
+        106,
+        452,
+        130,
+        44
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.3.1.0.0"
+      },
+      "geometry": "rect",
+      "text": "Agentic coding",
+      "textPreview": "Agentic coding",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "fontSize": 18,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Agentic coding"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Agentic coding",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Agentic coding",
+              "fontSize": 18,
+              "color": "#111318",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/u18jqh0f",
+      "id": "9",
+      "name": "chip-Computer use",
+      "bbox": [
+        265.29,
+        439.2,
+        157.66,
+        67.2
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.3.1.1"
+      },
+      "geometry": "rect",
+      "fillColor": "#FFE2D8"
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/w3m94fu1",
+      "id": "10",
+      "name": "chip-text-Computer use",
+      "bbox": [
+        284,
+        452,
+        122,
+        44
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.3.1.1.0"
+      },
+      "geometry": "rect",
+      "text": "Computer use",
+      "textPreview": "Computer use",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "fontSize": 18,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Computer use"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Computer use",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Computer use",
+              "fontSize": 18,
+              "color": "#111318",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/loj2t83i",
+      "id": "11",
+      "name": "chip-Knowledge work",
+      "bbox": [
+        434.95,
+        439.2,
+        180.6,
+        67.2
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.3.1.2"
+      },
+      "geometry": "rect",
+      "fillColor": "#EDF9D5"
+    },
+    {
+      "order": 12,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ex0nuxc3",
+      "id": "12",
+      "name": "chip-text-Knowledge work",
+      "bbox": [
+        452,
+        452,
+        144,
+        44
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.3.1.2.0"
+      },
+      "geometry": "rect",
+      "text": "Knowledge work",
+      "textPreview": "Knowledge work",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "fontSize": 18,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Knowledge"
+          },
+          {
+            "index": 2,
+            "text": "work"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Knowledge work",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Knowledge work",
+              "fontSize": 18,
+              "color": "#111318",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/3itgfmlk",
+      "id": "13",
+      "name": "cover-stat-panel",
+      "bbox": [
+        1026.4,
+        334.8,
+        805.6,
+        636
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.4"
+      },
+      "geometry": "rect",
+      "fillColor": "#171E2B"
+    },
+    {
+      "order": 14,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/wb2hwfyx",
+      "id": "14",
+      "name": "cover-stat-title",
+      "bbox": [
+        1054,
+        362,
+        750,
+        28
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.4.0.0"
+      },
+      "geometry": "rect",
+      "text": "What the article emphasizes",
+      "textPreview": "What the article emphasizes",
+      "resolvedFontSize": 22,
+      "resolvedTextStyle": {
+        "fontSize": 22,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "What the article emphasizes"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "What the article emphasizes",
+          "runs": [
+            {
+              "index": 1,
+              "text": "What the article emphasizes",
+              "fontSize": 22,
+              "color": "#F7FAFC",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/lwval87e",
+      "id": "15",
+      "name": "cover-stat-main",
+      "bbox": [
+        1054,
+        402,
+        750,
+        92
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.4.0.1"
+      },
+      "geometry": "rect",
+      "text": "82.7%",
+      "textPreview": "82.7%",
+      "resolvedFontSize": 76,
+      "resolvedTextStyle": {
+        "fontSize": 76,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "82.7%"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "82.7%",
+          "runs": [
+            {
+              "index": 1,
+              "text": "82.7%",
+              "fontSize": 76,
+              "color": "#7ED7F7",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/e9cvixcz",
+      "id": "16",
+      "name": "cover-stat-label",
+      "bbox": [
+        1054,
+        504,
+        750,
+        28
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.4.0.2"
+      },
+      "geometry": "rect",
+      "text": "Terminal-Bench 2.0 accuracy",
+      "textPreview": "Terminal-Bench 2.0 accuracy",
+      "resolvedFontSize": 22,
+      "resolvedTextStyle": {
+        "fontSize": 22,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Terminal-Bench 2.0 accuracy"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Terminal-Bench 2.0 accuracy",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Terminal-Bench 2.0 accuracy",
+              "fontSize": 22,
+              "color": "#D5DCE8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/3q5o7qpg",
+      "id": "17",
+      "name": "cover-stat-copy",
+      "bbox": [
+        1054,
+        542,
+        750,
+        46
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.4.0.3"
+      },
+      "geometry": "rect",
+      "text": "Same GPT-5.4 per-token latency in real-world serving, while completing the same Codex tasks with significantly fewer tokens.",
+      "textPreview": "Same GPT-5.4 per-token latency in real-world serving, while completing the same Codex tasks with significantly fewer tokens.",
+      "resolvedFontSize": 19,
+      "resolvedTextStyle": {
+        "fontSize": 19,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Same GPT-5.4 per-token latency in real-world serving, while completing the same"
+          },
+          {
+            "index": 2,
+            "text": "Codex tasks with significantly fewer tokens."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Same GPT-5.4 per-token latency in real-world serving, while completing the same Codex tasks with significantly fewer tokens.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Same GPT-5.4 per-token latency in real-world serving, while completing the same Codex tasks with significantly fewer tokens.",
+              "fontSize": 19,
+              "color": "#A6B1C4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 18,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/sneloj2t",
+      "id": "18",
+      "name": "source-Source: OpenAI, Intr",
+      "bbox": [
+        88,
+        994,
+        890,
+        14
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.5"
+      },
+      "geometry": "rect",
+      "text": "Source: OpenAI, Introducing GPT-5.5, openai.com/index/introducing-gpt-5-5/.",
+      "textPreview": "Source: OpenAI, Introducing GPT-5.5, openai.com/index/introducing-gpt-5-5/.",
+      "resolvedFontSize": 11,
+      "resolvedTextStyle": {
+        "fontSize": 11,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Source: OpenAI, Introducing GPT-5.5, openai.com/index/introducing-gpt-5-5/."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Source: OpenAI, Introducing GPT-5.5, openai.com/index/introducing-gpt-5-5/.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Source: OpenAI, Introducing GPT-5.5, openai.com/index/introducing-gpt-5-5/.",
+              "fontSize": 11,
+              "color": "#93A0B5"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "composeRuns": [
+    {
+      "index": 1,
+      "frame": {
+        "left": 0,
+        "top": 0,
+        "width": 1920,
+        "height": 1080
+      },
+      "baseUnit": 8,
+      "root": {
+        "path": "0",
+        "kind": "panel",
+        "name": "dark-root",
+        "requestedSize": {
+          "width": {
+            "mode": "fill",
+            "value": 1
+          },
+          "height": {
+            "mode": "fill",
+            "value": 1
+          }
+        },
+        "intrinsicSize": {
+          "width": 0,
+          "height": 0
+        },
+        "frame": {
+          "left": 0,
+          "top": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "snappedFrame": {
+          "left": 0,
+          "top": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "children": [
+          {
+            "path": "0.0",
+            "kind": "grid",
+            "name": "cover-grid",
+            "requestedSize": {
+              "width": {
+                "mode": "fill",
+                "value": 1
+              },
+              "height": {
+                "mode": "fill",
+                "value": 1
+              }
+            },
+            "intrinsicSize": {
+              "width": 224,
+              "height": 444
+            },
+            "frame": {
+              "left": 0,
+              "top": 0,
+              "width": 1920,
+              "height": 1080
+            },
+            "children": [
+              {
+                "path": "0.0.0",
+                "kind": "text",
+                "name": "cover-kicker",
+                "requestedSize": {
+                  "width": {
+                    "mode": "fill",
+                    "value": 1
+                  },
+                  "height": {
+                    "mode": "hug"
+                  }
+                },
+                "intrinsicSize": {
+                  "width": 0,
+                  "height": 21.6
+                },
+                "frame": {
+                  "left": 88,
+                  "top": 72,
+                  "width": 890.4,
+                  "height": 21.6
+                },
+                "snappedFrame": {
+                  "left": 88,
+                  "top": 72,
+                  "width": 890,
+                  "height": 22
+                },
+                "children": [],
+                "text": "OPENAI RELEASE BRIEF",
+                "transform": "none",
+                "element": {
+                  "aid": "sh/54zidony",
+                  "id": "2",
+                  "kind": "shape"
+                }
+              },
+              {
+                "path": "0.0.1",
+                "kind": "text",
+                "name": "cover-date",
+                "requestedSize": {
+                  "width": {
+                    "mode": "fill",
+                    "value": 1
+                  },
+                  "height": {
+                    "mode": "hug"
+                  }
+                },
+                "intrinsicSize": {
+                  "width": 0,
+                  "height": 21.6
+                },
+                "frame": {
+                  "left": 1026.4,
+                  "top": 72,
+                  "width": 805.6,
+                  "height": 21.6
+                },
+                "snappedFrame": {
+                  "left": 1026,
+                  "top": 72,
+                  "width": 806,
+                  "height": 22
+                },
+                "children": [],
+                "text": "Published April 23, 2026. API update on April 24, 2026.",
+                "transform": "none",
+                "element": {
+                  "aid": "sh/cj6tovah",
+                  "id": "3",
+                  "kind": "shape"
+                }
+              },
+              {
+                "path": "0.0.2",
+                "kind": "column",
+                "name": "cover-left",
+                "requestedSize": {
+                  "width": {
+                    "mode": "fill",
+                    "value": 1
+                  },
+                  "height": {
+                    "mode": "hug"
+                  }
+                },
+                "intrinsicSize": {
+                  "width": 599.95,
+                  "height": 193.2
+                },
+                "frame": {
+                  "left": 88,
+                  "top": 117.6,
+                  "width": 1744,
+                  "height": 193.2
+                },
+                "children": [
+                  {
+                    "path": "0.0.2.0",
+                    "kind": "text",
+                    "name": "cover-title",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fill",
+                        "value": 1
+                      },
+                      "height": {
+                        "mode": "hug"
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 0,
+                      "height": 134.4
+                    },
+                    "frame": {
+                      "left": 88,
+                      "top": 117.6,
+                      "width": 1744,
+                      "height": 134.4
+                    },
+                    "snappedFrame": {
+                      "left": 88,
+                      "top": 118,
+                      "width": 1744,
+                      "height": 136
+                    },
+                    "children": [],
+                    "text": "GPT-5.5",
+                    "transform": "none",
+                    "element": {
+                      "aid": "sh/nap4r65w",
+                      "id": "4",
+                      "kind": "shape"
+                    }
+                  },
+                  {
+                    "path": "0.0.2.1",
+                    "kind": "text",
+                    "name": "cover-subtitle",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "wrap",
+                        "max": 920
+                      },
+                      "height": {
+                        "mode": "hug"
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 599.95,
+                      "height": 40.8
+                    },
+                    "frame": {
+                      "left": 88,
+                      "top": 270,
+                      "width": 599.95,
+                      "height": 40.8
+                    },
+                    "snappedFrame": {
+                      "left": 88,
+                      "top": 270,
+                      "width": 600,
+                      "height": 42
+                    },
+                    "children": [],
+                    "text": "A new class of intelligence for real work",
+                    "transform": "none",
+                    "element": {
+                      "aid": "sh/upwb2hwf",
+                      "id": "5",
+                      "kind": "shape"
+                    }
+                  }
+                ],
+                "padding": {
+                  "top": 0,
+                  "right": 0,
+                  "bottom": 0,
+                  "left": 0
+                },
+                "gap": 18,
+                "effectiveGap": 18,
+                "justifyOffset": 0,
+                "align": "start",
+                "justify": "start",
+                "contentFrame": {
+                  "left": 88,
+                  "top": 117.6,
+                  "width": 1744,
+                  "height": 193.2
+                },
+                "items": [
+                  {
+                    "path": "0.0.2.0",
+                    "frame": {
+                      "left": 88,
+                      "top": 117.6,
+                      "width": 1744,
+                      "height": 134.4
+                    }
+                  },
+                  {
+                    "path": "0.0.2.1",
+                    "frame": {
+                      "left": 88,
+                      "top": 270,
+                      "width": 599.95,
+                      "height": 40.8
+                    }
+                  }
+                ]
+              },
+              {
+                "path": "0.0.3",
+                "kind": "column",
+                "name": "cover-summary",
+                "requestedSize": {
+                  "width": {
+                    "mode": "fill",
+                    "value": 1
+                  },
+                  "height": {
+                    "mode": "hug"
+                  }
+                },
+                "intrinsicSize": {
+                  "width": 0,
+                  "height": 92.4
+                },
+                "frame": {
+                  "left": 88,
+                  "top": 334.8,
+                  "width": 890.4,
+                  "height": 636
+                },
+                "children": [
+                  {
+                    "path": "0.0.3.0",
+                    "kind": "text",
+                    "name": "cover-summary-body",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fill",
+                        "value": 1
+                      },
+                      "height": {
+                        "mode": "hug"
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 0,
+                      "height": 28.8
+                    },
+                    "frame": {
+                      "left": 88,
+                      "top": 334.8,
+                      "width": 890.4,
+                      "height": 86.4
+                    },
+                    "snappedFrame": {
+                      "left": 88,
+                      "top": 334,
+                      "width": 890,
+                      "height": 88
+                    },
+                    "children": [],
+                    "text": "OpenAI positions GPT-5.5 as a model that understands intent faster, carries more of the task itself, and preserves GPT-5.4-class latency while improving capability and token efficiency.",
+                    "transform": "none",
+                    "element": {
+                      "aid": "sh/5gbq1ory",
+                      "id": "6",
+                      "kind": "shape"
+                    }
+                  },
+                  {
+                    "path": "0.0.3.1",
+                    "kind": "row",
+                    "name": "cover-chips",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fill",
+                        "value": 1
+                      },
+                      "height": {
+                        "mode": "hug"
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 527.55,
+                      "height": 45.6
+                    },
+                    "frame": {
+                      "left": 88,
+                      "top": 439.2,
+                      "width": 890.4,
+                      "height": 67.2
+                    },
+                    "children": [
+                      {
+                        "path": "0.0.3.1.0",
+                        "kind": "panel",
+                        "name": "chip-Agentic coding",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "hug"
+                          },
+                          "height": {
+                            "mode": "hug"
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 165.29,
+                          "height": 45.6
+                        },
+                        "frame": {
+                          "left": 88,
+                          "top": 439.2,
+                          "width": 165.29,
+                          "height": 67.2
+                        },
+                        "snappedFrame": {
+                          "left": 88,
+                          "top": 439.2,
+                          "width": 165.29,
+                          "height": 67.2
+                        },
+                        "children": [
+                          {
+                            "path": "0.0.3.1.0.0",
+                            "kind": "text",
+                            "name": "chip-text-Agentic coding",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "hug"
+                              },
+                              "height": {
+                                "mode": "hug"
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 129.29,
+                              "height": 21.6
+                            },
+                            "frame": {
+                              "left": 106,
+                              "top": 451.2,
+                              "width": 129.29,
+                              "height": 43.2
+                            },
+                            "snappedFrame": {
+                              "left": 106,
+                              "top": 452,
+                              "width": 130,
+                              "height": 44
+                            },
+                            "children": [],
+                            "text": "Agentic coding",
+                            "transform": "none",
+                            "element": {
+                              "aid": "sh/jm1cfa9w",
+                              "id": "8",
+                              "kind": "shape"
+                            }
+                          }
+                        ],
+                        "padding": {
+                          "top": 12,
+                          "right": 18,
+                          "bottom": 12,
+                          "left": 18
+                        },
+                        "align": "start",
+                        "justify": "start",
+                        "contentFrame": {
+                          "left": 106,
+                          "top": 451.2,
+                          "width": 129.29,
+                          "height": 43.2
+                        },
+                        "element": {
+                          "aid": "sh/cvixczed",
+                          "id": "7",
+                          "kind": "shape"
+                        }
+                      },
+                      {
+                        "path": "0.0.3.1.1",
+                        "kind": "panel",
+                        "name": "chip-Computer use",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "hug"
+                          },
+                          "height": {
+                            "mode": "hug"
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 157.66,
+                          "height": 45.6
+                        },
+                        "frame": {
+                          "left": 265.29,
+                          "top": 439.2,
+                          "width": 157.66,
+                          "height": 67.2
+                        },
+                        "snappedFrame": {
+                          "left": 265.29,
+                          "top": 439.2,
+                          "width": 157.66,
+                          "height": 67.2
+                        },
+                        "children": [
+                          {
+                            "path": "0.0.3.1.1.0",
+                            "kind": "text",
+                            "name": "chip-text-Computer use",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "hug"
+                              },
+                              "height": {
+                                "mode": "hug"
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 121.66,
+                              "height": 21.6
+                            },
+                            "frame": {
+                              "left": 283.29,
+                              "top": 451.2,
+                              "width": 121.66,
+                              "height": 43.2
+                            },
+                            "snappedFrame": {
+                              "left": 284,
+                              "top": 452,
+                              "width": 122,
+                              "height": 44
+                            },
+                            "children": [],
+                            "text": "Computer use",
+                            "transform": "none",
+                            "element": {
+                              "aid": "sh/w3m94fu1",
+                              "id": "10",
+                              "kind": "shape"
+                            }
+                          }
+                        ],
+                        "padding": {
+                          "top": 12,
+                          "right": 18,
+                          "bottom": 12,
+                          "left": 18
+                        },
+                        "align": "start",
+                        "justify": "start",
+                        "contentFrame": {
+                          "left": 283.29,
+                          "top": 451.2,
+                          "width": 121.66,
+                          "height": 43.2
+                        },
+                        "element": {
+                          "aid": "sh/u18jqh0f",
+                          "id": "9",
+                          "kind": "shape"
+                        }
+                      },
+                      {
+                        "path": "0.0.3.1.2",
+                        "kind": "panel",
+                        "name": "chip-Knowledge work",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "hug"
+                          },
+                          "height": {
+                            "mode": "hug"
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 180.6,
+                          "height": 45.6
+                        },
+                        "frame": {
+                          "left": 434.95,
+                          "top": 439.2,
+                          "width": 180.6,
+                          "height": 67.2
+                        },
+                        "snappedFrame": {
+                          "left": 434.95,
+                          "top": 439.2,
+                          "width": 180.6,
+                          "height": 67.2
+                        },
+                        "children": [
+                          {
+                            "path": "0.0.3.1.2.0",
+                            "kind": "text",
+                            "name": "chip-text-Knowledge work",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "hug"
+                              },
+                              "height": {
+                                "mode": "hug"
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 144.6,
+                              "height": 21.6
+                            },
+                            "frame": {
+                              "left": 452.95,
+                              "top": 451.2,
+                              "width": 144.6,
+                              "height": 43.2
+                            },
+                            "snappedFrame": {
+                              "left": 452,
+                              "top": 452,
+                              "width": 144,
+                              "height": 44
+                            },
+                            "children": [],
+                            "text": "Knowledge work",
+                            "transform": "none",
+                            "element": {
+                              "aid": "sh/ex0nuxc3",
+                              "id": "12",
+                              "kind": "shape"
+                            }
+                          }
+                        ],
+                        "padding": {
+                          "top": 12,
+                          "right": 18,
+                          "bottom": 12,
+                          "left": 18
+                        },
+                        "align": "start",
+                        "justify": "start",
+                        "contentFrame": {
+                          "left": 452.95,
+                          "top": 451.2,
+                          "width": 144.6,
+                          "height": 43.2
+                        },
+                        "element": {
+                          "aid": "sh/loj2t83i",
+                          "id": "11",
+                          "kind": "shape"
+                        }
+                      }
+                    ],
+                    "padding": {
+                      "top": 0,
+                      "right": 0,
+                      "bottom": 0,
+                      "left": 0
+                    },
+                    "gap": 12,
+                    "effectiveGap": 12,
+                    "justifyOffset": 0,
+                    "align": "start",
+                    "justify": "start",
+                    "contentFrame": {
+                      "left": 88,
+                      "top": 439.2,
+                      "width": 890.4,
+                      "height": 67.2
+                    },
+                    "items": [
+                      {
+                        "path": "0.0.3.1.0",
+                        "frame": {
+                          "left": 88,
+                          "top": 439.2,
+                          "width": 165.29,
+                          "height": 67.2
+                        }
+                      },
+                      {
+                        "path": "0.0.3.1.1",
+                        "frame": {
+                          "left": 265.29,
+                          "top": 439.2,
+                          "width": 157.66,
+                          "height": 67.2
+                        }
+                      },
+                      {
+                        "path": "0.0.3.1.2",
+                        "frame": {
+                          "left": 434.95,
+                          "top": 439.2,
+                          "width": 180.6,
+                          "height": 67.2
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "padding": {
+                  "top": 0,
+                  "right": 0,
+                  "bottom": 0,
+                  "left": 0
+                },
+                "gap": 18,
+                "effectiveGap": 18,
+                "justifyOffset": 0,
+                "align": "start",
+                "justify": "start",
+                "contentFrame": {
+                  "left": 88,
+                  "top": 334.8,
+                  "width": 890.4,
+                  "height": 636
+                },
+                "items": [
+                  {
+                    "path": "0.0.3.0",
+                    "frame": {
+                      "left": 88,
+                      "top": 334.8,
+                      "width": 890.4,
+                      "height": 86.4
+                    }
+                  },
+                  {
+                    "path": "0.0.3.1",
+                    "frame": {
+                      "left": 88,
+                      "top": 439.2,
+                      "width": 890.4,
+                      "height": 67.2
+                    }
+                  }
+                ]
+              },
+              {
+                "path": "0.0.4",
+                "kind": "panel",
+                "name": "cover-stat-panel",
+                "requestedSize": {
+                  "width": {
+                    "mode": "fill",
+                    "value": 1
+                  },
+                  "height": {
+                    "mode": "fill",
+                    "value": 1
+                  }
+                },
+                "intrinsicSize": {
+                  "width": 56,
+                  "height": 56
+                },
+                "frame": {
+                  "left": 1026.4,
+                  "top": 334.8,
+                  "width": 805.6,
+                  "height": 636
+                },
+                "snappedFrame": {
+                  "left": 1026.4,
+                  "top": 334.8,
+                  "width": 805.6,
+                  "height": 636
+                },
+                "children": [
+                  {
+                    "path": "0.0.4.0",
+                    "kind": "column",
+                    "name": "cover-stat-col",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fill",
+                        "value": 1
+                      },
+                      "height": {
+                        "mode": "fill",
+                        "value": 1
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 0,
+                      "height": 202.8
+                    },
+                    "frame": {
+                      "left": 1054.4,
+                      "top": 362.8,
+                      "width": 749.6,
+                      "height": 580
+                    },
+                    "children": [
+                      {
+                        "path": "0.0.4.0.0",
+                        "kind": "text",
+                        "name": "cover-stat-title",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "hug"
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 0,
+                          "height": 26.4
+                        },
+                        "frame": {
+                          "left": 1054.4,
+                          "top": 362.8,
+                          "width": 749.6,
+                          "height": 26.4
+                        },
+                        "snappedFrame": {
+                          "left": 1054,
+                          "top": 362,
+                          "width": 750,
+                          "height": 28
+                        },
+                        "children": [],
+                        "text": "What the article emphasizes",
+                        "transform": "none",
+                        "element": {
+                          "aid": "sh/wb2hwfyx",
+                          "id": "14",
+                          "kind": "shape"
+                        }
+                      },
+                      {
+                        "path": "0.0.4.0.1",
+                        "kind": "text",
+                        "name": "cover-stat-main",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "hug"
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 0,
+                          "height": 91.2
+                        },
+                        "frame": {
+                          "left": 1054.4,
+                          "top": 401.2,
+                          "width": 749.6,
+                          "height": 91.2
+                        },
+                        "snappedFrame": {
+                          "left": 1054,
+                          "top": 402,
+                          "width": 750,
+                          "height": 92
+                        },
+                        "children": [],
+                        "text": "82.7%",
+                        "transform": "none",
+                        "element": {
+                          "aid": "sh/lwval87e",
+                          "id": "15",
+                          "kind": "shape"
+                        }
+                      },
+                      {
+                        "path": "0.0.4.0.2",
+                        "kind": "text",
+                        "name": "cover-stat-label",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "hug"
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 0,
+                          "height": 26.4
+                        },
+                        "frame": {
+                          "left": 1054.4,
+                          "top": 504.4,
+                          "width": 749.6,
+                          "height": 26.4
+                        },
+                        "snappedFrame": {
+                          "left": 1054,
+                          "top": 504,
+                          "width": 750,
+                          "height": 28
+                        },
+                        "children": [],
+                        "text": "Terminal-Bench 2.0 accuracy",
+                        "transform": "none",
+                        "element": {
+                          "aid": "sh/e9cvixcz",
+                          "id": "16",
+                          "kind": "shape"
+                        }
+                      },
+                      {
+                        "path": "0.0.4.0.3",
+                        "kind": "text",
+                        "name": "cover-stat-copy",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "hug"
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 0,
+                          "height": 22.8
+                        },
+                        "frame": {
+                          "left": 1054.4,
+                          "top": 542.8,
+                          "width": 749.6,
+                          "height": 45.6
+                        },
+                        "snappedFrame": {
+                          "left": 1054,
+                          "top": 542,
+                          "width": 750,
+                          "height": 46
+                        },
+                        "children": [],
+                        "text": "Same GPT-5.4 per-token latency in real-world serving, while completing the same Codex tasks with significantly fewer tokens.",
+                        "transform": "none",
+                        "element": {
+                          "aid": "sh/3q5o7qpg",
+                          "id": "17",
+                          "kind": "shape"
+                        }
+                      }
+                    ],
+                    "padding": {
+                      "top": 0,
+                      "right": 0,
+                      "bottom": 0,
+                      "left": 0
+                    },
+                    "gap": 12,
+                    "effectiveGap": 12,
+                    "justifyOffset": 0,
+                    "align": "start",
+                    "justify": "start",
+                    "contentFrame": {
+                      "left": 1054.4,
+                      "top": 362.8,
+                      "width": 749.6,
+                      "height": 580
+                    },
+                    "items": [
+                      {
+                        "path": "0.0.4.0.0",
+                        "frame": {
+                          "left": 1054.4,
+                          "top": 362.8,
+                          "width": 749.6,
+                          "height": 26.4
+                        }
+                      },
+                      {
+                        "path": "0.0.4.0.1",
+                        "frame": {
+                          "left": 1054.4,
+                          "top": 401.2,
+                          "width": 749.6,
+                          "height": 91.2
+                        }
+                      },
+                      {
+                        "path": "0.0.4.0.2",
+                        "frame": {
+                          "left": 1054.4,
+                          "top": 504.4,
+                          "width": 749.6,
+                          "height": 26.4
+                        }
+                      },
+                      {
+                        "path": "0.0.4.0.3",
+                        "frame": {
+                          "left": 1054.4,
+                          "top": 542.8,
+                          "width": 749.6,
+                          "height": 45.6
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "padding": {
+                  "top": 28,
+                  "right": 28,
+                  "bottom": 28,
+                  "left": 28
+                },
+                "align": "start",
+                "justify": "start",
+                "contentFrame": {
+                  "left": 1054.4,
+                  "top": 362.8,
+                  "width": 749.6,
+                  "height": 580
+                },
+                "element": {
+                  "aid": "sh/3itgfmlk",
+                  "id": "13",
+                  "kind": "shape"
+                }
+              },
+              {
+                "path": "0.0.5",
+                "kind": "text",
+                "name": "source-Source: OpenAI, Intr",
+                "requestedSize": {
+                  "width": {
+                    "mode": "fill",
+                    "value": 1
+                  },
+                  "height": {
+                    "mode": "hug"
+                  }
+                },
+                "intrinsicSize": {
+                  "width": 0,
+                  "height": 13.2
+                },
+                "frame": {
+                  "left": 88,
+                  "top": 994.8,
+                  "width": 890.4,
+                  "height": 13.2
+                },
+                "snappedFrame": {
+                  "left": 88,
+                  "top": 994,
+                  "width": 890,
+                  "height": 14
+                },
+                "children": [],
+                "text": "Source: OpenAI, Introducing GPT-5.5, openai.com/index/introducing-gpt-5-5/.",
+                "transform": "none",
+                "element": {
+                  "aid": "sh/sneloj2t",
+                  "id": "18",
+                  "kind": "shape"
+                }
+              }
+            ],
+            "padding": {
+              "top": 72,
+              "right": 88,
+              "bottom": 72,
+              "left": 88
+            },
+            "columnGap": 48,
+            "rowGap": 24,
+            "alignItems": "stretch",
+            "justifyItems": "stretch",
+            "contentFrame": {
+              "left": 88,
+              "top": 72,
+              "width": 1744,
+              "height": 936
+            },
+            "columns": [
+              {
+                "mode": "fr",
+                "value": 1.05
+              },
+              {
+                "mode": "fr",
+                "value": 0.95
+              }
+            ],
+            "rows": [
+              "auto",
+              "auto",
+              {
+                "mode": "fr",
+                "value": 1
+              },
+              "auto"
+            ],
+            "autoRows": "auto",
+            "resolvedRows": [
+              "auto",
+              "auto",
+              {
+                "mode": "fr",
+                "value": 1
+              },
+              "auto"
+            ],
+            "columnSizes": [
+              890.4,
+              805.6
+            ],
+            "rowSizes": [
+              21.6,
+              193.2,
+              636,
+              13.2
+            ],
+            "cells": [
+              {
+                "path": "0.0.0",
+                "column": 0,
+                "row": 0,
+                "columnSpan": 1,
+                "rowSpan": 1,
+                "cellFrame": {
+                  "left": 88,
+                  "top": 72,
+                  "width": 890.4,
+                  "height": 21.6
+                }
+              },
+              {
+                "path": "0.0.1",
+                "column": 1,
+                "row": 0,
+                "columnSpan": 1,
+                "rowSpan": 1,
+                "cellFrame": {
+                  "left": 1026.4,
+                  "top": 72,
+                  "width": 805.6,
+                  "height": 21.6
+                }
+              },
+              {
+                "path": "0.0.2",
+                "column": 0,
+                "row": 1,
+                "columnSpan": 2,
+                "rowSpan": 1,
+                "cellFrame": {
+                  "left": 88,
+                  "top": 117.6,
+                  "width": 1744,
+                  "height": 193.2
+                }
+              },
+              {
+                "path": "0.0.3",
+                "column": 0,
+                "row": 2,
+                "columnSpan": 1,
+                "rowSpan": 1,
+                "cellFrame": {
+                  "left": 88,
+                  "top": 334.8,
+                  "width": 890.4,
+                  "height": 636
+                }
+              },
+              {
+                "path": "0.0.4",
+                "column": 1,
+                "row": 2,
+                "columnSpan": 1,
+                "rowSpan": 1,
+                "cellFrame": {
+                  "left": 1026.4,
+                  "top": 334.8,
+                  "width": 805.6,
+                  "height": 636
+                }
+              },
+              {
+                "path": "0.0.5",
+                "column": 0,
+                "row": 3,
+                "columnSpan": 1,
+                "rowSpan": 1,
+                "cellFrame": {
+                  "left": 88,
+                  "top": 994.8,
+                  "width": 890.4,
+                  "height": 13.2
+                }
+              }
+            ]
+          }
+        ],
+        "padding": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "align": "start",
+        "justify": "start",
+        "contentFrame": {
+          "left": 0,
+          "top": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "element": {
+          "aid": "sh/udg7adsj",
+          "id": "1",
+          "kind": "shape"
+        }
+      }
+    }
+  ]
+}

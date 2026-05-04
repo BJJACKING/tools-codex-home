@@ -1,0 +1,3270 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/ap87by",
+    "id": "ap87by",
+    "slide": 4,
+    "layoutId": "731f0c31-8cf1-4569-a1cd-0ecf88bd6e39",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "25acd4c0-cfa9-4606-a955-4ddadf1ca41d",
+    "masterLayoutName": "Master",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "+mn-lt"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "731f0c31-8cf1-4569-a1cd-0ecf88bd6e39",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "25acd4c0-cfa9-4606-a955-4ddadf1ca41d",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "25acd4c0-cfa9-4606-a955-4ddadf1ca41d",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/hcrmhk3q",
+      "id": "1",
+      "name": "light-root",
+      "bbox": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0"
+      },
+      "geometry": "rect",
+      "fillColor": "#F6F3ED"
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/al87ed8b",
+      "id": "2",
+      "name": "headline-Selected benchmark snapshot",
+      "bbox": [
+        88,
+        68,
+        566,
+        210
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.0.0"
+      },
+      "geometry": "rect",
+      "text": "Selected benchmark snapshot",
+      "textPreview": "Selected benchmark snapshot",
+      "resolvedFontSize": 58,
+      "resolvedTextStyle": {
+        "fontSize": 58,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 3,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Selected"
+          },
+          {
+            "index": 2,
+            "text": "benchmark"
+          },
+          {
+            "index": 3,
+            "text": "snapshot"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Selected benchmark snapshot",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Selected benchmark snapshot",
+              "fontSize": 58,
+              "color": "#111318",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/z61032ls",
+      "id": "3",
+      "name": "subtitle-Selected benchmark snapshot",
+      "bbox": [
+        88,
+        292,
+        970,
+        30
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.0.1"
+      },
+      "geometry": "rect",
+      "text": "A compact read of the strongest numbers in the release, comparing GPT-5.5 with GPT-5.4.",
+      "textPreview": "A compact read of the strongest numbers in the release, comparing GPT-5.5 with GPT-5.4.",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "A compact read of the strongest numbers in the release, comparing GPT-5.5 with GPT-5.4."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "A compact read of the strongest numbers in the release, comparing GPT-5.5 with GPT-5.4.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "A compact read of the strongest numbers in the release, comparing GPT-5.5 with GPT-5.4.",
+              "fontSize": 24,
+              "color": "#111318"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/sfil0rqd",
+      "id": "4",
+      "name": "bench-kicker",
+      "bbox": [
+        678,
+        68,
+        566,
+        254
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.1"
+      },
+      "geometry": "rect",
+      "text": "All values below come from the official evaluation tables in the article.",
+      "textPreview": "All values below come from the official evaluation tables in the article.",
+      "resolvedFontSize": 20,
+      "resolvedTextStyle": {
+        "fontSize": 20,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "All values below come from the official evaluation tables in the"
+          },
+          {
+            "index": 2,
+            "text": "article."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "All values below come from the official evaluation tables in the article.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "All values below come from the official evaluation tables in the article.",
+              "fontSize": 20,
+              "color": "#FF8E6E"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/h0fepkzu",
+      "id": "5",
+      "name": "metric-Terminal-Bench 2.0",
+      "bbox": [
+        1266.67,
+        68,
+        565.33,
+        253.6
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.2"
+      },
+      "geometry": "rect",
+      "fillColor": "#FFFFFF"
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/a9w3m94f",
+      "id": "6",
+      "name": "metric-label-Terminal-Bench 2.0",
+      "bbox": [
+        1290,
+        92,
+        518,
+        24
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.2.0.0"
+      },
+      "geometry": "rect",
+      "text": "Terminal-Bench 2.0",
+      "textPreview": "Terminal-Bench 2.0",
+      "resolvedFontSize": 20,
+      "resolvedTextStyle": {
+        "fontSize": 20,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Terminal-Bench 2.0"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Terminal-Bench 2.0",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Terminal-Bench 2.0",
+              "fontSize": 20,
+              "color": "#111318",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/zupwb2hw",
+      "id": "7",
+      "name": "metric-current-Terminal-Bench 2.0",
+      "bbox": [
+        1290,
+        126,
+        518,
+        64
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.2.0.1"
+      },
+      "geometry": "rect",
+      "text": "82.7%",
+      "textPreview": "82.7%",
+      "resolvedFontSize": 52,
+      "resolvedTextStyle": {
+        "fontSize": 52,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "82.7%"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "82.7%",
+          "runs": [
+            {
+              "index": 1,
+              "text": "82.7%",
+              "fontSize": 52,
+              "color": "#7ED7F7",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/obm58z25",
+      "id": "8",
+      "name": "metric-previous-Terminal-Bench 2.0",
+      "bbox": [
+        1290,
+        198,
+        518,
+        22
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.2.0.2"
+      },
+      "geometry": "rect",
+      "text": "GPT-5.4: 75.1%",
+      "textPreview": "GPT-5.4: 75.1%",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "fontSize": 18,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "GPT-5.4: 75.1%"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "GPT-5.4: 75.1%",
+          "runs": [
+            {
+              "index": 1,
+              "text": "GPT-5.4: 75.1%",
+              "fontSize": 18,
+              "color": "#5E6675"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/hwfyxobm",
+      "id": "9",
+      "name": "metric-GDPval (wins or ties)",
+      "bbox": [
+        88,
+        345.6,
+        565.33,
+        309.2
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.3"
+      },
+      "geometry": "rect",
+      "fillColor": "#FFFFFF"
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/t83itgfm",
+      "id": "10",
+      "name": "metric-label-GDPval (wins or ties)",
+      "bbox": [
+        112,
+        370,
+        518,
+        24
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.3.0.0"
+      },
+      "geometry": "rect",
+      "text": "GDPval (wins or ties)",
+      "textPreview": "GDPval (wins or ties)",
+      "resolvedFontSize": 20,
+      "resolvedTextStyle": {
+        "fontSize": 20,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "GDPval (wins or ties)"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "GDPval (wins or ties)",
+          "runs": [
+            {
+              "index": 1,
+              "text": "GDPval (wins or ties)",
+              "fontSize": 20,
+              "color": "#111318",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/4nap4r65",
+      "id": "11",
+      "name": "metric-current-GDPval (wins or ties)",
+      "bbox": [
+        112,
+        404,
+        518,
+        64
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.3.0.1"
+      },
+      "geometry": "rect",
+      "text": "84.9%",
+      "textPreview": "84.9%",
+      "resolvedFontSize": 52,
+      "resolvedTextStyle": {
+        "fontSize": 52,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "84.9%"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "84.9%",
+          "runs": [
+            {
+              "index": 1,
+              "text": "84.9%",
+              "fontSize": 52,
+              "color": "#FF8E6E",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/b2hwfyxo",
+      "id": "12",
+      "name": "metric-previous-GDPval (wins or ties)",
+      "bbox": [
+        112,
+        476,
+        518,
+        22
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.3.0.2"
+      },
+      "geometry": "rect",
+      "text": "GPT-5.4: 83.0%",
+      "textPreview": "GPT-5.4: 83.0%",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "fontSize": 18,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "GPT-5.4: 83.0%"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "GPT-5.4: 83.0%",
+          "runs": [
+            {
+              "index": 1,
+              "text": "GPT-5.4: 83.0%",
+              "fontSize": 18,
+              "color": "#5E6675"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/mhk3q5o7",
+      "id": "13",
+      "name": "metric-OSWorld-Verified",
+      "bbox": [
+        677.33,
+        345.6,
+        565.33,
+        309.2
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.4"
+      },
+      "geometry": "rect",
+      "fillColor": "#FFFFFF"
+    },
+    {
+      "order": 14,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/twra5gbq",
+      "id": "14",
+      "name": "metric-label-OSWorld-Verified",
+      "bbox": [
+        702,
+        370,
+        518,
+        24
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.4.0.0"
+      },
+      "geometry": "rect",
+      "text": "OSWorld-Verified",
+      "textPreview": "OSWorld-Verified",
+      "resolvedFontSize": 20,
+      "resolvedTextStyle": {
+        "fontSize": 20,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "OSWorld-Verified"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "OSWorld-Verified",
+          "runs": [
+            {
+              "index": 1,
+              "text": "OSWorld-Verified",
+              "fontSize": 20,
+              "color": "#111318",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/4byhgn29",
+      "id": "15",
+      "name": "metric-current-OSWorld-Verified",
+      "bbox": [
+        702,
+        404,
+        518,
+        64
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.4.0.1"
+      },
+      "geometry": "rect",
+      "text": "78.7%",
+      "textPreview": "78.7%",
+      "resolvedFontSize": 52,
+      "resolvedTextStyle": {
+        "fontSize": 52,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "78.7%"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "78.7%",
+          "runs": [
+            {
+              "index": 1,
+              "text": "78.7%",
+              "fontSize": 52,
+              "color": "#B7E36A",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/bq1oryts",
+      "id": "16",
+      "name": "metric-previous-OSWorld-Verified",
+      "bbox": [
+        702,
+        476,
+        518,
+        22
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.4.0.2"
+      },
+      "geometry": "rect",
+      "text": "GPT-5.4: 75.0%",
+      "textPreview": "GPT-5.4: 75.0%",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "fontSize": 18,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "GPT-5.4: 75.0%"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "GPT-5.4: 75.0%",
+          "runs": [
+            {
+              "index": 1,
+              "text": "GPT-5.4: 75.0%",
+              "fontSize": 18,
+              "color": "#5E6675"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/m58z25kb",
+      "id": "17",
+      "name": "metric-BrowseComp",
+      "bbox": [
+        1266.67,
+        345.6,
+        565.33,
+        309.2
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.5"
+      },
+      "geometry": "rect",
+      "fillColor": "#FFFFFF"
+    },
+    {
+      "order": 18,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/tsvu9kni",
+      "id": "18",
+      "name": "metric-label-BrowseComp",
+      "bbox": [
+        1290,
+        370,
+        518,
+        24
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.5.0.0"
+      },
+      "geometry": "rect",
+      "text": "BrowseComp",
+      "textPreview": "BrowseComp",
+      "resolvedFontSize": 20,
+      "resolvedTextStyle": {
+        "fontSize": 20,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "BrowseComp"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "BrowseComp",
+          "runs": [
+            {
+              "index": 1,
+              "text": "BrowseComp",
+              "fontSize": 20,
+              "color": "#111318",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 19,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/47y1kre1",
+      "id": "19",
+      "name": "metric-current-BrowseComp",
+      "bbox": [
+        1290,
+        404,
+        518,
+        64
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.5.0.1"
+      },
+      "geometry": "rect",
+      "text": "84.4%",
+      "textPreview": "84.4%",
+      "resolvedFontSize": 52,
+      "resolvedTextStyle": {
+        "fontSize": 52,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "84.4%"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "84.4%",
+          "runs": [
+            {
+              "index": 1,
+              "text": "84.4%",
+              "fontSize": 52,
+              "color": "#F1C56A",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 20,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/g3ex0nux",
+      "id": "20",
+      "name": "metric-previous-BrowseComp",
+      "bbox": [
+        1290,
+        476,
+        518,
+        22
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.5.0.2"
+      },
+      "geometry": "rect",
+      "text": "GPT-5.4: 82.7%",
+      "textPreview": "GPT-5.4: 82.7%",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "fontSize": 18,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "GPT-5.4: 82.7%"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "GPT-5.4: 82.7%",
+          "runs": [
+            {
+              "index": 1,
+              "text": "GPT-5.4: 82.7%",
+              "fontSize": 18,
+              "color": "#5E6675"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 21,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/5o7qpg3e",
+      "id": "21",
+      "name": "metric-Tau2-bench Telecom",
+      "bbox": [
+        88,
+        678.8,
+        565.33,
+        309.2
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.6"
+      },
+      "geometry": "rect",
+      "fillColor": "#FFFFFF"
+    },
+    {
+      "order": 22,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/yxobm58z",
+      "id": "22",
+      "name": "metric-label-Tau2-bench Telecom",
+      "bbox": [
+        112,
+        702,
+        518,
+        24
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.6.0.0"
+      },
+      "geometry": "rect",
+      "text": "Tau2-bench Telecom",
+      "textPreview": "Tau2-bench Telecom",
+      "resolvedFontSize": 20,
+      "resolvedTextStyle": {
+        "fontSize": 20,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Tau2-bench Telecom"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Tau2-bench Telecom",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Tau2-bench Telecom",
+              "fontSize": 20,
+              "color": "#111318",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 23,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/nih4byhg",
+      "id": "23",
+      "name": "metric-current-Tau2-bench Telecom",
+      "bbox": [
+        112,
+        736,
+        518,
+        64
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.6.0.1"
+      },
+      "geometry": "rect",
+      "text": "98.0%",
+      "textPreview": "98.0%",
+      "resolvedFontSize": 52,
+      "resolvedTextStyle": {
+        "fontSize": 52,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "98.0%"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "98.0%",
+          "runs": [
+            {
+              "index": 1,
+              "text": "98.0%",
+              "fontSize": 52,
+              "color": "#7ED7F7",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 24,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/gr2p8nqx",
+      "id": "24",
+      "name": "metric-previous-Tau2-bench Telecom",
+      "bbox": [
+        112,
+        810,
+        518,
+        22
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.6.0.2"
+      },
+      "geometry": "rect",
+      "text": "GPT-5.4: 92.8%",
+      "textPreview": "GPT-5.4: 92.8%",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "fontSize": 18,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "GPT-5.4: 92.8%"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "GPT-5.4: 92.8%",
+          "runs": [
+            {
+              "index": 1,
+              "text": "GPT-5.4: 92.8%",
+              "fontSize": 18,
+              "color": "#5E6675"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 25,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/9cvixcze",
+      "id": "25",
+      "name": "metric-FrontierMath Tier 1-3",
+      "bbox": [
+        677.33,
+        678.8,
+        565.33,
+        309.2
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.7"
+      },
+      "geometry": "rect",
+      "fillColor": "#FFFFFF"
+    },
+    {
+      "order": 26,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ylc7u54z",
+      "id": "26",
+      "name": "metric-label-FrontierMath Tier 1-3",
+      "bbox": [
+        702,
+        702,
+        518,
+        24
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.7.0.0"
+      },
+      "geometry": "rect",
+      "text": "FrontierMath Tier 1-3",
+      "textPreview": "FrontierMath Tier 1-3",
+      "resolvedFontSize": 20,
+      "resolvedTextStyle": {
+        "fontSize": 20,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "FrontierMath Tier 1-3"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "FrontierMath Tier 1-3",
+          "runs": [
+            {
+              "index": 1,
+              "text": "FrontierMath Tier 1-3",
+              "fontSize": 20,
+              "color": "#111318",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/r65wjudg",
+      "id": "27",
+      "name": "metric-current-FrontierMath Tier 1-3",
+      "bbox": [
+        702,
+        736,
+        518,
+        64
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.7.0.1"
+      },
+      "geometry": "rect",
+      "text": "51.7%",
+      "textPreview": "51.7%",
+      "resolvedFontSize": 52,
+      "resolvedTextStyle": {
+        "fontSize": 52,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "51.7%"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "51.7%",
+          "runs": [
+            {
+              "index": 1,
+              "text": "51.7%",
+              "fontSize": 52,
+              "color": "#FF8E6E",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/gfmlkjm1",
+      "id": "28",
+      "name": "metric-previous-FrontierMath Tier 1-3",
+      "bbox": [
+        702,
+        810,
+        518,
+        22
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.7.0.2"
+      },
+      "geometry": "rect",
+      "text": "GPT-5.4: 47.6%",
+      "textPreview": "GPT-5.4: 47.6%",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "fontSize": 18,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "GPT-5.4: 47.6%"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "GPT-5.4: 47.6%",
+          "runs": [
+            {
+              "index": 1,
+              "text": "GPT-5.4: 47.6%",
+              "fontSize": 18,
+              "color": "#5E6675"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/90je9cvi",
+      "id": "29",
+      "name": "source-Selected evals: Term",
+      "bbox": [
+        1266,
+        678,
+        566,
+        310
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.8"
+      },
+      "geometry": "rect",
+      "text": "Selected evals: Terminal-Bench 2.0, GDPval, OSWorld-Verified, BrowseComp, Tau2-bench Telecom, FrontierMath Tier 1-3. Official OpenAI release tables.",
+      "textPreview": "Selected evals: Terminal-Bench 2.0, GDPval, OSWorld-Verified, BrowseComp, Tau2-bench Telecom, FrontierMath Tier 1-3. Official OpenAI rele...",
+      "resolvedFontSize": 11,
+      "resolvedTextStyle": {
+        "fontSize": 11,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Selected evals: Terminal-Bench 2.0, GDPval, OSWorld-Verified, BrowseComp, Tau2-bench Telecom, FrontierMath"
+          },
+          {
+            "index": 2,
+            "text": "Tier 1-3. Official OpenAI release tables."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Selected evals: Terminal-Bench 2.0, GDPval, OSWorld-Verified, BrowseComp, Tau2-bench Telecom, FrontierMath Tier 1-3. Official OpenAI release tables.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Selected evals: Terminal-Bench 2.0, GDPval, OSWorld-Verified, BrowseComp, Tau2-bench Telecom, FrontierMath Tier 1-3. Official OpenAI release tables.",
+              "fontSize": 11,
+              "color": "#5E6675"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "composeRuns": [
+    {
+      "index": 1,
+      "frame": {
+        "left": 0,
+        "top": 0,
+        "width": 1920,
+        "height": 1080
+      },
+      "baseUnit": 8,
+      "root": {
+        "path": "0",
+        "kind": "panel",
+        "name": "light-root",
+        "requestedSize": {
+          "width": {
+            "mode": "fill",
+            "value": 1
+          },
+          "height": {
+            "mode": "fill",
+            "value": 1
+          }
+        },
+        "intrinsicSize": {
+          "width": 0,
+          "height": 0
+        },
+        "frame": {
+          "left": 0,
+          "top": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "snappedFrame": {
+          "left": 0,
+          "top": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "children": [
+          {
+            "path": "0.0",
+            "kind": "grid",
+            "name": "bench-grid",
+            "requestedSize": {
+              "width": {
+                "mode": "fill",
+                "value": 1
+              },
+              "height": {
+                "mode": "fill",
+                "value": 1
+              }
+            },
+            "intrinsicSize": {
+              "width": 224,
+              "height": 322.4
+            },
+            "frame": {
+              "left": 0,
+              "top": 0,
+              "width": 1920,
+              "height": 1080
+            },
+            "children": [
+              {
+                "path": "0.0.0",
+                "kind": "column",
+                "name": "title-Selected benchmark snapshot",
+                "requestedSize": {
+                  "width": {
+                    "mode": "fill",
+                    "value": 1
+                  },
+                  "height": {
+                    "mode": "hug"
+                  }
+                },
+                "intrinsicSize": {
+                  "width": 969.63,
+                  "height": 114.4
+                },
+                "frame": {
+                  "left": 88,
+                  "top": 68,
+                  "width": 565.33,
+                  "height": 253.6
+                },
+                "children": [
+                  {
+                    "path": "0.0.0.0",
+                    "kind": "text",
+                    "name": "headline-Selected benchmark snapshot",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fill",
+                        "value": 1
+                      },
+                      "height": {
+                        "mode": "hug"
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 0,
+                      "height": 69.6
+                    },
+                    "frame": {
+                      "left": 88,
+                      "top": 68,
+                      "width": 565.33,
+                      "height": 208.8
+                    },
+                    "snappedFrame": {
+                      "left": 88,
+                      "top": 68,
+                      "width": 566,
+                      "height": 210
+                    },
+                    "children": [],
+                    "text": "Selected benchmark snapshot",
+                    "transform": "none",
+                    "element": {
+                      "aid": "sh/al87ed8b",
+                      "id": "2",
+                      "kind": "shape"
+                    }
+                  },
+                  {
+                    "path": "0.0.0.1",
+                    "kind": "text",
+                    "name": "subtitle-Selected benchmark snapshot",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "wrap",
+                        "max": 1320
+                      },
+                      "height": {
+                        "mode": "hug"
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 969.63,
+                      "height": 28.8
+                    },
+                    "frame": {
+                      "left": 88,
+                      "top": 292.8,
+                      "width": 969.63,
+                      "height": 28.8
+                    },
+                    "snappedFrame": {
+                      "left": 88,
+                      "top": 292,
+                      "width": 970,
+                      "height": 30
+                    },
+                    "children": [],
+                    "text": "A compact read of the strongest numbers in the release, comparing GPT-5.5 with GPT-5.4.",
+                    "transform": "none",
+                    "element": {
+                      "aid": "sh/z61032ls",
+                      "id": "3",
+                      "kind": "shape"
+                    }
+                  }
+                ],
+                "padding": {
+                  "top": 0,
+                  "right": 0,
+                  "bottom": 0,
+                  "left": 0
+                },
+                "gap": 16,
+                "effectiveGap": 16,
+                "justifyOffset": 0,
+                "align": "start",
+                "justify": "start",
+                "contentFrame": {
+                  "left": 88,
+                  "top": 68,
+                  "width": 565.33,
+                  "height": 253.6
+                },
+                "items": [
+                  {
+                    "path": "0.0.0.0",
+                    "frame": {
+                      "left": 88,
+                      "top": 68,
+                      "width": 565.33,
+                      "height": 208.8
+                    }
+                  },
+                  {
+                    "path": "0.0.0.1",
+                    "frame": {
+                      "left": 88,
+                      "top": 292.8,
+                      "width": 969.63,
+                      "height": 28.8
+                    }
+                  }
+                ]
+              },
+              {
+                "path": "0.0.1",
+                "kind": "text",
+                "name": "bench-kicker",
+                "requestedSize": {
+                  "width": {
+                    "mode": "fill",
+                    "value": 1
+                  },
+                  "height": {
+                    "mode": "hug"
+                  }
+                },
+                "intrinsicSize": {
+                  "width": 0,
+                  "height": 24
+                },
+                "frame": {
+                  "left": 677.33,
+                  "top": 68,
+                  "width": 565.33,
+                  "height": 253.6
+                },
+                "snappedFrame": {
+                  "left": 678,
+                  "top": 68,
+                  "width": 566,
+                  "height": 254
+                },
+                "children": [],
+                "text": "All values below come from the official evaluation tables in the article.",
+                "transform": "none",
+                "element": {
+                  "aid": "sh/sfil0rqd",
+                  "id": "4",
+                  "kind": "shape"
+                }
+              },
+              {
+                "path": "0.0.2",
+                "kind": "panel",
+                "name": "metric-Terminal-Bench 2.0",
+                "requestedSize": {
+                  "width": {
+                    "mode": "fill",
+                    "value": 1
+                  },
+                  "height": {
+                    "mode": "fill",
+                    "value": 1
+                  }
+                },
+                "intrinsicSize": {
+                  "width": 48,
+                  "height": 48
+                },
+                "frame": {
+                  "left": 1266.67,
+                  "top": 68,
+                  "width": 565.33,
+                  "height": 253.6
+                },
+                "snappedFrame": {
+                  "left": 1266.67,
+                  "top": 68,
+                  "width": 565.33,
+                  "height": 253.6
+                },
+                "children": [
+                  {
+                    "path": "0.0.2.0",
+                    "kind": "column",
+                    "name": "metric-col-Terminal-Bench 2.0",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fill",
+                        "value": 1
+                      },
+                      "height": {
+                        "mode": "fill",
+                        "value": 1
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 0,
+                      "height": 128
+                    },
+                    "frame": {
+                      "left": 1290.67,
+                      "top": 92,
+                      "width": 517.33,
+                      "height": 205.6
+                    },
+                    "children": [
+                      {
+                        "path": "0.0.2.0.0",
+                        "kind": "text",
+                        "name": "metric-label-Terminal-Bench 2.0",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "hug"
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 0,
+                          "height": 24
+                        },
+                        "frame": {
+                          "left": 1290.67,
+                          "top": 92,
+                          "width": 517.33,
+                          "height": 24
+                        },
+                        "snappedFrame": {
+                          "left": 1290,
+                          "top": 92,
+                          "width": 518,
+                          "height": 24
+                        },
+                        "children": [],
+                        "text": "Terminal-Bench 2.0",
+                        "transform": "none",
+                        "element": {
+                          "aid": "sh/a9w3m94f",
+                          "id": "6",
+                          "kind": "shape"
+                        }
+                      },
+                      {
+                        "path": "0.0.2.0.1",
+                        "kind": "text",
+                        "name": "metric-current-Terminal-Bench 2.0",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "hug"
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 0,
+                          "height": 62.4
+                        },
+                        "frame": {
+                          "left": 1290.67,
+                          "top": 126,
+                          "width": 517.33,
+                          "height": 62.4
+                        },
+                        "snappedFrame": {
+                          "left": 1290,
+                          "top": 126,
+                          "width": 518,
+                          "height": 64
+                        },
+                        "children": [],
+                        "text": "82.7%",
+                        "transform": "none",
+                        "element": {
+                          "aid": "sh/zupwb2hw",
+                          "id": "7",
+                          "kind": "shape"
+                        }
+                      },
+                      {
+                        "path": "0.0.2.0.2",
+                        "kind": "text",
+                        "name": "metric-previous-Terminal-Bench 2.0",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "hug"
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 0,
+                          "height": 21.6
+                        },
+                        "frame": {
+                          "left": 1290.67,
+                          "top": 198.4,
+                          "width": 517.33,
+                          "height": 21.6
+                        },
+                        "snappedFrame": {
+                          "left": 1290,
+                          "top": 198,
+                          "width": 518,
+                          "height": 22
+                        },
+                        "children": [],
+                        "text": "GPT-5.4: 75.1%",
+                        "transform": "none",
+                        "element": {
+                          "aid": "sh/obm58z25",
+                          "id": "8",
+                          "kind": "shape"
+                        }
+                      }
+                    ],
+                    "padding": {
+                      "top": 0,
+                      "right": 0,
+                      "bottom": 0,
+                      "left": 0
+                    },
+                    "gap": 10,
+                    "effectiveGap": 10,
+                    "justifyOffset": 0,
+                    "align": "start",
+                    "justify": "start",
+                    "contentFrame": {
+                      "left": 1290.67,
+                      "top": 92,
+                      "width": 517.33,
+                      "height": 205.6
+                    },
+                    "items": [
+                      {
+                        "path": "0.0.2.0.0",
+                        "frame": {
+                          "left": 1290.67,
+                          "top": 92,
+                          "width": 517.33,
+                          "height": 24
+                        }
+                      },
+                      {
+                        "path": "0.0.2.0.1",
+                        "frame": {
+                          "left": 1290.67,
+                          "top": 126,
+                          "width": 517.33,
+                          "height": 62.4
+                        }
+                      },
+                      {
+                        "path": "0.0.2.0.2",
+                        "frame": {
+                          "left": 1290.67,
+                          "top": 198.4,
+                          "width": 517.33,
+                          "height": 21.6
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "padding": {
+                  "top": 24,
+                  "right": 24,
+                  "bottom": 24,
+                  "left": 24
+                },
+                "align": "start",
+                "justify": "start",
+                "contentFrame": {
+                  "left": 1290.67,
+                  "top": 92,
+                  "width": 517.33,
+                  "height": 205.6
+                },
+                "element": {
+                  "aid": "sh/h0fepkzu",
+                  "id": "5",
+                  "kind": "shape"
+                }
+              },
+              {
+                "path": "0.0.3",
+                "kind": "panel",
+                "name": "metric-GDPval (wins or ties)",
+                "requestedSize": {
+                  "width": {
+                    "mode": "fill",
+                    "value": 1
+                  },
+                  "height": {
+                    "mode": "fill",
+                    "value": 1
+                  }
+                },
+                "intrinsicSize": {
+                  "width": 48,
+                  "height": 48
+                },
+                "frame": {
+                  "left": 88,
+                  "top": 345.6,
+                  "width": 565.33,
+                  "height": 309.2
+                },
+                "snappedFrame": {
+                  "left": 88,
+                  "top": 345.6,
+                  "width": 565.33,
+                  "height": 309.2
+                },
+                "children": [
+                  {
+                    "path": "0.0.3.0",
+                    "kind": "column",
+                    "name": "metric-col-GDPval (wins or ties)",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fill",
+                        "value": 1
+                      },
+                      "height": {
+                        "mode": "fill",
+                        "value": 1
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 0,
+                      "height": 128
+                    },
+                    "frame": {
+                      "left": 112,
+                      "top": 369.6,
+                      "width": 517.33,
+                      "height": 261.2
+                    },
+                    "children": [
+                      {
+                        "path": "0.0.3.0.0",
+                        "kind": "text",
+                        "name": "metric-label-GDPval (wins or ties)",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "hug"
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 0,
+                          "height": 24
+                        },
+                        "frame": {
+                          "left": 112,
+                          "top": 369.6,
+                          "width": 517.33,
+                          "height": 24
+                        },
+                        "snappedFrame": {
+                          "left": 112,
+                          "top": 370,
+                          "width": 518,
+                          "height": 24
+                        },
+                        "children": [],
+                        "text": "GDPval (wins or ties)",
+                        "transform": "none",
+                        "element": {
+                          "aid": "sh/t83itgfm",
+                          "id": "10",
+                          "kind": "shape"
+                        }
+                      },
+                      {
+                        "path": "0.0.3.0.1",
+                        "kind": "text",
+                        "name": "metric-current-GDPval (wins or ties)",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "hug"
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 0,
+                          "height": 62.4
+                        },
+                        "frame": {
+                          "left": 112,
+                          "top": 403.6,
+                          "width": 517.33,
+                          "height": 62.4
+                        },
+                        "snappedFrame": {
+                          "left": 112,
+                          "top": 404,
+                          "width": 518,
+                          "height": 64
+                        },
+                        "children": [],
+                        "text": "84.9%",
+                        "transform": "none",
+                        "element": {
+                          "aid": "sh/4nap4r65",
+                          "id": "11",
+                          "kind": "shape"
+                        }
+                      },
+                      {
+                        "path": "0.0.3.0.2",
+                        "kind": "text",
+                        "name": "metric-previous-GDPval (wins or ties)",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "hug"
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 0,
+                          "height": 21.6
+                        },
+                        "frame": {
+                          "left": 112,
+                          "top": 476,
+                          "width": 517.33,
+                          "height": 21.6
+                        },
+                        "snappedFrame": {
+                          "left": 112,
+                          "top": 476,
+                          "width": 518,
+                          "height": 22
+                        },
+                        "children": [],
+                        "text": "GPT-5.4: 83.0%",
+                        "transform": "none",
+                        "element": {
+                          "aid": "sh/b2hwfyxo",
+                          "id": "12",
+                          "kind": "shape"
+                        }
+                      }
+                    ],
+                    "padding": {
+                      "top": 0,
+                      "right": 0,
+                      "bottom": 0,
+                      "left": 0
+                    },
+                    "gap": 10,
+                    "effectiveGap": 10,
+                    "justifyOffset": 0,
+                    "align": "start",
+                    "justify": "start",
+                    "contentFrame": {
+                      "left": 112,
+                      "top": 369.6,
+                      "width": 517.33,
+                      "height": 261.2
+                    },
+                    "items": [
+                      {
+                        "path": "0.0.3.0.0",
+                        "frame": {
+                          "left": 112,
+                          "top": 369.6,
+                          "width": 517.33,
+                          "height": 24
+                        }
+                      },
+                      {
+                        "path": "0.0.3.0.1",
+                        "frame": {
+                          "left": 112,
+                          "top": 403.6,
+                          "width": 517.33,
+                          "height": 62.4
+                        }
+                      },
+                      {
+                        "path": "0.0.3.0.2",
+                        "frame": {
+                          "left": 112,
+                          "top": 476,
+                          "width": 517.33,
+                          "height": 21.6
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "padding": {
+                  "top": 24,
+                  "right": 24,
+                  "bottom": 24,
+                  "left": 24
+                },
+                "align": "start",
+                "justify": "start",
+                "contentFrame": {
+                  "left": 112,
+                  "top": 369.6,
+                  "width": 517.33,
+                  "height": 261.2
+                },
+                "element": {
+                  "aid": "sh/hwfyxobm",
+                  "id": "9",
+                  "kind": "shape"
+                }
+              },
+              {
+                "path": "0.0.4",
+                "kind": "panel",
+                "name": "metric-OSWorld-Verified",
+                "requestedSize": {
+                  "width": {
+                    "mode": "fill",
+                    "value": 1
+                  },
+                  "height": {
+                    "mode": "fill",
+                    "value": 1
+                  }
+                },
+                "intrinsicSize": {
+                  "width": 48,
+                  "height": 48
+                },
+                "frame": {
+                  "left": 677.33,
+                  "top": 345.6,
+                  "width": 565.33,
+                  "height": 309.2
+                },
+                "snappedFrame": {
+                  "left": 677.33,
+                  "top": 345.6,
+                  "width": 565.33,
+                  "height": 309.2
+                },
+                "children": [
+                  {
+                    "path": "0.0.4.0",
+                    "kind": "column",
+                    "name": "metric-col-OSWorld-Verified",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fill",
+                        "value": 1
+                      },
+                      "height": {
+                        "mode": "fill",
+                        "value": 1
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 0,
+                      "height": 128
+                    },
+                    "frame": {
+                      "left": 701.33,
+                      "top": 369.6,
+                      "width": 517.33,
+                      "height": 261.2
+                    },
+                    "children": [
+                      {
+                        "path": "0.0.4.0.0",
+                        "kind": "text",
+                        "name": "metric-label-OSWorld-Verified",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "hug"
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 0,
+                          "height": 24
+                        },
+                        "frame": {
+                          "left": 701.33,
+                          "top": 369.6,
+                          "width": 517.33,
+                          "height": 24
+                        },
+                        "snappedFrame": {
+                          "left": 702,
+                          "top": 370,
+                          "width": 518,
+                          "height": 24
+                        },
+                        "children": [],
+                        "text": "OSWorld-Verified",
+                        "transform": "none",
+                        "element": {
+                          "aid": "sh/twra5gbq",
+                          "id": "14",
+                          "kind": "shape"
+                        }
+                      },
+                      {
+                        "path": "0.0.4.0.1",
+                        "kind": "text",
+                        "name": "metric-current-OSWorld-Verified",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "hug"
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 0,
+                          "height": 62.4
+                        },
+                        "frame": {
+                          "left": 701.33,
+                          "top": 403.6,
+                          "width": 517.33,
+                          "height": 62.4
+                        },
+                        "snappedFrame": {
+                          "left": 702,
+                          "top": 404,
+                          "width": 518,
+                          "height": 64
+                        },
+                        "children": [],
+                        "text": "78.7%",
+                        "transform": "none",
+                        "element": {
+                          "aid": "sh/4byhgn29",
+                          "id": "15",
+                          "kind": "shape"
+                        }
+                      },
+                      {
+                        "path": "0.0.4.0.2",
+                        "kind": "text",
+                        "name": "metric-previous-OSWorld-Verified",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "hug"
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 0,
+                          "height": 21.6
+                        },
+                        "frame": {
+                          "left": 701.33,
+                          "top": 476,
+                          "width": 517.33,
+                          "height": 21.6
+                        },
+                        "snappedFrame": {
+                          "left": 702,
+                          "top": 476,
+                          "width": 518,
+                          "height": 22
+                        },
+                        "children": [],
+                        "text": "GPT-5.4: 75.0%",
+                        "transform": "none",
+                        "element": {
+                          "aid": "sh/bq1oryts",
+                          "id": "16",
+                          "kind": "shape"
+                        }
+                      }
+                    ],
+                    "padding": {
+                      "top": 0,
+                      "right": 0,
+                      "bottom": 0,
+                      "left": 0
+                    },
+                    "gap": 10,
+                    "effectiveGap": 10,
+                    "justifyOffset": 0,
+                    "align": "start",
+                    "justify": "start",
+                    "contentFrame": {
+                      "left": 701.33,
+                      "top": 369.6,
+                      "width": 517.33,
+                      "height": 261.2
+                    },
+                    "items": [
+                      {
+                        "path": "0.0.4.0.0",
+                        "frame": {
+                          "left": 701.33,
+                          "top": 369.6,
+                          "width": 517.33,
+                          "height": 24
+                        }
+                      },
+                      {
+                        "path": "0.0.4.0.1",
+                        "frame": {
+                          "left": 701.33,
+                          "top": 403.6,
+                          "width": 517.33,
+                          "height": 62.4
+                        }
+                      },
+                      {
+                        "path": "0.0.4.0.2",
+                        "frame": {
+                          "left": 701.33,
+                          "top": 476,
+                          "width": 517.33,
+                          "height": 21.6
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "padding": {
+                  "top": 24,
+                  "right": 24,
+                  "bottom": 24,
+                  "left": 24
+                },
+                "align": "start",
+                "justify": "start",
+                "contentFrame": {
+                  "left": 701.33,
+                  "top": 369.6,
+                  "width": 517.33,
+                  "height": 261.2
+                },
+                "element": {
+                  "aid": "sh/mhk3q5o7",
+                  "id": "13",
+                  "kind": "shape"
+                }
+              },
+              {
+                "path": "0.0.5",
+                "kind": "panel",
+                "name": "metric-BrowseComp",
+                "requestedSize": {
+                  "width": {
+                    "mode": "fill",
+                    "value": 1
+                  },
+                  "height": {
+                    "mode": "fill",
+                    "value": 1
+                  }
+                },
+                "intrinsicSize": {
+                  "width": 48,
+                  "height": 48
+                },
+                "frame": {
+                  "left": 1266.67,
+                  "top": 345.6,
+                  "width": 565.33,
+                  "height": 309.2
+                },
+                "snappedFrame": {
+                  "left": 1266.67,
+                  "top": 345.6,
+                  "width": 565.33,
+                  "height": 309.2
+                },
+                "children": [
+                  {
+                    "path": "0.0.5.0",
+                    "kind": "column",
+                    "name": "metric-col-BrowseComp",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fill",
+                        "value": 1
+                      },
+                      "height": {
+                        "mode": "fill",
+                        "value": 1
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 0,
+                      "height": 128
+                    },
+                    "frame": {
+                      "left": 1290.67,
+                      "top": 369.6,
+                      "width": 517.33,
+                      "height": 261.2
+                    },
+                    "children": [
+                      {
+                        "path": "0.0.5.0.0",
+                        "kind": "text",
+                        "name": "metric-label-BrowseComp",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "hug"
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 0,
+                          "height": 24
+                        },
+                        "frame": {
+                          "left": 1290.67,
+                          "top": 369.6,
+                          "width": 517.33,
+                          "height": 24
+                        },
+                        "snappedFrame": {
+                          "left": 1290,
+                          "top": 370,
+                          "width": 518,
+                          "height": 24
+                        },
+                        "children": [],
+                        "text": "BrowseComp",
+                        "transform": "none",
+                        "element": {
+                          "aid": "sh/tsvu9kni",
+                          "id": "18",
+                          "kind": "shape"
+                        }
+                      },
+                      {
+                        "path": "0.0.5.0.1",
+                        "kind": "text",
+                        "name": "metric-current-BrowseComp",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "hug"
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 0,
+                          "height": 62.4
+                        },
+                        "frame": {
+                          "left": 1290.67,
+                          "top": 403.6,
+                          "width": 517.33,
+                          "height": 62.4
+                        },
+                        "snappedFrame": {
+                          "left": 1290,
+                          "top": 404,
+                          "width": 518,
+                          "height": 64
+                        },
+                        "children": [],
+                        "text": "84.4%",
+                        "transform": "none",
+                        "element": {
+                          "aid": "sh/47y1kre1",
+                          "id": "19",
+                          "kind": "shape"
+                        }
+                      },
+                      {
+                        "path": "0.0.5.0.2",
+                        "kind": "text",
+                        "name": "metric-previous-BrowseComp",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "hug"
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 0,
+                          "height": 21.6
+                        },
+                        "frame": {
+                          "left": 1290.67,
+                          "top": 476,
+                          "width": 517.33,
+                          "height": 21.6
+                        },
+                        "snappedFrame": {
+                          "left": 1290,
+                          "top": 476,
+                          "width": 518,
+                          "height": 22
+                        },
+                        "children": [],
+                        "text": "GPT-5.4: 82.7%",
+                        "transform": "none",
+                        "element": {
+                          "aid": "sh/g3ex0nux",
+                          "id": "20",
+                          "kind": "shape"
+                        }
+                      }
+                    ],
+                    "padding": {
+                      "top": 0,
+                      "right": 0,
+                      "bottom": 0,
+                      "left": 0
+                    },
+                    "gap": 10,
+                    "effectiveGap": 10,
+                    "justifyOffset": 0,
+                    "align": "start",
+                    "justify": "start",
+                    "contentFrame": {
+                      "left": 1290.67,
+                      "top": 369.6,
+                      "width": 517.33,
+                      "height": 261.2
+                    },
+                    "items": [
+                      {
+                        "path": "0.0.5.0.0",
+                        "frame": {
+                          "left": 1290.67,
+                          "top": 369.6,
+                          "width": 517.33,
+                          "height": 24
+                        }
+                      },
+                      {
+                        "path": "0.0.5.0.1",
+                        "frame": {
+                          "left": 1290.67,
+                          "top": 403.6,
+                          "width": 517.33,
+                          "height": 62.4
+                        }
+                      },
+                      {
+                        "path": "0.0.5.0.2",
+                        "frame": {
+                          "left": 1290.67,
+                          "top": 476,
+                          "width": 517.33,
+                          "height": 21.6
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "padding": {
+                  "top": 24,
+                  "right": 24,
+                  "bottom": 24,
+                  "left": 24
+                },
+                "align": "start",
+                "justify": "start",
+                "contentFrame": {
+                  "left": 1290.67,
+                  "top": 369.6,
+                  "width": 517.33,
+                  "height": 261.2
+                },
+                "element": {
+                  "aid": "sh/m58z25kb",
+                  "id": "17",
+                  "kind": "shape"
+                }
+              },
+              {
+                "path": "0.0.6",
+                "kind": "panel",
+                "name": "metric-Tau2-bench Telecom",
+                "requestedSize": {
+                  "width": {
+                    "mode": "fill",
+                    "value": 1
+                  },
+                  "height": {
+                    "mode": "fill",
+                    "value": 1
+                  }
+                },
+                "intrinsicSize": {
+                  "width": 48,
+                  "height": 48
+                },
+                "frame": {
+                  "left": 88,
+                  "top": 678.8,
+                  "width": 565.33,
+                  "height": 309.2
+                },
+                "snappedFrame": {
+                  "left": 88,
+                  "top": 678.8,
+                  "width": 565.33,
+                  "height": 309.2
+                },
+                "children": [
+                  {
+                    "path": "0.0.6.0",
+                    "kind": "column",
+                    "name": "metric-col-Tau2-bench Telecom",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fill",
+                        "value": 1
+                      },
+                      "height": {
+                        "mode": "fill",
+                        "value": 1
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 0,
+                      "height": 128
+                    },
+                    "frame": {
+                      "left": 112,
+                      "top": 702.8,
+                      "width": 517.33,
+                      "height": 261.2
+                    },
+                    "children": [
+                      {
+                        "path": "0.0.6.0.0",
+                        "kind": "text",
+                        "name": "metric-label-Tau2-bench Telecom",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "hug"
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 0,
+                          "height": 24
+                        },
+                        "frame": {
+                          "left": 112,
+                          "top": 702.8,
+                          "width": 517.33,
+                          "height": 24
+                        },
+                        "snappedFrame": {
+                          "left": 112,
+                          "top": 702,
+                          "width": 518,
+                          "height": 24
+                        },
+                        "children": [],
+                        "text": "Tau2-bench Telecom",
+                        "transform": "none",
+                        "element": {
+                          "aid": "sh/yxobm58z",
+                          "id": "22",
+                          "kind": "shape"
+                        }
+                      },
+                      {
+                        "path": "0.0.6.0.1",
+                        "kind": "text",
+                        "name": "metric-current-Tau2-bench Telecom",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "hug"
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 0,
+                          "height": 62.4
+                        },
+                        "frame": {
+                          "left": 112,
+                          "top": 736.8,
+                          "width": 517.33,
+                          "height": 62.4
+                        },
+                        "snappedFrame": {
+                          "left": 112,
+                          "top": 736,
+                          "width": 518,
+                          "height": 64
+                        },
+                        "children": [],
+                        "text": "98.0%",
+                        "transform": "none",
+                        "element": {
+                          "aid": "sh/nih4byhg",
+                          "id": "23",
+                          "kind": "shape"
+                        }
+                      },
+                      {
+                        "path": "0.0.6.0.2",
+                        "kind": "text",
+                        "name": "metric-previous-Tau2-bench Telecom",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "hug"
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 0,
+                          "height": 21.6
+                        },
+                        "frame": {
+                          "left": 112,
+                          "top": 809.2,
+                          "width": 517.33,
+                          "height": 21.6
+                        },
+                        "snappedFrame": {
+                          "left": 112,
+                          "top": 810,
+                          "width": 518,
+                          "height": 22
+                        },
+                        "children": [],
+                        "text": "GPT-5.4: 92.8%",
+                        "transform": "none",
+                        "element": {
+                          "aid": "sh/gr2p8nqx",
+                          "id": "24",
+                          "kind": "shape"
+                        }
+                      }
+                    ],
+                    "padding": {
+                      "top": 0,
+                      "right": 0,
+                      "bottom": 0,
+                      "left": 0
+                    },
+                    "gap": 10,
+                    "effectiveGap": 10,
+                    "justifyOffset": 0,
+                    "align": "start",
+                    "justify": "start",
+                    "contentFrame": {
+                      "left": 112,
+                      "top": 702.8,
+                      "width": 517.33,
+                      "height": 261.2
+                    },
+                    "items": [
+                      {
+                        "path": "0.0.6.0.0",
+                        "frame": {
+                          "left": 112,
+                          "top": 702.8,
+                          "width": 517.33,
+                          "height": 24
+                        }
+                      },
+                      {
+                        "path": "0.0.6.0.1",
+                        "frame": {
+                          "left": 112,
+                          "top": 736.8,
+                          "width": 517.33,
+                          "height": 62.4
+                        }
+                      },
+                      {
+                        "path": "0.0.6.0.2",
+                        "frame": {
+                          "left": 112,
+                          "top": 809.2,
+                          "width": 517.33,
+                          "height": 21.6
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "padding": {
+                  "top": 24,
+                  "right": 24,
+                  "bottom": 24,
+                  "left": 24
+                },
+                "align": "start",
+                "justify": "start",
+                "contentFrame": {
+                  "left": 112,
+                  "top": 702.8,
+                  "width": 517.33,
+                  "height": 261.2
+                },
+                "element": {
+                  "aid": "sh/5o7qpg3e",
+                  "id": "21",
+                  "kind": "shape"
+                }
+              },
+              {
+                "path": "0.0.7",
+                "kind": "panel",
+                "name": "metric-FrontierMath Tier 1-3",
+                "requestedSize": {
+                  "width": {
+                    "mode": "fill",
+                    "value": 1
+                  },
+                  "height": {
+                    "mode": "fill",
+                    "value": 1
+                  }
+                },
+                "intrinsicSize": {
+                  "width": 48,
+                  "height": 48
+                },
+                "frame": {
+                  "left": 677.33,
+                  "top": 678.8,
+                  "width": 565.33,
+                  "height": 309.2
+                },
+                "snappedFrame": {
+                  "left": 677.33,
+                  "top": 678.8,
+                  "width": 565.33,
+                  "height": 309.2
+                },
+                "children": [
+                  {
+                    "path": "0.0.7.0",
+                    "kind": "column",
+                    "name": "metric-col-FrontierMath Tier 1-3",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fill",
+                        "value": 1
+                      },
+                      "height": {
+                        "mode": "fill",
+                        "value": 1
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 0,
+                      "height": 128
+                    },
+                    "frame": {
+                      "left": 701.33,
+                      "top": 702.8,
+                      "width": 517.33,
+                      "height": 261.2
+                    },
+                    "children": [
+                      {
+                        "path": "0.0.7.0.0",
+                        "kind": "text",
+                        "name": "metric-label-FrontierMath Tier 1-3",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "hug"
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 0,
+                          "height": 24
+                        },
+                        "frame": {
+                          "left": 701.33,
+                          "top": 702.8,
+                          "width": 517.33,
+                          "height": 24
+                        },
+                        "snappedFrame": {
+                          "left": 702,
+                          "top": 702,
+                          "width": 518,
+                          "height": 24
+                        },
+                        "children": [],
+                        "text": "FrontierMath Tier 1-3",
+                        "transform": "none",
+                        "element": {
+                          "aid": "sh/ylc7u54z",
+                          "id": "26",
+                          "kind": "shape"
+                        }
+                      },
+                      {
+                        "path": "0.0.7.0.1",
+                        "kind": "text",
+                        "name": "metric-current-FrontierMath Tier 1-3",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "hug"
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 0,
+                          "height": 62.4
+                        },
+                        "frame": {
+                          "left": 701.33,
+                          "top": 736.8,
+                          "width": 517.33,
+                          "height": 62.4
+                        },
+                        "snappedFrame": {
+                          "left": 702,
+                          "top": 736,
+                          "width": 518,
+                          "height": 64
+                        },
+                        "children": [],
+                        "text": "51.7%",
+                        "transform": "none",
+                        "element": {
+                          "aid": "sh/r65wjudg",
+                          "id": "27",
+                          "kind": "shape"
+                        }
+                      },
+                      {
+                        "path": "0.0.7.0.2",
+                        "kind": "text",
+                        "name": "metric-previous-FrontierMath Tier 1-3",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "hug"
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 0,
+                          "height": 21.6
+                        },
+                        "frame": {
+                          "left": 701.33,
+                          "top": 809.2,
+                          "width": 517.33,
+                          "height": 21.6
+                        },
+                        "snappedFrame": {
+                          "left": 702,
+                          "top": 810,
+                          "width": 518,
+                          "height": 22
+                        },
+                        "children": [],
+                        "text": "GPT-5.4: 47.6%",
+                        "transform": "none",
+                        "element": {
+                          "aid": "sh/gfmlkjm1",
+                          "id": "28",
+                          "kind": "shape"
+                        }
+                      }
+                    ],
+                    "padding": {
+                      "top": 0,
+                      "right": 0,
+                      "bottom": 0,
+                      "left": 0
+                    },
+                    "gap": 10,
+                    "effectiveGap": 10,
+                    "justifyOffset": 0,
+                    "align": "start",
+                    "justify": "start",
+                    "contentFrame": {
+                      "left": 701.33,
+                      "top": 702.8,
+                      "width": 517.33,
+                      "height": 261.2
+                    },
+                    "items": [
+                      {
+                        "path": "0.0.7.0.0",
+                        "frame": {
+                          "left": 701.33,
+                          "top": 702.8,
+                          "width": 517.33,
+                          "height": 24
+                        }
+                      },
+                      {
+                        "path": "0.0.7.0.1",
+                        "frame": {
+                          "left": 701.33,
+                          "top": 736.8,
+                          "width": 517.33,
+                          "height": 62.4
+                        }
+                      },
+                      {
+                        "path": "0.0.7.0.2",
+                        "frame": {
+                          "left": 701.33,
+                          "top": 809.2,
+                          "width": 517.33,
+                          "height": 21.6
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "padding": {
+                  "top": 24,
+                  "right": 24,
+                  "bottom": 24,
+                  "left": 24
+                },
+                "align": "start",
+                "justify": "start",
+                "contentFrame": {
+                  "left": 701.33,
+                  "top": 702.8,
+                  "width": 517.33,
+                  "height": 261.2
+                },
+                "element": {
+                  "aid": "sh/9cvixcze",
+                  "id": "25",
+                  "kind": "shape"
+                }
+              },
+              {
+                "path": "0.0.8",
+                "kind": "text",
+                "name": "source-Selected evals: Term",
+                "requestedSize": {
+                  "width": {
+                    "mode": "fill",
+                    "value": 1
+                  },
+                  "height": {
+                    "mode": "hug"
+                  }
+                },
+                "intrinsicSize": {
+                  "width": 0,
+                  "height": 13.2
+                },
+                "frame": {
+                  "left": 1266.67,
+                  "top": 678.8,
+                  "width": 565.33,
+                  "height": 309.2
+                },
+                "snappedFrame": {
+                  "left": 1266,
+                  "top": 678,
+                  "width": 566,
+                  "height": 310
+                },
+                "children": [],
+                "text": "Selected evals: Terminal-Bench 2.0, GDPval, OSWorld-Verified, BrowseComp, Tau2-bench Telecom, FrontierMath Tier 1-3. Official OpenAI release tables.",
+                "transform": "none",
+                "element": {
+                  "aid": "sh/90je9cvi",
+                  "id": "29",
+                  "kind": "shape"
+                }
+              }
+            ],
+            "padding": {
+              "top": 68,
+              "right": 88,
+              "bottom": 68,
+              "left": 88
+            },
+            "columnGap": 24,
+            "rowGap": 24,
+            "alignItems": "stretch",
+            "justifyItems": "stretch",
+            "contentFrame": {
+              "left": 88,
+              "top": 68,
+              "width": 1744,
+              "height": 944
+            },
+            "columns": [
+              {
+                "mode": "fr",
+                "value": 1
+              },
+              {
+                "mode": "fr",
+                "value": 1
+              },
+              {
+                "mode": "fr",
+                "value": 1
+              }
+            ],
+            "rows": [
+              "auto",
+              {
+                "mode": "fr",
+                "value": 1
+              },
+              {
+                "mode": "fr",
+                "value": 1
+              },
+              "auto"
+            ],
+            "autoRows": "auto",
+            "resolvedRows": [
+              "auto",
+              {
+                "mode": "fr",
+                "value": 1
+              },
+              {
+                "mode": "fr",
+                "value": 1
+              },
+              "auto"
+            ],
+            "columnSizes": [
+              565.33,
+              565.33,
+              565.33
+            ],
+            "rowSizes": [
+              253.6,
+              309.2,
+              309.2,
+              0
+            ],
+            "cells": [
+              {
+                "path": "0.0.0",
+                "column": 0,
+                "row": 0,
+                "columnSpan": 1,
+                "rowSpan": 1,
+                "cellFrame": {
+                  "left": 88,
+                  "top": 68,
+                  "width": 565.33,
+                  "height": 253.6
+                }
+              },
+              {
+                "path": "0.0.1",
+                "column": 1,
+                "row": 0,
+                "columnSpan": 1,
+                "rowSpan": 1,
+                "cellFrame": {
+                  "left": 677.33,
+                  "top": 68,
+                  "width": 565.33,
+                  "height": 253.6
+                }
+              },
+              {
+                "path": "0.0.2",
+                "column": 2,
+                "row": 0,
+                "columnSpan": 1,
+                "rowSpan": 1,
+                "cellFrame": {
+                  "left": 1266.67,
+                  "top": 68,
+                  "width": 565.33,
+                  "height": 253.6
+                }
+              },
+              {
+                "path": "0.0.3",
+                "column": 0,
+                "row": 1,
+                "columnSpan": 1,
+                "rowSpan": 1,
+                "cellFrame": {
+                  "left": 88,
+                  "top": 345.6,
+                  "width": 565.33,
+                  "height": 309.2
+                }
+              },
+              {
+                "path": "0.0.4",
+                "column": 1,
+                "row": 1,
+                "columnSpan": 1,
+                "rowSpan": 1,
+                "cellFrame": {
+                  "left": 677.33,
+                  "top": 345.6,
+                  "width": 565.33,
+                  "height": 309.2
+                }
+              },
+              {
+                "path": "0.0.5",
+                "column": 2,
+                "row": 1,
+                "columnSpan": 1,
+                "rowSpan": 1,
+                "cellFrame": {
+                  "left": 1266.67,
+                  "top": 345.6,
+                  "width": 565.33,
+                  "height": 309.2
+                }
+              },
+              {
+                "path": "0.0.6",
+                "column": 0,
+                "row": 2,
+                "columnSpan": 1,
+                "rowSpan": 1,
+                "cellFrame": {
+                  "left": 88,
+                  "top": 678.8,
+                  "width": 565.33,
+                  "height": 309.2
+                }
+              },
+              {
+                "path": "0.0.7",
+                "column": 1,
+                "row": 2,
+                "columnSpan": 1,
+                "rowSpan": 1,
+                "cellFrame": {
+                  "left": 677.33,
+                  "top": 678.8,
+                  "width": 565.33,
+                  "height": 309.2
+                }
+              },
+              {
+                "path": "0.0.8",
+                "column": 2,
+                "row": 2,
+                "columnSpan": 1,
+                "rowSpan": 1,
+                "cellFrame": {
+                  "left": 1266.67,
+                  "top": 678.8,
+                  "width": 565.33,
+                  "height": 309.2
+                }
+              }
+            ]
+          }
+        ],
+        "padding": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "align": "start",
+        "justify": "start",
+        "contentFrame": {
+          "left": 0,
+          "top": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "element": {
+          "aid": "sh/hcrmhk3q",
+          "id": "1",
+          "kind": "shape"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,2396 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/r8tuip",
+    "id": "r8tuip",
+    "slide": 6,
+    "layoutId": "731f0c31-8cf1-4569-a1cd-0ecf88bd6e39",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "25acd4c0-cfa9-4606-a955-4ddadf1ca41d",
+    "masterLayoutName": "Master",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "+mn-lt"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "731f0c31-8cf1-4569-a1cd-0ecf88bd6e39",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "25acd4c0-cfa9-4606-a955-4ddadf1ca41d",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "25acd4c0-cfa9-4606-a955-4ddadf1ca41d",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/al87ed8b",
+      "id": "1",
+      "name": "light-root",
+      "bbox": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0"
+      },
+      "geometry": "rect",
+      "fillColor": "#F6F3ED"
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/hcrmhk3q",
+      "id": "2",
+      "name": "headline-Safety and cybersecurity are part of the launch story",
+      "bbox": [
+        88,
+        68,
+        854,
+        140
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.0.0"
+      },
+      "geometry": "rect",
+      "text": "Safety and cybersecurity are part of the launch story",
+      "textPreview": "Safety and cybersecurity are part of the launch story",
+      "resolvedFontSize": 58,
+      "resolvedTextStyle": {
+        "fontSize": 58,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Safety and cybersecurity are"
+          },
+          {
+            "index": 2,
+            "text": "part of the launch story"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Safety and cybersecurity are part of the launch story",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Safety and cybersecurity are part of the launch story",
+              "fontSize": 58,
+              "color": "#111318",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/orytsvu9",
+      "id": "3",
+      "name": "subtitle-Safety and cybersecurity are part of the launch story",
+      "bbox": [
+        88,
+        224,
+        1220,
+        58
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.0.1"
+      },
+      "geometry": "rect",
+      "text": "The article does not frame GPT-5.5 as an unconstrained capability jump. It frames launch access, safeguards, and trusted-use controls together.",
+      "textPreview": "The article does not frame GPT-5.5 as an unconstrained capability jump. It frames launch access, safeguards, and trusted-use controls tog...",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "The article does not frame GPT-5.5 as an unconstrained capability jump. It frames launch access, safeguards,"
+          },
+          {
+            "index": 2,
+            "text": "and trusted-use controls together."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "The article does not frame GPT-5.5 as an unconstrained capability jump. It frames launch access, safeguards, and trusted-use controls together.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "The article does not frame GPT-5.5 as an unconstrained capability jump. It frames launch access, safeguards, and trusted-use controls together.",
+              "fontSize": 24,
+              "color": "#111318"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/zupwb2hw",
+      "id": "4",
+      "name": "safety-kicker",
+      "bbox": [
+        978,
+        68,
+        854,
+        214
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.1"
+      },
+      "geometry": "rect",
+      "text": "Exact release posture",
+      "textPreview": "Exact release posture",
+      "resolvedFontSize": 22,
+      "resolvedTextStyle": {
+        "fontSize": 22,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Exact release posture"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Exact release posture",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Exact release posture",
+              "fontSize": 22,
+              "color": "#FF8E6E",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/a9w3m94f",
+      "id": "5",
+      "name": "card-Strongest safeguards to date",
+      "bbox": [
+        88,
+        308.8,
+        854,
+        320
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.2.0"
+      },
+      "geometry": "rect",
+      "fillColor": "#FFFFFF"
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/h0fepkzu",
+      "id": "6",
+      "name": "card-title-Strongest safeguards to date",
+      "bbox": [
+        112,
+        332,
+        806,
+        30
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.2.0.0.0"
+      },
+      "geometry": "rect",
+      "text": "Strongest safeguards to date",
+      "textPreview": "Strongest safeguards to date",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Strongest safeguards to date"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Strongest safeguards to date",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Strongest safeguards to date",
+              "fontSize": 24,
+              "color": "#111318",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/sfil0rqd",
+      "id": "7",
+      "name": "card-rule-Strongest safeguards to date",
+      "bbox": [
+        112,
+        374,
+        88,
+        4
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.2.0.0.1"
+      },
+      "geometry": "rect",
+      "fillColor": "#7ED7F7",
+      "lineColor": "#7ED7F7",
+      "lineWidth": 0
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/zqtcj6to",
+      "id": "8",
+      "name": "card-body-Strongest safeguards to date",
+      "bbox": [
+        112,
+        390,
+        806,
+        46
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.2.0.0.2"
+      },
+      "geometry": "rect",
+      "text": "OpenAI says GPT-5.5 launched with its strongest safeguards so far and went through the full preparedness and governance process before release.",
+      "textPreview": "OpenAI says GPT-5.5 launched with its strongest safeguards so far and went through the full preparedness and governance process before re...",
+      "resolvedFontSize": 19,
+      "resolvedTextStyle": {
+        "fontSize": 19,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "OpenAI says GPT-5.5 launched with its strongest safeguards so far and went through the full"
+          },
+          {
+            "index": 2,
+            "text": "preparedness and governance process before release."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "OpenAI says GPT-5.5 launched with its strongest safeguards so far and went through the full preparedness and governance process before release.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "OpenAI says GPT-5.5 launched with its strongest safeguards so far and went through the full preparedness and governance process before release.",
+              "fontSize": 19,
+              "color": "#111318"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/65wjudg7",
+      "id": "9",
+      "name": "card-High, not Critical",
+      "bbox": [
+        88,
+        650.8,
+        854,
+        320
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.2.1"
+      },
+      "geometry": "rect",
+      "fillColor": "#FFFFFF"
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/g3ex0nux",
+      "id": "10",
+      "name": "card-title-High, not Critical",
+      "bbox": [
+        112,
+        674,
+        806,
+        30
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.2.1.0.0"
+      },
+      "geometry": "rect",
+      "text": "High, not Critical",
+      "textPreview": "High, not Critical",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "High, not Critical"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "High, not Critical",
+          "runs": [
+            {
+              "index": 1,
+              "text": "High, not Critical",
+              "fontSize": 24,
+              "color": "#111318",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/5o7qpg3e",
+      "id": "11",
+      "name": "card-rule-High, not Critical",
+      "bbox": [
+        112,
+        716,
+        88,
+        4
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.2.1.0.1"
+      },
+      "geometry": "rect",
+      "fillColor": "#F1C56A",
+      "lineColor": "#F1C56A",
+      "lineWidth": 0
+    },
+    {
+      "order": 12,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/yxobm58z",
+      "id": "12",
+      "name": "card-body-High, not Critical",
+      "bbox": [
+        112,
+        732,
+        806,
+        46
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.2.1.0.2"
+      },
+      "geometry": "rect",
+      "text": "Biological/chemical and cybersecurity capabilities are treated as High under the Preparedness Framework. The article explicitly says GPT-5.5 did not reach Critical cyber capability.",
+      "textPreview": "Biological/chemical and cybersecurity capabilities are treated as High under the Preparedness Framework. The article explicitly says GPT-...",
+      "resolvedFontSize": 19,
+      "resolvedTextStyle": {
+        "fontSize": 19,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Biological/chemical and cybersecurity capabilities are treated as High under the Preparedness"
+          },
+          {
+            "index": 2,
+            "text": "Framework. The article explicitly says GPT-5.5 did not reach Critical cyber capability."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Biological/chemical and cybersecurity capabilities are treated as High under the Preparedness Framework. The article explicitly says GPT-5.5 did not reach Critical cyber capability.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Biological/chemical and cybersecurity capabilities are treated as High under the Preparedness Framework. The article explicitly says GPT-5.5 did not reach Critical cyber capability.",
+              "fontSize": 19,
+              "color": "#111318"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/nih4byhg",
+      "id": "13",
+      "name": "card-Tighter cyber controls",
+      "bbox": [
+        978,
+        308.8,
+        854,
+        320
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.3.0"
+      },
+      "geometry": "rect",
+      "fillColor": "#FFFFFF"
+    },
+    {
+      "order": 14,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/gr2p8nqx",
+      "id": "14",
+      "name": "card-title-Tighter cyber controls",
+      "bbox": [
+        1002,
+        332,
+        806,
+        30
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.3.0.0.0"
+      },
+      "geometry": "rect",
+      "text": "Tighter cyber controls",
+      "textPreview": "Tighter cyber controls",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Tighter cyber controls"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Tighter cyber controls",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Tighter cyber controls",
+              "fontSize": 24,
+              "color": "#111318",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/9cvixcze",
+      "id": "15",
+      "name": "card-rule-Tighter cyber controls",
+      "bbox": [
+        1002,
+        374,
+        88,
+        4
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.3.0.0.1"
+      },
+      "geometry": "rect",
+      "fillColor": "#FF8E6E",
+      "lineColor": "#FF8E6E",
+      "lineWidth": 0
+    },
+    {
+      "order": 16,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ylc7u54z",
+      "id": "16",
+      "name": "card-body-Tighter cyber controls",
+      "bbox": [
+        1002,
+        390,
+        806,
+        46
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.3.0.0.2"
+      },
+      "geometry": "rect",
+      "text": "The release describes stricter classifiers, tighter controls around higher-risk cyber requests, and additional protections for repeated misuse.",
+      "textPreview": "The release describes stricter classifiers, tighter controls around higher-risk cyber requests, and additional protections for repeated m...",
+      "resolvedFontSize": 19,
+      "resolvedTextStyle": {
+        "fontSize": 19,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "The release describes stricter classifiers, tighter controls around higher-risk cyber requests,"
+          },
+          {
+            "index": 2,
+            "text": "and additional protections for repeated misuse."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "The release describes stricter classifiers, tighter controls around higher-risk cyber requests, and additional protections for repeated misuse.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "The release describes stricter classifiers, tighter controls around higher-risk cyber requests, and additional protections for repeated misuse.",
+              "fontSize": 19,
+              "color": "#111318"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/r65wjudg",
+      "id": "17",
+      "name": "card-Trusted access path",
+      "bbox": [
+        978,
+        650.8,
+        854,
+        320
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.3.1"
+      },
+      "geometry": "rect",
+      "fillColor": "#FFFFFF"
+    },
+    {
+      "order": 18,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/gfmlkjm1",
+      "id": "18",
+      "name": "card-title-Trusted access path",
+      "bbox": [
+        1002,
+        674,
+        806,
+        30
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.3.1.0.0"
+      },
+      "geometry": "rect",
+      "text": "Trusted access path",
+      "textPreview": "Trusted access path",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Trusted access path"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Trusted access path",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Trusted access path",
+              "fontSize": 24,
+              "color": "#111318",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 19,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/90je9cvi",
+      "id": "19",
+      "name": "card-rule-Trusted access path",
+      "bbox": [
+        1002,
+        716,
+        88,
+        4
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.3.1.0.1"
+      },
+      "geometry": "rect",
+      "fillColor": "#B7E36A",
+      "lineColor": "#B7E36A",
+      "lineWidth": 0
+    },
+    {
+      "order": 20,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/t83itgfm",
+      "id": "20",
+      "name": "card-body-Trusted access path",
+      "bbox": [
+        1002,
+        732,
+        806,
+        46
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.3.1.0.2"
+      },
+      "geometry": "rect",
+      "text": "Trusted Access for Cyber is presented as the mechanism for verified defensive users who need fewer restrictions for legitimate security work.",
+      "textPreview": "Trusted Access for Cyber is presented as the mechanism for verified defensive users who need fewer restrictions for legitimate security w...",
+      "resolvedFontSize": 19,
+      "resolvedTextStyle": {
+        "fontSize": 19,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Trusted Access for Cyber is presented as the mechanism for verified defensive users who need"
+          },
+          {
+            "index": 2,
+            "text": "fewer restrictions for legitimate security work."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Trusted Access for Cyber is presented as the mechanism for verified defensive users who need fewer restrictions for legitimate security work.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Trusted Access for Cyber is presented as the mechanism for verified defensive users who need fewer restrictions for legitimate security work.",
+              "fontSize": 19,
+              "color": "#111318"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 21,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/4nap4r65",
+      "id": "21",
+      "name": "source-Sources: release lin",
+      "bbox": [
+        88,
+        998,
+        854,
+        14
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.4"
+      },
+      "geometry": "rect",
+      "text": "Sources: release lines 302-316 and the April 24, 2026 update linking the revised system card.",
+      "textPreview": "Sources: release lines 302-316 and the April 24, 2026 update linking the revised system card.",
+      "resolvedFontSize": 11,
+      "resolvedTextStyle": {
+        "fontSize": 11,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Sources: release lines 302-316 and the April 24, 2026 update linking the revised system card."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Sources: release lines 302-316 and the April 24, 2026 update linking the revised system card.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Sources: release lines 302-316 and the April 24, 2026 update linking the revised system card.",
+              "fontSize": 11,
+              "color": "#5E6675"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "composeRuns": [
+    {
+      "index": 1,
+      "frame": {
+        "left": 0,
+        "top": 0,
+        "width": 1920,
+        "height": 1080
+      },
+      "baseUnit": 8,
+      "root": {
+        "path": "0",
+        "kind": "panel",
+        "name": "light-root",
+        "requestedSize": {
+          "width": {
+            "mode": "fill",
+            "value": 1
+          },
+          "height": {
+            "mode": "fill",
+            "value": 1
+          }
+        },
+        "intrinsicSize": {
+          "width": 0,
+          "height": 0
+        },
+        "frame": {
+          "left": 0,
+          "top": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "snappedFrame": {
+          "left": 0,
+          "top": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "children": [
+          {
+            "path": "0.0",
+            "kind": "grid",
+            "name": "safety-grid",
+            "requestedSize": {
+              "width": {
+                "mode": "fill",
+                "value": 1
+              },
+              "height": {
+                "mode": "fill",
+                "value": 1
+              }
+            },
+            "intrinsicSize": {
+              "width": 212,
+              "height": 348.4
+            },
+            "frame": {
+              "left": 0,
+              "top": 0,
+              "width": 1920,
+              "height": 1080
+            },
+            "children": [
+              {
+                "path": "0.0.0",
+                "kind": "column",
+                "name": "title-Safety and cybersecurity are part of the launch story",
+                "requestedSize": {
+                  "width": {
+                    "mode": "fill",
+                    "value": 1
+                  },
+                  "height": {
+                    "mode": "hug"
+                  }
+                },
+                "intrinsicSize": {
+                  "width": 1220.77,
+                  "height": 143.2
+                },
+                "frame": {
+                  "left": 88,
+                  "top": 68,
+                  "width": 854,
+                  "height": 212.8
+                },
+                "children": [
+                  {
+                    "path": "0.0.0.0",
+                    "kind": "text",
+                    "name": "headline-Safety and cybersecurity are part of the launch story",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fill",
+                        "value": 1
+                      },
+                      "height": {
+                        "mode": "hug"
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 0,
+                      "height": 69.6
+                    },
+                    "frame": {
+                      "left": 88,
+                      "top": 68,
+                      "width": 854,
+                      "height": 139.2
+                    },
+                    "snappedFrame": {
+                      "left": 88,
+                      "top": 68,
+                      "width": 854,
+                      "height": 140
+                    },
+                    "children": [],
+                    "text": "Safety and cybersecurity are part of the launch story",
+                    "transform": "none",
+                    "element": {
+                      "aid": "sh/hcrmhk3q",
+                      "id": "2",
+                      "kind": "shape"
+                    }
+                  },
+                  {
+                    "path": "0.0.0.1",
+                    "kind": "text",
+                    "name": "subtitle-Safety and cybersecurity are part of the launch story",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "wrap",
+                        "max": 1320
+                      },
+                      "height": {
+                        "mode": "hug"
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 1220.77,
+                      "height": 57.6
+                    },
+                    "frame": {
+                      "left": 88,
+                      "top": 223.2,
+                      "width": 1220.77,
+                      "height": 57.6
+                    },
+                    "snappedFrame": {
+                      "left": 88,
+                      "top": 224,
+                      "width": 1220,
+                      "height": 58
+                    },
+                    "children": [],
+                    "text": "The article does not frame GPT-5.5 as an unconstrained capability jump. It frames launch access, safeguards, and trusted-use controls together.",
+                    "transform": "none",
+                    "element": {
+                      "aid": "sh/orytsvu9",
+                      "id": "3",
+                      "kind": "shape"
+                    }
+                  }
+                ],
+                "padding": {
+                  "top": 0,
+                  "right": 0,
+                  "bottom": 0,
+                  "left": 0
+                },
+                "gap": 16,
+                "effectiveGap": 16,
+                "justifyOffset": 0,
+                "align": "start",
+                "justify": "start",
+                "contentFrame": {
+                  "left": 88,
+                  "top": 68,
+                  "width": 854,
+                  "height": 212.8
+                },
+                "items": [
+                  {
+                    "path": "0.0.0.0",
+                    "frame": {
+                      "left": 88,
+                      "top": 68,
+                      "width": 854,
+                      "height": 139.2
+                    }
+                  },
+                  {
+                    "path": "0.0.0.1",
+                    "frame": {
+                      "left": 88,
+                      "top": 223.2,
+                      "width": 1220.77,
+                      "height": 57.6
+                    }
+                  }
+                ]
+              },
+              {
+                "path": "0.0.1",
+                "kind": "text",
+                "name": "safety-kicker",
+                "requestedSize": {
+                  "width": {
+                    "mode": "fill",
+                    "value": 1
+                  },
+                  "height": {
+                    "mode": "hug"
+                  }
+                },
+                "intrinsicSize": {
+                  "width": 0,
+                  "height": 26.4
+                },
+                "frame": {
+                  "left": 978,
+                  "top": 68,
+                  "width": 854,
+                  "height": 212.8
+                },
+                "snappedFrame": {
+                  "left": 978,
+                  "top": 68,
+                  "width": 854,
+                  "height": 214
+                },
+                "children": [],
+                "text": "Exact release posture",
+                "transform": "none",
+                "element": {
+                  "aid": "sh/zupwb2hw",
+                  "id": "4",
+                  "kind": "shape"
+                }
+              },
+              {
+                "path": "0.0.2",
+                "kind": "column",
+                "name": "safety-left",
+                "requestedSize": {
+                  "width": {
+                    "mode": "fill",
+                    "value": 1
+                  },
+                  "height": {
+                    "mode": "fill",
+                    "value": 1
+                  }
+                },
+                "intrinsicSize": {
+                  "width": 0,
+                  "height": 22
+                },
+                "frame": {
+                  "left": 88,
+                  "top": 308.8,
+                  "width": 854,
+                  "height": 662
+                },
+                "children": [
+                  {
+                    "path": "0.0.2.0",
+                    "kind": "panel",
+                    "name": "card-Strongest safeguards to date",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fill",
+                        "value": 1
+                      },
+                      "height": {
+                        "mode": "fill",
+                        "value": 1
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 48,
+                      "height": 48
+                    },
+                    "frame": {
+                      "left": 88,
+                      "top": 308.8,
+                      "width": 854,
+                      "height": 320
+                    },
+                    "snappedFrame": {
+                      "left": 88,
+                      "top": 308.8,
+                      "width": 854,
+                      "height": 320
+                    },
+                    "children": [
+                      {
+                        "path": "0.0.2.0.0",
+                        "kind": "column",
+                        "name": "card-col-Strongest safeguards to date",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "fill",
+                            "value": 1
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 88,
+                          "height": 79.6
+                        },
+                        "frame": {
+                          "left": 112,
+                          "top": 332.8,
+                          "width": 806,
+                          "height": 272
+                        },
+                        "children": [
+                          {
+                            "path": "0.0.2.0.0.0",
+                            "kind": "text",
+                            "name": "card-title-Strongest safeguards to date",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fill",
+                                "value": 1
+                              },
+                              "height": {
+                                "mode": "hug"
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 0,
+                              "height": 28.8
+                            },
+                            "frame": {
+                              "left": 112,
+                              "top": 332.8,
+                              "width": 806,
+                              "height": 28.8
+                            },
+                            "snappedFrame": {
+                              "left": 112,
+                              "top": 332,
+                              "width": 806,
+                              "height": 30
+                            },
+                            "children": [],
+                            "text": "Strongest safeguards to date",
+                            "transform": "none",
+                            "element": {
+                              "aid": "sh/h0fepkzu",
+                              "id": "6",
+                              "kind": "shape"
+                            }
+                          },
+                          {
+                            "path": "0.0.2.0.0.1",
+                            "kind": "rule",
+                            "name": "card-rule-Strongest safeguards to date",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fixed",
+                                "value": 88
+                              },
+                              "height": {
+                                "mode": "fixed",
+                                "value": 4
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 88,
+                              "height": 4
+                            },
+                            "frame": {
+                              "left": 112,
+                              "top": 373.6,
+                              "width": 88,
+                              "height": 4
+                            },
+                            "snappedFrame": {
+                              "left": 112,
+                              "top": 374,
+                              "width": 88,
+                              "height": 4
+                            },
+                            "children": [],
+                            "weight": 4,
+                            "element": {
+                              "aid": "sh/sfil0rqd",
+                              "id": "7",
+                              "kind": "shape"
+                            }
+                          },
+                          {
+                            "path": "0.0.2.0.0.2",
+                            "kind": "text",
+                            "name": "card-body-Strongest safeguards to date",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fill",
+                                "value": 1
+                              },
+                              "height": {
+                                "mode": "hug"
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 0,
+                              "height": 22.8
+                            },
+                            "frame": {
+                              "left": 112,
+                              "top": 389.6,
+                              "width": 806,
+                              "height": 45.6
+                            },
+                            "snappedFrame": {
+                              "left": 112,
+                              "top": 390,
+                              "width": 806,
+                              "height": 46
+                            },
+                            "children": [],
+                            "text": "OpenAI says GPT-5.5 launched with its strongest safeguards so far and went through the full preparedness and governance process before release.",
+                            "transform": "none",
+                            "element": {
+                              "aid": "sh/zqtcj6to",
+                              "id": "8",
+                              "kind": "shape"
+                            }
+                          }
+                        ],
+                        "padding": {
+                          "top": 0,
+                          "right": 0,
+                          "bottom": 0,
+                          "left": 0
+                        },
+                        "gap": 12,
+                        "effectiveGap": 12,
+                        "justifyOffset": 0,
+                        "align": "start",
+                        "justify": "start",
+                        "contentFrame": {
+                          "left": 112,
+                          "top": 332.8,
+                          "width": 806,
+                          "height": 272
+                        },
+                        "items": [
+                          {
+                            "path": "0.0.2.0.0.0",
+                            "frame": {
+                              "left": 112,
+                              "top": 332.8,
+                              "width": 806,
+                              "height": 28.8
+                            }
+                          },
+                          {
+                            "path": "0.0.2.0.0.1",
+                            "frame": {
+                              "left": 112,
+                              "top": 373.6,
+                              "width": 88,
+                              "height": 4
+                            }
+                          },
+                          {
+                            "path": "0.0.2.0.0.2",
+                            "frame": {
+                              "left": 112,
+                              "top": 389.6,
+                              "width": 806,
+                              "height": 45.6
+                            }
+                          }
+                        ]
+                      }
+                    ],
+                    "padding": {
+                      "top": 24,
+                      "right": 24,
+                      "bottom": 24,
+                      "left": 24
+                    },
+                    "align": "start",
+                    "justify": "start",
+                    "contentFrame": {
+                      "left": 112,
+                      "top": 332.8,
+                      "width": 806,
+                      "height": 272
+                    },
+                    "element": {
+                      "aid": "sh/a9w3m94f",
+                      "id": "5",
+                      "kind": "shape"
+                    }
+                  },
+                  {
+                    "path": "0.0.2.1",
+                    "kind": "panel",
+                    "name": "card-High, not Critical",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fill",
+                        "value": 1
+                      },
+                      "height": {
+                        "mode": "fill",
+                        "value": 1
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 48,
+                      "height": 48
+                    },
+                    "frame": {
+                      "left": 88,
+                      "top": 650.8,
+                      "width": 854,
+                      "height": 320
+                    },
+                    "snappedFrame": {
+                      "left": 88,
+                      "top": 650.8,
+                      "width": 854,
+                      "height": 320
+                    },
+                    "children": [
+                      {
+                        "path": "0.0.2.1.0",
+                        "kind": "column",
+                        "name": "card-col-High, not Critical",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "fill",
+                            "value": 1
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 88,
+                          "height": 79.6
+                        },
+                        "frame": {
+                          "left": 112,
+                          "top": 674.8,
+                          "width": 806,
+                          "height": 272
+                        },
+                        "children": [
+                          {
+                            "path": "0.0.2.1.0.0",
+                            "kind": "text",
+                            "name": "card-title-High, not Critical",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fill",
+                                "value": 1
+                              },
+                              "height": {
+                                "mode": "hug"
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 0,
+                              "height": 28.8
+                            },
+                            "frame": {
+                              "left": 112,
+                              "top": 674.8,
+                              "width": 806,
+                              "height": 28.8
+                            },
+                            "snappedFrame": {
+                              "left": 112,
+                              "top": 674,
+                              "width": 806,
+                              "height": 30
+                            },
+                            "children": [],
+                            "text": "High, not Critical",
+                            "transform": "none",
+                            "element": {
+                              "aid": "sh/g3ex0nux",
+                              "id": "10",
+                              "kind": "shape"
+                            }
+                          },
+                          {
+                            "path": "0.0.2.1.0.1",
+                            "kind": "rule",
+                            "name": "card-rule-High, not Critical",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fixed",
+                                "value": 88
+                              },
+                              "height": {
+                                "mode": "fixed",
+                                "value": 4
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 88,
+                              "height": 4
+                            },
+                            "frame": {
+                              "left": 112,
+                              "top": 715.6,
+                              "width": 88,
+                              "height": 4
+                            },
+                            "snappedFrame": {
+                              "left": 112,
+                              "top": 716,
+                              "width": 88,
+                              "height": 4
+                            },
+                            "children": [],
+                            "weight": 4,
+                            "element": {
+                              "aid": "sh/5o7qpg3e",
+                              "id": "11",
+                              "kind": "shape"
+                            }
+                          },
+                          {
+                            "path": "0.0.2.1.0.2",
+                            "kind": "text",
+                            "name": "card-body-High, not Critical",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fill",
+                                "value": 1
+                              },
+                              "height": {
+                                "mode": "hug"
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 0,
+                              "height": 22.8
+                            },
+                            "frame": {
+                              "left": 112,
+                              "top": 731.6,
+                              "width": 806,
+                              "height": 45.6
+                            },
+                            "snappedFrame": {
+                              "left": 112,
+                              "top": 732,
+                              "width": 806,
+                              "height": 46
+                            },
+                            "children": [],
+                            "text": "Biological/chemical and cybersecurity capabilities are treated as High under the Preparedness Framework. The article explicitly says GPT-5.5 did not reach Critical cyber capability.",
+                            "transform": "none",
+                            "element": {
+                              "aid": "sh/yxobm58z",
+                              "id": "12",
+                              "kind": "shape"
+                            }
+                          }
+                        ],
+                        "padding": {
+                          "top": 0,
+                          "right": 0,
+                          "bottom": 0,
+                          "left": 0
+                        },
+                        "gap": 12,
+                        "effectiveGap": 12,
+                        "justifyOffset": 0,
+                        "align": "start",
+                        "justify": "start",
+                        "contentFrame": {
+                          "left": 112,
+                          "top": 674.8,
+                          "width": 806,
+                          "height": 272
+                        },
+                        "items": [
+                          {
+                            "path": "0.0.2.1.0.0",
+                            "frame": {
+                              "left": 112,
+                              "top": 674.8,
+                              "width": 806,
+                              "height": 28.8
+                            }
+                          },
+                          {
+                            "path": "0.0.2.1.0.1",
+                            "frame": {
+                              "left": 112,
+                              "top": 715.6,
+                              "width": 88,
+                              "height": 4
+                            }
+                          },
+                          {
+                            "path": "0.0.2.1.0.2",
+                            "frame": {
+                              "left": 112,
+                              "top": 731.6,
+                              "width": 806,
+                              "height": 45.6
+                            }
+                          }
+                        ]
+                      }
+                    ],
+                    "padding": {
+                      "top": 24,
+                      "right": 24,
+                      "bottom": 24,
+                      "left": 24
+                    },
+                    "align": "start",
+                    "justify": "start",
+                    "contentFrame": {
+                      "left": 112,
+                      "top": 674.8,
+                      "width": 806,
+                      "height": 272
+                    },
+                    "element": {
+                      "aid": "sh/65wjudg7",
+                      "id": "9",
+                      "kind": "shape"
+                    }
+                  }
+                ],
+                "padding": {
+                  "top": 0,
+                  "right": 0,
+                  "bottom": 0,
+                  "left": 0
+                },
+                "gap": 22,
+                "effectiveGap": 22,
+                "justifyOffset": 0,
+                "align": "start",
+                "justify": "start",
+                "contentFrame": {
+                  "left": 88,
+                  "top": 308.8,
+                  "width": 854,
+                  "height": 662
+                },
+                "items": [
+                  {
+                    "path": "0.0.2.0",
+                    "frame": {
+                      "left": 88,
+                      "top": 308.8,
+                      "width": 854,
+                      "height": 320
+                    }
+                  },
+                  {
+                    "path": "0.0.2.1",
+                    "frame": {
+                      "left": 88,
+                      "top": 650.8,
+                      "width": 854,
+                      "height": 320
+                    }
+                  }
+                ]
+              },
+              {
+                "path": "0.0.3",
+                "kind": "column",
+                "name": "safety-right",
+                "requestedSize": {
+                  "width": {
+                    "mode": "fill",
+                    "value": 1
+                  },
+                  "height": {
+                    "mode": "fill",
+                    "value": 1
+                  }
+                },
+                "intrinsicSize": {
+                  "width": 0,
+                  "height": 22
+                },
+                "frame": {
+                  "left": 978,
+                  "top": 308.8,
+                  "width": 854,
+                  "height": 662
+                },
+                "children": [
+                  {
+                    "path": "0.0.3.0",
+                    "kind": "panel",
+                    "name": "card-Tighter cyber controls",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fill",
+                        "value": 1
+                      },
+                      "height": {
+                        "mode": "fill",
+                        "value": 1
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 48,
+                      "height": 48
+                    },
+                    "frame": {
+                      "left": 978,
+                      "top": 308.8,
+                      "width": 854,
+                      "height": 320
+                    },
+                    "snappedFrame": {
+                      "left": 978,
+                      "top": 308.8,
+                      "width": 854,
+                      "height": 320
+                    },
+                    "children": [
+                      {
+                        "path": "0.0.3.0.0",
+                        "kind": "column",
+                        "name": "card-col-Tighter cyber controls",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "fill",
+                            "value": 1
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 88,
+                          "height": 79.6
+                        },
+                        "frame": {
+                          "left": 1002,
+                          "top": 332.8,
+                          "width": 806,
+                          "height": 272
+                        },
+                        "children": [
+                          {
+                            "path": "0.0.3.0.0.0",
+                            "kind": "text",
+                            "name": "card-title-Tighter cyber controls",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fill",
+                                "value": 1
+                              },
+                              "height": {
+                                "mode": "hug"
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 0,
+                              "height": 28.8
+                            },
+                            "frame": {
+                              "left": 1002,
+                              "top": 332.8,
+                              "width": 806,
+                              "height": 28.8
+                            },
+                            "snappedFrame": {
+                              "left": 1002,
+                              "top": 332,
+                              "width": 806,
+                              "height": 30
+                            },
+                            "children": [],
+                            "text": "Tighter cyber controls",
+                            "transform": "none",
+                            "element": {
+                              "aid": "sh/gr2p8nqx",
+                              "id": "14",
+                              "kind": "shape"
+                            }
+                          },
+                          {
+                            "path": "0.0.3.0.0.1",
+                            "kind": "rule",
+                            "name": "card-rule-Tighter cyber controls",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fixed",
+                                "value": 88
+                              },
+                              "height": {
+                                "mode": "fixed",
+                                "value": 4
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 88,
+                              "height": 4
+                            },
+                            "frame": {
+                              "left": 1002,
+                              "top": 373.6,
+                              "width": 88,
+                              "height": 4
+                            },
+                            "snappedFrame": {
+                              "left": 1002,
+                              "top": 374,
+                              "width": 88,
+                              "height": 4
+                            },
+                            "children": [],
+                            "weight": 4,
+                            "element": {
+                              "aid": "sh/9cvixcze",
+                              "id": "15",
+                              "kind": "shape"
+                            }
+                          },
+                          {
+                            "path": "0.0.3.0.0.2",
+                            "kind": "text",
+                            "name": "card-body-Tighter cyber controls",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fill",
+                                "value": 1
+                              },
+                              "height": {
+                                "mode": "hug"
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 0,
+                              "height": 22.8
+                            },
+                            "frame": {
+                              "left": 1002,
+                              "top": 389.6,
+                              "width": 806,
+                              "height": 45.6
+                            },
+                            "snappedFrame": {
+                              "left": 1002,
+                              "top": 390,
+                              "width": 806,
+                              "height": 46
+                            },
+                            "children": [],
+                            "text": "The release describes stricter classifiers, tighter controls around higher-risk cyber requests, and additional protections for repeated misuse.",
+                            "transform": "none",
+                            "element": {
+                              "aid": "sh/ylc7u54z",
+                              "id": "16",
+                              "kind": "shape"
+                            }
+                          }
+                        ],
+                        "padding": {
+                          "top": 0,
+                          "right": 0,
+                          "bottom": 0,
+                          "left": 0
+                        },
+                        "gap": 12,
+                        "effectiveGap": 12,
+                        "justifyOffset": 0,
+                        "align": "start",
+                        "justify": "start",
+                        "contentFrame": {
+                          "left": 1002,
+                          "top": 332.8,
+                          "width": 806,
+                          "height": 272
+                        },
+                        "items": [
+                          {
+                            "path": "0.0.3.0.0.0",
+                            "frame": {
+                              "left": 1002,
+                              "top": 332.8,
+                              "width": 806,
+                              "height": 28.8
+                            }
+                          },
+                          {
+                            "path": "0.0.3.0.0.1",
+                            "frame": {
+                              "left": 1002,
+                              "top": 373.6,
+                              "width": 88,
+                              "height": 4
+                            }
+                          },
+                          {
+                            "path": "0.0.3.0.0.2",
+                            "frame": {
+                              "left": 1002,
+                              "top": 389.6,
+                              "width": 806,
+                              "height": 45.6
+                            }
+                          }
+                        ]
+                      }
+                    ],
+                    "padding": {
+                      "top": 24,
+                      "right": 24,
+                      "bottom": 24,
+                      "left": 24
+                    },
+                    "align": "start",
+                    "justify": "start",
+                    "contentFrame": {
+                      "left": 1002,
+                      "top": 332.8,
+                      "width": 806,
+                      "height": 272
+                    },
+                    "element": {
+                      "aid": "sh/nih4byhg",
+                      "id": "13",
+                      "kind": "shape"
+                    }
+                  },
+                  {
+                    "path": "0.0.3.1",
+                    "kind": "panel",
+                    "name": "card-Trusted access path",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fill",
+                        "value": 1
+                      },
+                      "height": {
+                        "mode": "fill",
+                        "value": 1
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 48,
+                      "height": 48
+                    },
+                    "frame": {
+                      "left": 978,
+                      "top": 650.8,
+                      "width": 854,
+                      "height": 320
+                    },
+                    "snappedFrame": {
+                      "left": 978,
+                      "top": 650.8,
+                      "width": 854,
+                      "height": 320
+                    },
+                    "children": [
+                      {
+                        "path": "0.0.3.1.0",
+                        "kind": "column",
+                        "name": "card-col-Trusted access path",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "fill",
+                            "value": 1
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 88,
+                          "height": 79.6
+                        },
+                        "frame": {
+                          "left": 1002,
+                          "top": 674.8,
+                          "width": 806,
+                          "height": 272
+                        },
+                        "children": [
+                          {
+                            "path": "0.0.3.1.0.0",
+                            "kind": "text",
+                            "name": "card-title-Trusted access path",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fill",
+                                "value": 1
+                              },
+                              "height": {
+                                "mode": "hug"
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 0,
+                              "height": 28.8
+                            },
+                            "frame": {
+                              "left": 1002,
+                              "top": 674.8,
+                              "width": 806,
+                              "height": 28.8
+                            },
+                            "snappedFrame": {
+                              "left": 1002,
+                              "top": 674,
+                              "width": 806,
+                              "height": 30
+                            },
+                            "children": [],
+                            "text": "Trusted access path",
+                            "transform": "none",
+                            "element": {
+                              "aid": "sh/gfmlkjm1",
+                              "id": "18",
+                              "kind": "shape"
+                            }
+                          },
+                          {
+                            "path": "0.0.3.1.0.1",
+                            "kind": "rule",
+                            "name": "card-rule-Trusted access path",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fixed",
+                                "value": 88
+                              },
+                              "height": {
+                                "mode": "fixed",
+                                "value": 4
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 88,
+                              "height": 4
+                            },
+                            "frame": {
+                              "left": 1002,
+                              "top": 715.6,
+                              "width": 88,
+                              "height": 4
+                            },
+                            "snappedFrame": {
+                              "left": 1002,
+                              "top": 716,
+                              "width": 88,
+                              "height": 4
+                            },
+                            "children": [],
+                            "weight": 4,
+                            "element": {
+                              "aid": "sh/90je9cvi",
+                              "id": "19",
+                              "kind": "shape"
+                            }
+                          },
+                          {
+                            "path": "0.0.3.1.0.2",
+                            "kind": "text",
+                            "name": "card-body-Trusted access path",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fill",
+                                "value": 1
+                              },
+                              "height": {
+                                "mode": "hug"
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 0,
+                              "height": 22.8
+                            },
+                            "frame": {
+                              "left": 1002,
+                              "top": 731.6,
+                              "width": 806,
+                              "height": 45.6
+                            },
+                            "snappedFrame": {
+                              "left": 1002,
+                              "top": 732,
+                              "width": 806,
+                              "height": 46
+                            },
+                            "children": [],
+                            "text": "Trusted Access for Cyber is presented as the mechanism for verified defensive users who need fewer restrictions for legitimate security work.",
+                            "transform": "none",
+                            "element": {
+                              "aid": "sh/t83itgfm",
+                              "id": "20",
+                              "kind": "shape"
+                            }
+                          }
+                        ],
+                        "padding": {
+                          "top": 0,
+                          "right": 0,
+                          "bottom": 0,
+                          "left": 0
+                        },
+                        "gap": 12,
+                        "effectiveGap": 12,
+                        "justifyOffset": 0,
+                        "align": "start",
+                        "justify": "start",
+                        "contentFrame": {
+                          "left": 1002,
+                          "top": 674.8,
+                          "width": 806,
+                          "height": 272
+                        },
+                        "items": [
+                          {
+                            "path": "0.0.3.1.0.0",
+                            "frame": {
+                              "left": 1002,
+                              "top": 674.8,
+                              "width": 806,
+                              "height": 28.8
+                            }
+                          },
+                          {
+                            "path": "0.0.3.1.0.1",
+                            "frame": {
+                              "left": 1002,
+                              "top": 715.6,
+                              "width": 88,
+                              "height": 4
+                            }
+                          },
+                          {
+                            "path": "0.0.3.1.0.2",
+                            "frame": {
+                              "left": 1002,
+                              "top": 731.6,
+                              "width": 806,
+                              "height": 45.6
+                            }
+                          }
+                        ]
+                      }
+                    ],
+                    "padding": {
+                      "top": 24,
+                      "right": 24,
+                      "bottom": 24,
+                      "left": 24
+                    },
+                    "align": "start",
+                    "justify": "start",
+                    "contentFrame": {
+                      "left": 1002,
+                      "top": 674.8,
+                      "width": 806,
+                      "height": 272
+                    },
+                    "element": {
+                      "aid": "sh/r65wjudg",
+                      "id": "17",
+                      "kind": "shape"
+                    }
+                  }
+                ],
+                "padding": {
+                  "top": 0,
+                  "right": 0,
+                  "bottom": 0,
+                  "left": 0
+                },
+                "gap": 22,
+                "effectiveGap": 22,
+                "justifyOffset": 0,
+                "align": "start",
+                "justify": "start",
+                "contentFrame": {
+                  "left": 978,
+                  "top": 308.8,
+                  "width": 854,
+                  "height": 662
+                },
+                "items": [
+                  {
+                    "path": "0.0.3.0",
+                    "frame": {
+                      "left": 978,
+                      "top": 308.8,
+                      "width": 854,
+                      "height": 320
+                    }
+                  },
+                  {
+                    "path": "0.0.3.1",
+                    "frame": {
+                      "left": 978,
+                      "top": 650.8,
+                      "width": 854,
+                      "height": 320
+                    }
+                  }
+                ]
+              },
+              {
+                "path": "0.0.4",
+                "kind": "text",
+                "name": "source-Sources: release lin",
+                "requestedSize": {
+                  "width": {
+                    "mode": "fill",
+                    "value": 1
+                  },
+                  "height": {
+                    "mode": "hug"
+                  }
+                },
+                "intrinsicSize": {
+                  "width": 0,
+                  "height": 13.2
+                },
+                "frame": {
+                  "left": 88,
+                  "top": 998.8,
+                  "width": 854,
+                  "height": 13.2
+                },
+                "snappedFrame": {
+                  "left": 88,
+                  "top": 998,
+                  "width": 854,
+                  "height": 14
+                },
+                "children": [],
+                "text": "Sources: release lines 302-316 and the April 24, 2026 update linking the revised system card.",
+                "transform": "none",
+                "element": {
+                  "aid": "sh/4nap4r65",
+                  "id": "21",
+                  "kind": "shape"
+                }
+              }
+            ],
+            "padding": {
+              "top": 68,
+              "right": 88,
+              "bottom": 68,
+              "left": 88
+            },
+            "columnGap": 36,
+            "rowGap": 28,
+            "alignItems": "stretch",
+            "justifyItems": "stretch",
+            "contentFrame": {
+              "left": 88,
+              "top": 68,
+              "width": 1744,
+              "height": 944
+            },
+            "columns": [
+              {
+                "mode": "fr",
+                "value": 1
+              },
+              {
+                "mode": "fr",
+                "value": 1
+              }
+            ],
+            "rows": [
+              "auto",
+              {
+                "mode": "fr",
+                "value": 1
+              },
+              "auto"
+            ],
+            "autoRows": "auto",
+            "resolvedRows": [
+              "auto",
+              {
+                "mode": "fr",
+                "value": 1
+              },
+              "auto"
+            ],
+            "columnSizes": [
+              854,
+              854
+            ],
+            "rowSizes": [
+              212.8,
+              662,
+              13.2
+            ],
+            "cells": [
+              {
+                "path": "0.0.0",
+                "column": 0,
+                "row": 0,
+                "columnSpan": 1,
+                "rowSpan": 1,
+                "cellFrame": {
+                  "left": 88,
+                  "top": 68,
+                  "width": 854,
+                  "height": 212.8
+                }
+              },
+              {
+                "path": "0.0.1",
+                "column": 1,
+                "row": 0,
+                "columnSpan": 1,
+                "rowSpan": 1,
+                "cellFrame": {
+                  "left": 978,
+                  "top": 68,
+                  "width": 854,
+                  "height": 212.8
+                }
+              },
+              {
+                "path": "0.0.2",
+                "column": 0,
+                "row": 1,
+                "columnSpan": 1,
+                "rowSpan": 1,
+                "cellFrame": {
+                  "left": 88,
+                  "top": 308.8,
+                  "width": 854,
+                  "height": 662
+                }
+              },
+              {
+                "path": "0.0.3",
+                "column": 1,
+                "row": 1,
+                "columnSpan": 1,
+                "rowSpan": 1,
+                "cellFrame": {
+                  "left": 978,
+                  "top": 308.8,
+                  "width": 854,
+                  "height": 662
+                }
+              },
+              {
+                "path": "0.0.4",
+                "column": 0,
+                "row": 2,
+                "columnSpan": 1,
+                "rowSpan": 1,
+                "cellFrame": {
+                  "left": 88,
+                  "top": 998.8,
+                  "width": 854,
+                  "height": 13.2
+                }
+              }
+            ]
+          }
+        ],
+        "padding": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "align": "start",
+        "justify": "start",
+        "contentFrame": {
+          "left": 0,
+          "top": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "element": {
+          "aid": "sh/al87ed8b",
+          "id": "1",
+          "kind": "shape"
+        }
+      }
+    }
+  ]
+}

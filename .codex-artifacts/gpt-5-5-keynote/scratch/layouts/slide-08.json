@@ -1,0 +1,2284 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/153l6i",
+    "id": "153l6i",
+    "slide": 8,
+    "layoutId": "731f0c31-8cf1-4569-a1cd-0ecf88bd6e39",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "25acd4c0-cfa9-4606-a955-4ddadf1ca41d",
+    "masterLayoutName": "Master",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "+mn-lt"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "731f0c31-8cf1-4569-a1cd-0ecf88bd6e39",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "25acd4c0-cfa9-4606-a955-4ddadf1ca41d",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "25acd4c0-cfa9-4606-a955-4ddadf1ca41d",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ylc7u54z",
+      "id": "1",
+      "name": "dark-root",
+      "bbox": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0"
+      },
+      "geometry": "rect",
+      "fillColor": "#10151F"
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/9cvixcze",
+      "id": "2",
+      "name": "headline-What to remember about GPT-5.5",
+      "bbox": [
+        88,
+        68,
+        920,
+        140
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.0.0"
+      },
+      "geometry": "rect",
+      "text": "What to remember about GPT-5.5",
+      "textPreview": "What to remember about GPT-5.5",
+      "resolvedFontSize": 58,
+      "resolvedTextStyle": {
+        "fontSize": 58,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "What to remember about"
+          },
+          {
+            "index": 2,
+            "text": "GPT-5.5"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "What to remember about GPT-5.5",
+          "runs": [
+            {
+              "index": 1,
+              "text": "What to remember about GPT-5.5",
+              "fontSize": 58,
+              "color": "#F7FAFC",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/gr2p8nqx",
+      "id": "3",
+      "name": "subtitle-What to remember about GPT-5.5",
+      "bbox": [
+        88,
+        224,
+        1170,
+        58
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.0.1"
+      },
+      "geometry": "rect",
+      "text": "This is not just a benchmark release. OpenAI is trying to sell a workflow shift: more autonomy, better tool use, and production-ready speed.",
+      "textPreview": "This is not just a benchmark release. OpenAI is trying to sell a workflow shift: more autonomy, better tool use, and production-ready speed.",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "This is not just a benchmark release. OpenAI is trying to sell a workflow shift: more autonomy, better tool use,"
+          },
+          {
+            "index": 2,
+            "text": "and production-ready speed."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "This is not just a benchmark release. OpenAI is trying to sell a workflow shift: more autonomy, better tool use, and production-ready speed.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "This is not just a benchmark release. OpenAI is trying to sell a workflow shift: more autonomy, better tool use, and production-ready speed.",
+              "fontSize": 24,
+              "color": "#F7FAFC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/nih4byhg",
+      "id": "4",
+      "name": "takeaway-kicker",
+      "bbox": [
+        1048,
+        68,
+        784,
+        214
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.1"
+      },
+      "geometry": "rect",
+      "text": "Bottom line",
+      "textPreview": "Bottom line",
+      "resolvedFontSize": 22,
+      "resolvedTextStyle": {
+        "fontSize": 22,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Bottom line"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Bottom line",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Bottom line",
+              "fontSize": 22,
+              "color": "#7ED7F7",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/yxobm58z",
+      "id": "5",
+      "name": "card-1. The main product story is autonomy",
+      "bbox": [
+        88,
+        308.8,
+        920.16,
+        207.33
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.2.0"
+      },
+      "geometry": "rect",
+      "fillColor": "#F0F7FA"
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/5o7qpg3e",
+      "id": "6",
+      "name": "card-title-1. The main product story is autonomy",
+      "bbox": [
+        112,
+        332,
+        872,
+        30
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.2.0.0.0"
+      },
+      "geometry": "rect",
+      "text": "1. The main product story is autonomy",
+      "textPreview": "1. The main product story is autonomy",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "1. The main product story is autonomy"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "1. The main product story is autonomy",
+          "runs": [
+            {
+              "index": 1,
+              "text": "1. The main product story is autonomy",
+              "fontSize": 24,
+              "color": "#111318",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/g3ex0nux",
+      "id": "7",
+      "name": "card-rule-1. The main product story is autonomy",
+      "bbox": [
+        112,
+        374,
+        88,
+        4
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.2.0.0.1"
+      },
+      "geometry": "rect",
+      "fillColor": "#7ED7F7",
+      "lineColor": "#7ED7F7",
+      "lineWidth": 0
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/rmhk3q5o",
+      "id": "8",
+      "name": "card-body-1. The main product story is autonomy",
+      "bbox": [
+        112,
+        390,
+        872,
+        46
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.2.0.0.2"
+      },
+      "geometry": "rect",
+      "text": "The article repeatedly returns to long-running tasks, tool loops, and the model carrying work through without constant supervision.",
+      "textPreview": "The article repeatedly returns to long-running tasks, tool loops, and the model carrying work through without constant supervision.",
+      "resolvedFontSize": 19,
+      "resolvedTextStyle": {
+        "fontSize": 19,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "The article repeatedly returns to long-running tasks, tool loops, and the model carrying work through"
+          },
+          {
+            "index": 2,
+            "text": "without constant supervision."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "The article repeatedly returns to long-running tasks, tool loops, and the model carrying work through without constant supervision.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "The article repeatedly returns to long-running tasks, tool loops, and the model carrying work through without constant supervision.",
+              "fontSize": 19,
+              "color": "#111318"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/y1kre1w7",
+      "id": "9",
+      "name": "card-2. The economic story is efficiency",
+      "bbox": [
+        88,
+        536.13,
+        920.16,
+        207.33
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.2.1"
+      },
+      "geometry": "rect",
+      "fillColor": "#FAF1EE"
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/kjm1cfa9",
+      "id": "10",
+      "name": "card-title-2. The economic story is efficiency",
+      "bbox": [
+        112,
+        560,
+        872,
+        30
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.2.1.0.0"
+      },
+      "geometry": "rect",
+      "text": "2. The economic story is efficiency",
+      "textPreview": "2. The economic story is efficiency",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "2. The economic story is efficiency"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "2. The economic story is efficiency",
+          "runs": [
+            {
+              "index": 1,
+              "text": "2. The economic story is efficiency",
+              "fontSize": 24,
+              "color": "#111318",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/94fu18jq",
+      "id": "11",
+      "name": "card-rule-2. The economic story is efficiency",
+      "bbox": [
+        112,
+        600,
+        88,
+        4
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.2.1.0.1"
+      },
+      "geometry": "rect",
+      "fillColor": "#FF8E6E",
+      "lineColor": "#FF8E6E",
+      "lineWidth": 0
+    },
+    {
+      "order": 12,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/2hwfyxob",
+      "id": "12",
+      "name": "card-body-2. The economic story is efficiency",
+      "bbox": [
+        112,
+        616,
+        872,
+        46
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.2.1.0.2"
+      },
+      "geometry": "rect",
+      "text": "OpenAI pairs capability gains with token efficiency, real-world latency claims, and infrastructure improvements.",
+      "textPreview": "OpenAI pairs capability gains with token efficiency, real-world latency claims, and infrastructure improvements.",
+      "resolvedFontSize": 19,
+      "resolvedTextStyle": {
+        "fontSize": 19,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "OpenAI pairs capability gains with token efficiency, real-world latency claims, and infrastructure"
+          },
+          {
+            "index": 2,
+            "text": "improvements."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "OpenAI pairs capability gains with token efficiency, real-world latency claims, and infrastructure improvements.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "OpenAI pairs capability gains with token efficiency, real-world latency claims, and infrastructure improvements.",
+              "fontSize": 19,
+              "color": "#111318"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/r2p8nqxs",
+      "id": "13",
+      "name": "card-3. The launch story is capability plus control",
+      "bbox": [
+        88,
+        763.47,
+        920.16,
+        207.33
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.2.2"
+      },
+      "geometry": "rect",
+      "fillColor": "#F3F8EC"
+    },
+    {
+      "order": 14,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/gvy90je9",
+      "id": "14",
+      "name": "card-title-3. The launch story is capability plus control",
+      "bbox": [
+        112,
+        788,
+        872,
+        30
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.2.2.0.0"
+      },
+      "geometry": "rect",
+      "text": "3. The launch story is capability plus control",
+      "textPreview": "3. The launch story is capability plus control",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "3. The launch story is capability plus control"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "3. The launch story is capability plus control",
+          "runs": [
+            {
+              "index": 1,
+              "text": "3. The launch story is capability plus control",
+              "fontSize": 24,
+              "color": "#111318",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/9gr2p8nq",
+      "id": "15",
+      "name": "card-rule-3. The launch story is capability plus control",
+      "bbox": [
+        112,
+        828,
+        88,
+        4
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.2.2.0.1"
+      },
+      "geometry": "rect",
+      "fillColor": "#B7E36A",
+      "lineColor": "#B7E36A",
+      "lineWidth": 0
+    },
+    {
+      "order": 16,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/2p8nqxs7",
+      "id": "16",
+      "name": "card-body-3. The launch story is capability plus control",
+      "bbox": [
+        112,
+        844,
+        872,
+        46
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.2.2.0.2"
+      },
+      "geometry": "rect",
+      "text": "Cyber safeguards, trusted access, and staged availability are treated as part of the product, not as side notes.",
+      "textPreview": "Cyber safeguards, trusted access, and staged availability are treated as part of the product, not as side notes.",
+      "resolvedFontSize": 19,
+      "resolvedTextStyle": {
+        "fontSize": 19,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Cyber safeguards, trusted access, and staged availability are treated as part of the product, not as"
+          },
+          {
+            "index": 2,
+            "text": "side notes."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Cyber safeguards, trusted access, and staged availability are treated as part of the product, not as side notes.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Cyber safeguards, trusted access, and staged availability are treated as part of the product, not as side notes.",
+              "fontSize": 19,
+              "color": "#111318"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ra5gbq1o",
+      "id": "17",
+      "name": "takeaway-right",
+      "bbox": [
+        1048.16,
+        308.8,
+        783.84,
+        662
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.3"
+      },
+      "geometry": "rect",
+      "fillColor": "#171E2B"
+    },
+    {
+      "order": 18,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/kzupwb2h",
+      "id": "18",
+      "name": "takeaway-right-title",
+      "bbox": [
+        1076,
+        336,
+        728,
+        34
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.3.0.0"
+      },
+      "geometry": "rect",
+      "text": "A crisp intro for your audience",
+      "textPreview": "A crisp intro for your audience",
+      "resolvedFontSize": 28,
+      "resolvedTextStyle": {
+        "fontSize": 28,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "A crisp intro for your audience"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "A crisp intro for your audience",
+          "runs": [
+            {
+              "index": 1,
+              "text": "A crisp intro for your audience",
+              "fontSize": 28,
+              "color": "#F7FAFC",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 19,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/9knih4by",
+      "id": "19",
+      "name": "takeaway-right-copy",
+      "bbox": [
+        1076,
+        386,
+        728,
+        144
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.3.0.1"
+      },
+      "geometry": "rect",
+      "text": "GPT-5.5 is OpenAI's April 2026 release focused on real computer work. The official message is simple: it stays on task longer, uses tools more reliably, reaches better outcomes with fewer tokens, and is being rolled out with stronger safeguards and clearer access tiers.",
+      "textPreview": "GPT-5.5 is OpenAI's April 2026 release focused on real computer work. The official message is simple: it stays on task longer, uses tools...",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 5,
+        "lines": [
+          {
+            "index": 1,
+            "text": "GPT-5.5 is OpenAI's April 2026 release focused on real computer"
+          },
+          {
+            "index": 2,
+            "text": "work. The official message is simple: it stays on task longer, uses"
+          },
+          {
+            "index": 3,
+            "text": "tools more reliably, reaches better outcomes with fewer tokens, and"
+          },
+          {
+            "index": 4,
+            "text": "is being rolled out with stronger safeguards and clearer access"
+          },
+          {
+            "index": 5,
+            "text": "tiers."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "GPT-5.5 is OpenAI's April 2026 release focused on real computer work. The official message is simple: it stays on task longer, uses tools more reliably, reaches better outcomes with fewer tokens, and is being rolled out with stronger safeguards and clearer access tiers.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "GPT-5.5 is OpenAI's April 2026 release focused on real computer work. The official message is simple: it stays on task longer, uses tools more reliably, reaches better outcomes with fewer tokens, and is being rolled out with stronger safeguards and clearer access tiers.",
+              "fontSize": 24,
+              "color": "#E7EDF6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 20,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/d8v6psfi",
+      "id": "20",
+      "name": "source-Deck based on the of",
+      "bbox": [
+        88,
+        998,
+        920,
+        14
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.4"
+      },
+      "geometry": "rect",
+      "text": "Deck based on the official OpenAI article Introducing GPT-5.5 and its dated update note.",
+      "textPreview": "Deck based on the official OpenAI article Introducing GPT-5.5 and its dated update note.",
+      "resolvedFontSize": 11,
+      "resolvedTextStyle": {
+        "fontSize": 11,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Deck based on the official OpenAI article Introducing GPT-5.5 and its dated update note."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Deck based on the official OpenAI article Introducing GPT-5.5 and its dated update note.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Deck based on the official OpenAI article Introducing GPT-5.5 and its dated update note.",
+              "fontSize": 11,
+              "color": "#93A0B5"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "composeRuns": [
+    {
+      "index": 1,
+      "frame": {
+        "left": 0,
+        "top": 0,
+        "width": 1920,
+        "height": 1080
+      },
+      "baseUnit": 8,
+      "root": {
+        "path": "0",
+        "kind": "panel",
+        "name": "dark-root",
+        "requestedSize": {
+          "width": {
+            "mode": "fill",
+            "value": 1
+          },
+          "height": {
+            "mode": "fill",
+            "value": 1
+          }
+        },
+        "intrinsicSize": {
+          "width": 0,
+          "height": 0
+        },
+        "frame": {
+          "left": 0,
+          "top": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "snappedFrame": {
+          "left": 0,
+          "top": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "children": [
+          {
+            "path": "0.0",
+            "kind": "grid",
+            "name": "takeaway-grid",
+            "requestedSize": {
+              "width": {
+                "mode": "fill",
+                "value": 1
+              },
+              "height": {
+                "mode": "fill",
+                "value": 1
+              }
+            },
+            "intrinsicSize": {
+              "width": 216,
+              "height": 348.4
+            },
+            "frame": {
+              "left": 0,
+              "top": 0,
+              "width": 1920,
+              "height": 1080
+            },
+            "children": [
+              {
+                "path": "0.0.0",
+                "kind": "column",
+                "name": "title-What to remember about GPT-5.5",
+                "requestedSize": {
+                  "width": {
+                    "mode": "fill",
+                    "value": 1
+                  },
+                  "height": {
+                    "mode": "hug"
+                  }
+                },
+                "intrinsicSize": {
+                  "width": 1169.56,
+                  "height": 143.2
+                },
+                "frame": {
+                  "left": 88,
+                  "top": 68,
+                  "width": 920.16,
+                  "height": 212.8
+                },
+                "children": [
+                  {
+                    "path": "0.0.0.0",
+                    "kind": "text",
+                    "name": "headline-What to remember about GPT-5.5",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fill",
+                        "value": 1
+                      },
+                      "height": {
+                        "mode": "hug"
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 0,
+                      "height": 69.6
+                    },
+                    "frame": {
+                      "left": 88,
+                      "top": 68,
+                      "width": 920.16,
+                      "height": 139.2
+                    },
+                    "snappedFrame": {
+                      "left": 88,
+                      "top": 68,
+                      "width": 920,
+                      "height": 140
+                    },
+                    "children": [],
+                    "text": "What to remember about GPT-5.5",
+                    "transform": "none",
+                    "element": {
+                      "aid": "sh/9cvixcze",
+                      "id": "2",
+                      "kind": "shape"
+                    }
+                  },
+                  {
+                    "path": "0.0.0.1",
+                    "kind": "text",
+                    "name": "subtitle-What to remember about GPT-5.5",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "wrap",
+                        "max": 1180
+                      },
+                      "height": {
+                        "mode": "hug"
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 1169.56,
+                      "height": 57.6
+                    },
+                    "frame": {
+                      "left": 88,
+                      "top": 223.2,
+                      "width": 1169.56,
+                      "height": 57.6
+                    },
+                    "snappedFrame": {
+                      "left": 88,
+                      "top": 224,
+                      "width": 1170,
+                      "height": 58
+                    },
+                    "children": [],
+                    "text": "This is not just a benchmark release. OpenAI is trying to sell a workflow shift: more autonomy, better tool use, and production-ready speed.",
+                    "transform": "none",
+                    "element": {
+                      "aid": "sh/gr2p8nqx",
+                      "id": "3",
+                      "kind": "shape"
+                    }
+                  }
+                ],
+                "padding": {
+                  "top": 0,
+                  "right": 0,
+                  "bottom": 0,
+                  "left": 0
+                },
+                "gap": 16,
+                "effectiveGap": 16,
+                "justifyOffset": 0,
+                "align": "start",
+                "justify": "start",
+                "contentFrame": {
+                  "left": 88,
+                  "top": 68,
+                  "width": 920.16,
+                  "height": 212.8
+                },
+                "items": [
+                  {
+                    "path": "0.0.0.0",
+                    "frame": {
+                      "left": 88,
+                      "top": 68,
+                      "width": 920.16,
+                      "height": 139.2
+                    }
+                  },
+                  {
+                    "path": "0.0.0.1",
+                    "frame": {
+                      "left": 88,
+                      "top": 223.2,
+                      "width": 1169.56,
+                      "height": 57.6
+                    }
+                  }
+                ]
+              },
+              {
+                "path": "0.0.1",
+                "kind": "text",
+                "name": "takeaway-kicker",
+                "requestedSize": {
+                  "width": {
+                    "mode": "fill",
+                    "value": 1
+                  },
+                  "height": {
+                    "mode": "hug"
+                  }
+                },
+                "intrinsicSize": {
+                  "width": 0,
+                  "height": 26.4
+                },
+                "frame": {
+                  "left": 1048.16,
+                  "top": 68,
+                  "width": 783.84,
+                  "height": 212.8
+                },
+                "snappedFrame": {
+                  "left": 1048,
+                  "top": 68,
+                  "width": 784,
+                  "height": 214
+                },
+                "children": [],
+                "text": "Bottom line",
+                "transform": "none",
+                "element": {
+                  "aid": "sh/nih4byhg",
+                  "id": "4",
+                  "kind": "shape"
+                }
+              },
+              {
+                "path": "0.0.2",
+                "kind": "column",
+                "name": "takeaway-left",
+                "requestedSize": {
+                  "width": {
+                    "mode": "fill",
+                    "value": 1
+                  },
+                  "height": {
+                    "mode": "fill",
+                    "value": 1
+                  }
+                },
+                "intrinsicSize": {
+                  "width": 0,
+                  "height": 40
+                },
+                "frame": {
+                  "left": 88,
+                  "top": 308.8,
+                  "width": 920.16,
+                  "height": 662
+                },
+                "children": [
+                  {
+                    "path": "0.0.2.0",
+                    "kind": "panel",
+                    "name": "card-1. The main product story is autonomy",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fill",
+                        "value": 1
+                      },
+                      "height": {
+                        "mode": "fill",
+                        "value": 1
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 48,
+                      "height": 48
+                    },
+                    "frame": {
+                      "left": 88,
+                      "top": 308.8,
+                      "width": 920.16,
+                      "height": 207.33
+                    },
+                    "snappedFrame": {
+                      "left": 88,
+                      "top": 308.8,
+                      "width": 920.16,
+                      "height": 207.33
+                    },
+                    "children": [
+                      {
+                        "path": "0.0.2.0.0",
+                        "kind": "column",
+                        "name": "card-col-1. The main product story is autonomy",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "fill",
+                            "value": 1
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 88,
+                          "height": 79.6
+                        },
+                        "frame": {
+                          "left": 112,
+                          "top": 332.8,
+                          "width": 872.16,
+                          "height": 159.33
+                        },
+                        "children": [
+                          {
+                            "path": "0.0.2.0.0.0",
+                            "kind": "text",
+                            "name": "card-title-1. The main product story is autonomy",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fill",
+                                "value": 1
+                              },
+                              "height": {
+                                "mode": "hug"
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 0,
+                              "height": 28.8
+                            },
+                            "frame": {
+                              "left": 112,
+                              "top": 332.8,
+                              "width": 872.16,
+                              "height": 28.8
+                            },
+                            "snappedFrame": {
+                              "left": 112,
+                              "top": 332,
+                              "width": 872,
+                              "height": 30
+                            },
+                            "children": [],
+                            "text": "1. The main product story is autonomy",
+                            "transform": "none",
+                            "element": {
+                              "aid": "sh/5o7qpg3e",
+                              "id": "6",
+                              "kind": "shape"
+                            }
+                          },
+                          {
+                            "path": "0.0.2.0.0.1",
+                            "kind": "rule",
+                            "name": "card-rule-1. The main product story is autonomy",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fixed",
+                                "value": 88
+                              },
+                              "height": {
+                                "mode": "fixed",
+                                "value": 4
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 88,
+                              "height": 4
+                            },
+                            "frame": {
+                              "left": 112,
+                              "top": 373.6,
+                              "width": 88,
+                              "height": 4
+                            },
+                            "snappedFrame": {
+                              "left": 112,
+                              "top": 374,
+                              "width": 88,
+                              "height": 4
+                            },
+                            "children": [],
+                            "weight": 4,
+                            "element": {
+                              "aid": "sh/g3ex0nux",
+                              "id": "7",
+                              "kind": "shape"
+                            }
+                          },
+                          {
+                            "path": "0.0.2.0.0.2",
+                            "kind": "text",
+                            "name": "card-body-1. The main product story is autonomy",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fill",
+                                "value": 1
+                              },
+                              "height": {
+                                "mode": "hug"
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 0,
+                              "height": 22.8
+                            },
+                            "frame": {
+                              "left": 112,
+                              "top": 389.6,
+                              "width": 872.16,
+                              "height": 45.6
+                            },
+                            "snappedFrame": {
+                              "left": 112,
+                              "top": 390,
+                              "width": 872,
+                              "height": 46
+                            },
+                            "children": [],
+                            "text": "The article repeatedly returns to long-running tasks, tool loops, and the model carrying work through without constant supervision.",
+                            "transform": "none",
+                            "element": {
+                              "aid": "sh/rmhk3q5o",
+                              "id": "8",
+                              "kind": "shape"
+                            }
+                          }
+                        ],
+                        "padding": {
+                          "top": 0,
+                          "right": 0,
+                          "bottom": 0,
+                          "left": 0
+                        },
+                        "gap": 12,
+                        "effectiveGap": 12,
+                        "justifyOffset": 0,
+                        "align": "start",
+                        "justify": "start",
+                        "contentFrame": {
+                          "left": 112,
+                          "top": 332.8,
+                          "width": 872.16,
+                          "height": 159.33
+                        },
+                        "items": [
+                          {
+                            "path": "0.0.2.0.0.0",
+                            "frame": {
+                              "left": 112,
+                              "top": 332.8,
+                              "width": 872.16,
+                              "height": 28.8
+                            }
+                          },
+                          {
+                            "path": "0.0.2.0.0.1",
+                            "frame": {
+                              "left": 112,
+                              "top": 373.6,
+                              "width": 88,
+                              "height": 4
+                            }
+                          },
+                          {
+                            "path": "0.0.2.0.0.2",
+                            "frame": {
+                              "left": 112,
+                              "top": 389.6,
+                              "width": 872.16,
+                              "height": 45.6
+                            }
+                          }
+                        ]
+                      }
+                    ],
+                    "padding": {
+                      "top": 24,
+                      "right": 24,
+                      "bottom": 24,
+                      "left": 24
+                    },
+                    "align": "start",
+                    "justify": "start",
+                    "contentFrame": {
+                      "left": 112,
+                      "top": 332.8,
+                      "width": 872.16,
+                      "height": 159.33
+                    },
+                    "element": {
+                      "aid": "sh/yxobm58z",
+                      "id": "5",
+                      "kind": "shape"
+                    }
+                  },
+                  {
+                    "path": "0.0.2.1",
+                    "kind": "panel",
+                    "name": "card-2. The economic story is efficiency",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fill",
+                        "value": 1
+                      },
+                      "height": {
+                        "mode": "fill",
+                        "value": 1
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 48,
+                      "height": 48
+                    },
+                    "frame": {
+                      "left": 88,
+                      "top": 536.13,
+                      "width": 920.16,
+                      "height": 207.33
+                    },
+                    "snappedFrame": {
+                      "left": 88,
+                      "top": 536.13,
+                      "width": 920.16,
+                      "height": 207.33
+                    },
+                    "children": [
+                      {
+                        "path": "0.0.2.1.0",
+                        "kind": "column",
+                        "name": "card-col-2. The economic story is efficiency",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "fill",
+                            "value": 1
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 88,
+                          "height": 79.6
+                        },
+                        "frame": {
+                          "left": 112,
+                          "top": 560.13,
+                          "width": 872.16,
+                          "height": 159.33
+                        },
+                        "children": [
+                          {
+                            "path": "0.0.2.1.0.0",
+                            "kind": "text",
+                            "name": "card-title-2. The economic story is efficiency",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fill",
+                                "value": 1
+                              },
+                              "height": {
+                                "mode": "hug"
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 0,
+                              "height": 28.8
+                            },
+                            "frame": {
+                              "left": 112,
+                              "top": 560.13,
+                              "width": 872.16,
+                              "height": 28.8
+                            },
+                            "snappedFrame": {
+                              "left": 112,
+                              "top": 560,
+                              "width": 872,
+                              "height": 30
+                            },
+                            "children": [],
+                            "text": "2. The economic story is efficiency",
+                            "transform": "none",
+                            "element": {
+                              "aid": "sh/kjm1cfa9",
+                              "id": "10",
+                              "kind": "shape"
+                            }
+                          },
+                          {
+                            "path": "0.0.2.1.0.1",
+                            "kind": "rule",
+                            "name": "card-rule-2. The economic story is efficiency",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fixed",
+                                "value": 88
+                              },
+                              "height": {
+                                "mode": "fixed",
+                                "value": 4
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 88,
+                              "height": 4
+                            },
+                            "frame": {
+                              "left": 112,
+                              "top": 600.93,
+                              "width": 88,
+                              "height": 4
+                            },
+                            "snappedFrame": {
+                              "left": 112,
+                              "top": 600,
+                              "width": 88,
+                              "height": 4
+                            },
+                            "children": [],
+                            "weight": 4,
+                            "element": {
+                              "aid": "sh/94fu18jq",
+                              "id": "11",
+                              "kind": "shape"
+                            }
+                          },
+                          {
+                            "path": "0.0.2.1.0.2",
+                            "kind": "text",
+                            "name": "card-body-2. The economic story is efficiency",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fill",
+                                "value": 1
+                              },
+                              "height": {
+                                "mode": "hug"
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 0,
+                              "height": 22.8
+                            },
+                            "frame": {
+                              "left": 112,
+                              "top": 616.93,
+                              "width": 872.16,
+                              "height": 45.6
+                            },
+                            "snappedFrame": {
+                              "left": 112,
+                              "top": 616,
+                              "width": 872,
+                              "height": 46
+                            },
+                            "children": [],
+                            "text": "OpenAI pairs capability gains with token efficiency, real-world latency claims, and infrastructure improvements.",
+                            "transform": "none",
+                            "element": {
+                              "aid": "sh/2hwfyxob",
+                              "id": "12",
+                              "kind": "shape"
+                            }
+                          }
+                        ],
+                        "padding": {
+                          "top": 0,
+                          "right": 0,
+                          "bottom": 0,
+                          "left": 0
+                        },
+                        "gap": 12,
+                        "effectiveGap": 12,
+                        "justifyOffset": 0,
+                        "align": "start",
+                        "justify": "start",
+                        "contentFrame": {
+                          "left": 112,
+                          "top": 560.13,
+                          "width": 872.16,
+                          "height": 159.33
+                        },
+                        "items": [
+                          {
+                            "path": "0.0.2.1.0.0",
+                            "frame": {
+                              "left": 112,
+                              "top": 560.13,
+                              "width": 872.16,
+                              "height": 28.8
+                            }
+                          },
+                          {
+                            "path": "0.0.2.1.0.1",
+                            "frame": {
+                              "left": 112,
+                              "top": 600.93,
+                              "width": 88,
+                              "height": 4
+                            }
+                          },
+                          {
+                            "path": "0.0.2.1.0.2",
+                            "frame": {
+                              "left": 112,
+                              "top": 616.93,
+                              "width": 872.16,
+                              "height": 45.6
+                            }
+                          }
+                        ]
+                      }
+                    ],
+                    "padding": {
+                      "top": 24,
+                      "right": 24,
+                      "bottom": 24,
+                      "left": 24
+                    },
+                    "align": "start",
+                    "justify": "start",
+                    "contentFrame": {
+                      "left": 112,
+                      "top": 560.13,
+                      "width": 872.16,
+                      "height": 159.33
+                    },
+                    "element": {
+                      "aid": "sh/y1kre1w7",
+                      "id": "9",
+                      "kind": "shape"
+                    }
+                  },
+                  {
+                    "path": "0.0.2.2",
+                    "kind": "panel",
+                    "name": "card-3. The launch story is capability plus control",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fill",
+                        "value": 1
+                      },
+                      "height": {
+                        "mode": "fill",
+                        "value": 1
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 48,
+                      "height": 48
+                    },
+                    "frame": {
+                      "left": 88,
+                      "top": 763.47,
+                      "width": 920.16,
+                      "height": 207.33
+                    },
+                    "snappedFrame": {
+                      "left": 88,
+                      "top": 763.47,
+                      "width": 920.16,
+                      "height": 207.33
+                    },
+                    "children": [
+                      {
+                        "path": "0.0.2.2.0",
+                        "kind": "column",
+                        "name": "card-col-3. The launch story is capability plus control",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "fill",
+                            "value": 1
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 88,
+                          "height": 79.6
+                        },
+                        "frame": {
+                          "left": 112,
+                          "top": 787.47,
+                          "width": 872.16,
+                          "height": 159.33
+                        },
+                        "children": [
+                          {
+                            "path": "0.0.2.2.0.0",
+                            "kind": "text",
+                            "name": "card-title-3. The launch story is capability plus control",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fill",
+                                "value": 1
+                              },
+                              "height": {
+                                "mode": "hug"
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 0,
+                              "height": 28.8
+                            },
+                            "frame": {
+                              "left": 112,
+                              "top": 787.47,
+                              "width": 872.16,
+                              "height": 28.8
+                            },
+                            "snappedFrame": {
+                              "left": 112,
+                              "top": 788,
+                              "width": 872,
+                              "height": 30
+                            },
+                            "children": [],
+                            "text": "3. The launch story is capability plus control",
+                            "transform": "none",
+                            "element": {
+                              "aid": "sh/gvy90je9",
+                              "id": "14",
+                              "kind": "shape"
+                            }
+                          },
+                          {
+                            "path": "0.0.2.2.0.1",
+                            "kind": "rule",
+                            "name": "card-rule-3. The launch story is capability plus control",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fixed",
+                                "value": 88
+                              },
+                              "height": {
+                                "mode": "fixed",
+                                "value": 4
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 88,
+                              "height": 4
+                            },
+                            "frame": {
+                              "left": 112,
+                              "top": 828.27,
+                              "width": 88,
+                              "height": 4
+                            },
+                            "snappedFrame": {
+                              "left": 112,
+                              "top": 828,
+                              "width": 88,
+                              "height": 4
+                            },
+                            "children": [],
+                            "weight": 4,
+                            "element": {
+                              "aid": "sh/9gr2p8nq",
+                              "id": "15",
+                              "kind": "shape"
+                            }
+                          },
+                          {
+                            "path": "0.0.2.2.0.2",
+                            "kind": "text",
+                            "name": "card-body-3. The launch story is capability plus control",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fill",
+                                "value": 1
+                              },
+                              "height": {
+                                "mode": "hug"
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 0,
+                              "height": 22.8
+                            },
+                            "frame": {
+                              "left": 112,
+                              "top": 844.27,
+                              "width": 872.16,
+                              "height": 45.6
+                            },
+                            "snappedFrame": {
+                              "left": 112,
+                              "top": 844,
+                              "width": 872,
+                              "height": 46
+                            },
+                            "children": [],
+                            "text": "Cyber safeguards, trusted access, and staged availability are treated as part of the product, not as side notes.",
+                            "transform": "none",
+                            "element": {
+                              "aid": "sh/2p8nqxs7",
+                              "id": "16",
+                              "kind": "shape"
+                            }
+                          }
+                        ],
+                        "padding": {
+                          "top": 0,
+                          "right": 0,
+                          "bottom": 0,
+                          "left": 0
+                        },
+                        "gap": 12,
+                        "effectiveGap": 12,
+                        "justifyOffset": 0,
+                        "align": "start",
+                        "justify": "start",
+                        "contentFrame": {
+                          "left": 112,
+                          "top": 787.47,
+                          "width": 872.16,
+                          "height": 159.33
+                        },
+                        "items": [
+                          {
+                            "path": "0.0.2.2.0.0",
+                            "frame": {
+                              "left": 112,
+                              "top": 787.47,
+                              "width": 872.16,
+                              "height": 28.8
+                            }
+                          },
+                          {
+                            "path": "0.0.2.2.0.1",
+                            "frame": {
+                              "left": 112,
+                              "top": 828.27,
+                              "width": 88,
+                              "height": 4
+                            }
+                          },
+                          {
+                            "path": "0.0.2.2.0.2",
+                            "frame": {
+                              "left": 112,
+                              "top": 844.27,
+                              "width": 872.16,
+                              "height": 45.6
+                            }
+                          }
+                        ]
+                      }
+                    ],
+                    "padding": {
+                      "top": 24,
+                      "right": 24,
+                      "bottom": 24,
+                      "left": 24
+                    },
+                    "align": "start",
+                    "justify": "start",
+                    "contentFrame": {
+                      "left": 112,
+                      "top": 787.47,
+                      "width": 872.16,
+                      "height": 159.33
+                    },
+                    "element": {
+                      "aid": "sh/r2p8nqxs",
+                      "id": "13",
+                      "kind": "shape"
+                    }
+                  }
+                ],
+                "padding": {
+                  "top": 0,
+                  "right": 0,
+                  "bottom": 0,
+                  "left": 0
+                },
+                "gap": 20,
+                "effectiveGap": 20,
+                "justifyOffset": 0,
+                "align": "start",
+                "justify": "start",
+                "contentFrame": {
+                  "left": 88,
+                  "top": 308.8,
+                  "width": 920.16,
+                  "height": 662
+                },
+                "items": [
+                  {
+                    "path": "0.0.2.0",
+                    "frame": {
+                      "left": 88,
+                      "top": 308.8,
+                      "width": 920.16,
+                      "height": 207.33
+                    }
+                  },
+                  {
+                    "path": "0.0.2.1",
+                    "frame": {
+                      "left": 88,
+                      "top": 536.13,
+                      "width": 920.16,
+                      "height": 207.33
+                    }
+                  },
+                  {
+                    "path": "0.0.2.2",
+                    "frame": {
+                      "left": 88,
+                      "top": 763.47,
+                      "width": 920.16,
+                      "height": 207.33
+                    }
+                  }
+                ]
+              },
+              {
+                "path": "0.0.3",
+                "kind": "panel",
+                "name": "takeaway-right",
+                "requestedSize": {
+                  "width": {
+                    "mode": "fill",
+                    "value": 1
+                  },
+                  "height": {
+                    "mode": "fill",
+                    "value": 1
+                  }
+                },
+                "intrinsicSize": {
+                  "width": 56,
+                  "height": 56
+                },
+                "frame": {
+                  "left": 1048.16,
+                  "top": 308.8,
+                  "width": 783.84,
+                  "height": 662
+                },
+                "snappedFrame": {
+                  "left": 1048.16,
+                  "top": 308.8,
+                  "width": 783.84,
+                  "height": 662
+                },
+                "children": [
+                  {
+                    "path": "0.0.3.0",
+                    "kind": "column",
+                    "name": "takeaway-right-col",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fill",
+                        "value": 1
+                      },
+                      "height": {
+                        "mode": "fill",
+                        "value": 1
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 0,
+                      "height": 78.4
+                    },
+                    "frame": {
+                      "left": 1076.16,
+                      "top": 336.8,
+                      "width": 727.84,
+                      "height": 606
+                    },
+                    "children": [
+                      {
+                        "path": "0.0.3.0.0",
+                        "kind": "text",
+                        "name": "takeaway-right-title",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "hug"
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 0,
+                          "height": 33.6
+                        },
+                        "frame": {
+                          "left": 1076.16,
+                          "top": 336.8,
+                          "width": 727.84,
+                          "height": 33.6
+                        },
+                        "snappedFrame": {
+                          "left": 1076,
+                          "top": 336,
+                          "width": 728,
+                          "height": 34
+                        },
+                        "children": [],
+                        "text": "A crisp intro for your audience",
+                        "transform": "none",
+                        "element": {
+                          "aid": "sh/kzupwb2h",
+                          "id": "18",
+                          "kind": "shape"
+                        }
+                      },
+                      {
+                        "path": "0.0.3.0.1",
+                        "kind": "text",
+                        "name": "takeaway-right-copy",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "hug"
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 0,
+                          "height": 28.8
+                        },
+                        "frame": {
+                          "left": 1076.16,
+                          "top": 386.4,
+                          "width": 727.84,
+                          "height": 144
+                        },
+                        "snappedFrame": {
+                          "left": 1076,
+                          "top": 386,
+                          "width": 728,
+                          "height": 144
+                        },
+                        "children": [],
+                        "text": "GPT-5.5 is OpenAI's April 2026 release focused on real computer work. The official message is simple: it stays on task longer, uses tools more reliably, reaches better outcomes with fewer tokens, and is being rolled out with stronger safeguards and clearer access tiers.",
+                        "transform": "none",
+                        "element": {
+                          "aid": "sh/9knih4by",
+                          "id": "19",
+                          "kind": "shape"
+                        }
+                      }
+                    ],
+                    "padding": {
+                      "top": 0,
+                      "right": 0,
+                      "bottom": 0,
+                      "left": 0
+                    },
+                    "gap": 16,
+                    "effectiveGap": 16,
+                    "justifyOffset": 0,
+                    "align": "start",
+                    "justify": "start",
+                    "contentFrame": {
+                      "left": 1076.16,
+                      "top": 336.8,
+                      "width": 727.84,
+                      "height": 606
+                    },
+                    "items": [
+                      {
+                        "path": "0.0.3.0.0",
+                        "frame": {
+                          "left": 1076.16,
+                          "top": 336.8,
+                          "width": 727.84,
+                          "height": 33.6
+                        }
+                      },
+                      {
+                        "path": "0.0.3.0.1",
+                        "frame": {
+                          "left": 1076.16,
+                          "top": 386.4,
+                          "width": 727.84,
+                          "height": 144
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "padding": {
+                  "top": 28,
+                  "right": 28,
+                  "bottom": 28,
+                  "left": 28
+                },
+                "align": "start",
+                "justify": "start",
+                "contentFrame": {
+                  "left": 1076.16,
+                  "top": 336.8,
+                  "width": 727.84,
+                  "height": 606
+                },
+                "element": {
+                  "aid": "sh/ra5gbq1o",
+                  "id": "17",
+                  "kind": "shape"
+                }
+              },
+              {
+                "path": "0.0.4",
+                "kind": "text",
+                "name": "source-Deck based on the of",
+                "requestedSize": {
+                  "width": {
+                    "mode": "fill",
+                    "value": 1
+                  },
+                  "height": {
+                    "mode": "hug"
+                  }
+                },
+                "intrinsicSize": {
+                  "width": 0,
+                  "height": 13.2
+                },
+                "frame": {
+                  "left": 88,
+                  "top": 998.8,
+                  "width": 920.16,
+                  "height": 13.2
+                },
+                "snappedFrame": {
+                  "left": 88,
+                  "top": 998,
+                  "width": 920,
+                  "height": 14
+                },
+                "children": [],
+                "text": "Deck based on the official OpenAI article Introducing GPT-5.5 and its dated update note.",
+                "transform": "none",
+                "element": {
+                  "aid": "sh/d8v6psfi",
+                  "id": "20",
+                  "kind": "shape"
+                }
+              }
+            ],
+            "padding": {
+              "top": 68,
+              "right": 88,
+              "bottom": 68,
+              "left": 88
+            },
+            "columnGap": 40,
+            "rowGap": 28,
+            "alignItems": "stretch",
+            "justifyItems": "stretch",
+            "contentFrame": {
+              "left": 88,
+              "top": 68,
+              "width": 1744,
+              "height": 944
+            },
+            "columns": [
+              {
+                "mode": "fr",
+                "value": 1.08
+              },
+              {
+                "mode": "fr",
+                "value": 0.92
+              }
+            ],
+            "rows": [
+              "auto",
+              {
+                "mode": "fr",
+                "value": 1
+              },
+              "auto"
+            ],
+            "autoRows": "auto",
+            "resolvedRows": [
+              "auto",
+              {
+                "mode": "fr",
+                "value": 1
+              },
+              "auto"
+            ],
+            "columnSizes": [
+              920.16,
+              783.84
+            ],
+            "rowSizes": [
+              212.8,
+              662,
+              13.2
+            ],
+            "cells": [
+              {
+                "path": "0.0.0",
+                "column": 0,
+                "row": 0,
+                "columnSpan": 1,
+                "rowSpan": 1,
+                "cellFrame": {
+                  "left": 88,
+                  "top": 68,
+                  "width": 920.16,
+                  "height": 212.8
+                }
+              },
+              {
+                "path": "0.0.1",
+                "column": 1,
+                "row": 0,
+                "columnSpan": 1,
+                "rowSpan": 1,
+                "cellFrame": {
+                  "left": 1048.16,
+                  "top": 68,
+                  "width": 783.84,
+                  "height": 212.8
+                }
+              },
+              {
+                "path": "0.0.2",
+                "column": 0,
+                "row": 1,
+                "columnSpan": 1,
+                "rowSpan": 1,
+                "cellFrame": {
+                  "left": 88,
+                  "top": 308.8,
+                  "width": 920.16,
+                  "height": 662
+                }
+              },
+              {
+                "path": "0.0.3",
+                "column": 1,
+                "row": 1,
+                "columnSpan": 1,
+                "rowSpan": 1,
+                "cellFrame": {
+                  "left": 1048.16,
+                  "top": 308.8,
+                  "width": 783.84,
+                  "height": 662
+                }
+              },
+              {
+                "path": "0.0.4",
+                "column": 0,
+                "row": 2,
+                "columnSpan": 1,
+                "rowSpan": 1,
+                "cellFrame": {
+                  "left": 88,
+                  "top": 998.8,
+                  "width": 920.16,
+                  "height": 13.2
+                }
+              }
+            ]
+          }
+        ],
+        "padding": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "align": "start",
+        "justify": "start",
+        "contentFrame": {
+          "left": 0,
+          "top": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "element": {
+          "aid": "sh/ylc7u54z",
+          "id": "1",
+          "kind": "shape"
+        }
+      }
+    }
+  ]
+}

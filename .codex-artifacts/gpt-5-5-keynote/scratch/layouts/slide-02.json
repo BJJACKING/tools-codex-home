@@ -1,0 +1,2392 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/umzg2t",
+    "id": "umzg2t",
+    "slide": 2,
+    "layoutId": "731f0c31-8cf1-4569-a1cd-0ecf88bd6e39",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "25acd4c0-cfa9-4606-a955-4ddadf1ca41d",
+    "masterLayoutName": "Master",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "+mn-lt"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "731f0c31-8cf1-4569-a1cd-0ecf88bd6e39",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "25acd4c0-cfa9-4606-a955-4ddadf1ca41d",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "25acd4c0-cfa9-4606-a955-4ddadf1ca41d",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/nuxc3ylc",
+      "id": "1",
+      "name": "light-root",
+      "bbox": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0"
+      },
+      "geometry": "rect",
+      "fillColor": "#F6F3ED"
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/gbq1oryt",
+      "id": "2",
+      "name": "headline-The article's core claim",
+      "bbox": [
+        88,
+        68,
+        854,
+        70
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.0.0"
+      },
+      "geometry": "rect",
+      "text": "The article's core claim",
+      "textPreview": "The article's core claim",
+      "resolvedFontSize": 58,
+      "resolvedTextStyle": {
+        "fontSize": 58,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "The article's core claim"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "The article's core claim",
+          "runs": [
+            {
+              "index": 1,
+              "text": "The article's core claim",
+              "fontSize": 58,
+              "color": "#111318",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/5wjudg7a",
+      "id": "3",
+      "name": "subtitle-The article's core claim",
+      "bbox": [
+        88,
+        154,
+        1244,
+        58
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.0.1"
+      },
+      "geometry": "rect",
+      "text": "GPT-5.5 is presented as a more autonomous model for coding, professional work, computer use, and early scientific research.",
+      "textPreview": "GPT-5.5 is presented as a more autonomous model for coding, professional work, computer use, and early scientific research.",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "GPT-5.5 is presented as a more autonomous model for coding, professional work, computer use, and early"
+          },
+          {
+            "index": 2,
+            "text": "scientific research."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "GPT-5.5 is presented as a more autonomous model for coding, professional work, computer use, and early scientific research.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "GPT-5.5 is presented as a more autonomous model for coding, professional work, computer use, and early scientific research.",
+              "fontSize": 24,
+              "color": "#111318"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/yhgn29gr",
+      "id": "4",
+      "name": "thesis-right-kicker",
+      "bbox": [
+        978,
+        68,
+        854,
+        144
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.1"
+      },
+      "geometry": "rect",
+      "text": "Release framing",
+      "textPreview": "Release framing",
+      "resolvedFontSize": 22,
+      "resolvedTextStyle": {
+        "fontSize": 22,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Release framing"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Release framing",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Release framing",
+              "fontSize": 22,
+              "color": "#FF8E6E",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/n29gr2p8",
+      "id": "5",
+      "name": "card-Understands intent faster",
+      "bbox": [
+        88,
+        239.2,
+        854,
+        354.8
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.2.0"
+      },
+      "geometry": "rect",
+      "fillColor": "#FFFFFF"
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/gn29gr2p",
+      "id": "6",
+      "name": "card-title-Understands intent faster",
+      "bbox": [
+        112,
+        264,
+        806,
+        30
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.2.0.0.0"
+      },
+      "geometry": "rect",
+      "text": "Understands intent faster",
+      "textPreview": "Understands intent faster",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Understands intent faster"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Understands intent faster",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Understands intent faster",
+              "fontSize": 24,
+              "color": "#111318",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/58z25kb6",
+      "id": "7",
+      "name": "card-rule-Understands intent faster",
+      "bbox": [
+        112,
+        304,
+        88,
+        4
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.2.0.0.1"
+      },
+      "geometry": "rect",
+      "fillColor": "#7ED7F7",
+      "lineColor": "#7ED7F7",
+      "lineWidth": 0
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ytsvu9kn",
+      "id": "8",
+      "name": "card-body-Understands intent faster",
+      "bbox": [
+        112,
+        320,
+        806,
+        46
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.2.0.0.2"
+      },
+      "geometry": "rect",
+      "text": "OpenAI says GPT-5.5 gets to the real objective sooner, even when the request is messy or multi-part.",
+      "textPreview": "OpenAI says GPT-5.5 gets to the real objective sooner, even when the request is messy or multi-part.",
+      "resolvedFontSize": 19,
+      "resolvedTextStyle": {
+        "fontSize": 19,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "OpenAI says GPT-5.5 gets to the real objective sooner, even when the request is messy or"
+          },
+          {
+            "index": 2,
+            "text": "multi-part."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "OpenAI says GPT-5.5 gets to the real objective sooner, even when the request is messy or multi-part.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "OpenAI says GPT-5.5 gets to the real objective sooner, even when the request is messy or multi-part.",
+              "fontSize": 19,
+              "color": "#111318"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/neloj2t8",
+      "id": "9",
+      "name": "card-Carries more work itself",
+      "bbox": [
+        88,
+        616,
+        854,
+        354.8
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.2.1"
+      },
+      "geometry": "rect",
+      "fillColor": "#FFFFFF"
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/nap4r65w",
+      "id": "10",
+      "name": "card-title-Carries more work itself",
+      "bbox": [
+        112,
+        640,
+        806,
+        30
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.2.1.0.0"
+      },
+      "geometry": "rect",
+      "text": "Carries more work itself",
+      "textPreview": "Carries more work itself",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Carries more work itself"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Carries more work itself",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Carries more work itself",
+              "fontSize": 24,
+              "color": "#111318",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/upwb2hwf",
+      "id": "11",
+      "name": "card-rule-Carries more work itself",
+      "bbox": [
+        112,
+        680,
+        88,
+        4
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.2.1.0.1"
+      },
+      "geometry": "rect",
+      "fillColor": "#FF8E6E",
+      "lineColor": "#FF8E6E",
+      "lineWidth": 0
+    },
+    {
+      "order": 12,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/5gbq1ory",
+      "id": "12",
+      "name": "card-body-Carries more work itself",
+      "bbox": [
+        112,
+        696,
+        806,
+        46
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.2.1.0.2"
+      },
+      "geometry": "rect",
+      "text": "The model is described as planning, using tools, checking its work, navigating ambiguity, and staying on task longer without step-by-step supervision.",
+      "textPreview": "The model is described as planning, using tools, checking its work, navigating ambiguity, and staying on task longer without step-by-step...",
+      "resolvedFontSize": 19,
+      "resolvedTextStyle": {
+        "fontSize": 19,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "The model is described as planning, using tools, checking its work, navigating ambiguity, and"
+          },
+          {
+            "index": 2,
+            "text": "staying on task longer without step-by-step supervision."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "The model is described as planning, using tools, checking its work, navigating ambiguity, and staying on task longer without step-by-step supervision.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "The model is described as planning, using tools, checking its work, navigating ambiguity, and staying on task longer without step-by-step supervision.",
+              "fontSize": 19,
+              "color": "#111318"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/cvixczed",
+      "id": "13",
+      "name": "card-Higher capability without slower serving",
+      "bbox": [
+        978,
+        239.2,
+        854,
+        354.8
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.3.0"
+      },
+      "geometry": "rect",
+      "fillColor": "#FFFFFF"
+    },
+    {
+      "order": 14,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/nyd0z610",
+      "id": "14",
+      "name": "card-title-Higher capability without slower serving",
+      "bbox": [
+        1002,
+        264,
+        806,
+        30
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.3.0.0.0"
+      },
+      "geometry": "rect",
+      "text": "Higher capability without slower serving",
+      "textPreview": "Higher capability without slower serving",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Higher capability without slower serving"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Higher capability without slower serving",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Higher capability without slower serving",
+              "fontSize": 24,
+              "color": "#111318",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/udg7adsj",
+      "id": "15",
+      "name": "card-rule-Higher capability without slower serving",
+      "bbox": [
+        1002,
+        304,
+        88,
+        4
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.3.0.0.1"
+      },
+      "geometry": "rect",
+      "fillColor": "#B7E36A",
+      "lineColor": "#B7E36A",
+      "lineWidth": 0
+    },
+    {
+      "order": 16,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/54zidony",
+      "id": "16",
+      "name": "card-body-Higher capability without slower serving",
+      "bbox": [
+        1002,
+        320,
+        806,
+        46
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.3.0.0.2"
+      },
+      "geometry": "rect",
+      "text": "The article says GPT-5.5 matches GPT-5.4 per-token latency in serving while operating at a higher intelligence level.",
+      "textPreview": "The article says GPT-5.5 matches GPT-5.4 per-token latency in serving while operating at a higher intelligence level.",
+      "resolvedFontSize": 19,
+      "resolvedTextStyle": {
+        "fontSize": 19,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "The article says GPT-5.5 matches GPT-5.4 per-token latency in serving while operating at a"
+          },
+          {
+            "index": 2,
+            "text": "higher intelligence level."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "The article says GPT-5.5 matches GPT-5.4 per-token latency in serving while operating at a higher intelligence level.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "The article says GPT-5.5 matches GPT-5.4 per-token latency in serving while operating at a higher intelligence level.",
+              "fontSize": 19,
+              "color": "#111318"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/cj6tovah",
+      "id": "17",
+      "name": "card-Token efficiency matters",
+      "bbox": [
+        978,
+        616,
+        854,
+        354.8
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.3.1"
+      },
+      "geometry": "rect",
+      "fillColor": "#FFFFFF"
+    },
+    {
+      "order": 18,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/judg7ads",
+      "id": "18",
+      "name": "card-title-Token efficiency matters",
+      "bbox": [
+        1002,
+        640,
+        806,
+        30
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.3.1.0.0"
+      },
+      "geometry": "rect",
+      "text": "Token efficiency matters",
+      "textPreview": "Token efficiency matters",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Token efficiency matters"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Token efficiency matters",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Token efficiency matters",
+              "fontSize": 24,
+              "color": "#111318",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 19,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/u9knih4b",
+      "id": "19",
+      "name": "card-rule-Token efficiency matters",
+      "bbox": [
+        1002,
+        680,
+        88,
+        4
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.3.1.0.1"
+      },
+      "geometry": "rect",
+      "fillColor": "#F1C56A",
+      "lineColor": "#F1C56A",
+      "lineWidth": 0
+    },
+    {
+      "order": 20,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/2hwfyxob",
+      "id": "20",
+      "name": "card-body-Token efficiency matters",
+      "bbox": [
+        1002,
+        696,
+        806,
+        46
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.3.1.0.2"
+      },
+      "geometry": "rect",
+      "text": "OpenAI explicitly claims GPT-5.5 uses significantly fewer tokens for the same Codex tasks, improving both cost and throughput.",
+      "textPreview": "OpenAI explicitly claims GPT-5.5 uses significantly fewer tokens for the same Codex tasks, improving both cost and throughput.",
+      "resolvedFontSize": 19,
+      "resolvedTextStyle": {
+        "fontSize": 19,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "OpenAI explicitly claims GPT-5.5 uses significantly fewer tokens for the same Codex tasks,"
+          },
+          {
+            "index": 2,
+            "text": "improving both cost and throughput."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "OpenAI explicitly claims GPT-5.5 uses significantly fewer tokens for the same Codex tasks, improving both cost and throughput.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "OpenAI explicitly claims GPT-5.5 uses significantly fewer tokens for the same Codex tasks, improving both cost and throughput.",
+              "fontSize": 19,
+              "color": "#111318"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 21,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/r2p8nqxs",
+      "id": "21",
+      "name": "source-Key source statement",
+      "bbox": [
+        88,
+        998,
+        854,
+        14
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.4"
+      },
+      "geometry": "rect",
+      "text": "Key source statements: article lines 44-49 and 189-196 on OpenAI's official release page.",
+      "textPreview": "Key source statements: article lines 44-49 and 189-196 on OpenAI's official release page.",
+      "resolvedFontSize": 11,
+      "resolvedTextStyle": {
+        "fontSize": 11,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Key source statements: article lines 44-49 and 189-196 on OpenAI's official release page."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Key source statements: article lines 44-49 and 189-196 on OpenAI's official release page.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Key source statements: article lines 44-49 and 189-196 on OpenAI's official release page.",
+              "fontSize": 11,
+              "color": "#5E6675"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "composeRuns": [
+    {
+      "index": 1,
+      "frame": {
+        "left": 0,
+        "top": 0,
+        "width": 1920,
+        "height": 1080
+      },
+      "baseUnit": 8,
+      "root": {
+        "path": "0",
+        "kind": "panel",
+        "name": "light-root",
+        "requestedSize": {
+          "width": {
+            "mode": "fill",
+            "value": 1
+          },
+          "height": {
+            "mode": "fill",
+            "value": 1
+          }
+        },
+        "intrinsicSize": {
+          "width": 0,
+          "height": 0
+        },
+        "frame": {
+          "left": 0,
+          "top": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "snappedFrame": {
+          "left": 0,
+          "top": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "children": [
+          {
+            "path": "0.0",
+            "kind": "grid",
+            "name": "thesis-grid",
+            "requestedSize": {
+              "width": {
+                "mode": "fill",
+                "value": 1
+              },
+              "height": {
+                "mode": "fill",
+                "value": 1
+              }
+            },
+            "intrinsicSize": {
+              "width": 212,
+              "height": 348.4
+            },
+            "frame": {
+              "left": 0,
+              "top": 0,
+              "width": 1920,
+              "height": 1080
+            },
+            "children": [
+              {
+                "path": "0.0.0",
+                "kind": "column",
+                "name": "title-The article's core claim",
+                "requestedSize": {
+                  "width": {
+                    "mode": "fill",
+                    "value": 1
+                  },
+                  "height": {
+                    "mode": "hug"
+                  }
+                },
+                "intrinsicSize": {
+                  "width": 1244.74,
+                  "height": 143.2
+                },
+                "frame": {
+                  "left": 88,
+                  "top": 68,
+                  "width": 854,
+                  "height": 143.2
+                },
+                "children": [
+                  {
+                    "path": "0.0.0.0",
+                    "kind": "text",
+                    "name": "headline-The article's core claim",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fill",
+                        "value": 1
+                      },
+                      "height": {
+                        "mode": "hug"
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 0,
+                      "height": 69.6
+                    },
+                    "frame": {
+                      "left": 88,
+                      "top": 68,
+                      "width": 854,
+                      "height": 69.6
+                    },
+                    "snappedFrame": {
+                      "left": 88,
+                      "top": 68,
+                      "width": 854,
+                      "height": 70
+                    },
+                    "children": [],
+                    "text": "The article's core claim",
+                    "transform": "none",
+                    "element": {
+                      "aid": "sh/gbq1oryt",
+                      "id": "2",
+                      "kind": "shape"
+                    }
+                  },
+                  {
+                    "path": "0.0.0.1",
+                    "kind": "text",
+                    "name": "subtitle-The article's core claim",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "wrap",
+                        "max": 1320
+                      },
+                      "height": {
+                        "mode": "hug"
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 1244.74,
+                      "height": 57.6
+                    },
+                    "frame": {
+                      "left": 88,
+                      "top": 153.6,
+                      "width": 1244.74,
+                      "height": 57.6
+                    },
+                    "snappedFrame": {
+                      "left": 88,
+                      "top": 154,
+                      "width": 1244,
+                      "height": 58
+                    },
+                    "children": [],
+                    "text": "GPT-5.5 is presented as a more autonomous model for coding, professional work, computer use, and early scientific research.",
+                    "transform": "none",
+                    "element": {
+                      "aid": "sh/5wjudg7a",
+                      "id": "3",
+                      "kind": "shape"
+                    }
+                  }
+                ],
+                "padding": {
+                  "top": 0,
+                  "right": 0,
+                  "bottom": 0,
+                  "left": 0
+                },
+                "gap": 16,
+                "effectiveGap": 16,
+                "justifyOffset": 0,
+                "align": "start",
+                "justify": "start",
+                "contentFrame": {
+                  "left": 88,
+                  "top": 68,
+                  "width": 854,
+                  "height": 143.2
+                },
+                "items": [
+                  {
+                    "path": "0.0.0.0",
+                    "frame": {
+                      "left": 88,
+                      "top": 68,
+                      "width": 854,
+                      "height": 69.6
+                    }
+                  },
+                  {
+                    "path": "0.0.0.1",
+                    "frame": {
+                      "left": 88,
+                      "top": 153.6,
+                      "width": 1244.74,
+                      "height": 57.6
+                    }
+                  }
+                ]
+              },
+              {
+                "path": "0.0.1",
+                "kind": "text",
+                "name": "thesis-right-kicker",
+                "requestedSize": {
+                  "width": {
+                    "mode": "fill",
+                    "value": 1
+                  },
+                  "height": {
+                    "mode": "hug"
+                  }
+                },
+                "intrinsicSize": {
+                  "width": 0,
+                  "height": 26.4
+                },
+                "frame": {
+                  "left": 978,
+                  "top": 68,
+                  "width": 854,
+                  "height": 143.2
+                },
+                "snappedFrame": {
+                  "left": 978,
+                  "top": 68,
+                  "width": 854,
+                  "height": 144
+                },
+                "children": [],
+                "text": "Release framing",
+                "transform": "none",
+                "element": {
+                  "aid": "sh/yhgn29gr",
+                  "id": "4",
+                  "kind": "shape"
+                }
+              },
+              {
+                "path": "0.0.2",
+                "kind": "column",
+                "name": "thesis-left",
+                "requestedSize": {
+                  "width": {
+                    "mode": "fill",
+                    "value": 1
+                  },
+                  "height": {
+                    "mode": "fill",
+                    "value": 1
+                  }
+                },
+                "intrinsicSize": {
+                  "width": 0,
+                  "height": 22
+                },
+                "frame": {
+                  "left": 88,
+                  "top": 239.2,
+                  "width": 854,
+                  "height": 731.6
+                },
+                "children": [
+                  {
+                    "path": "0.0.2.0",
+                    "kind": "panel",
+                    "name": "card-Understands intent faster",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fill",
+                        "value": 1
+                      },
+                      "height": {
+                        "mode": "fill",
+                        "value": 1
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 48,
+                      "height": 48
+                    },
+                    "frame": {
+                      "left": 88,
+                      "top": 239.2,
+                      "width": 854,
+                      "height": 354.8
+                    },
+                    "snappedFrame": {
+                      "left": 88,
+                      "top": 239.2,
+                      "width": 854,
+                      "height": 354.8
+                    },
+                    "children": [
+                      {
+                        "path": "0.0.2.0.0",
+                        "kind": "column",
+                        "name": "card-col-Understands intent faster",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "fill",
+                            "value": 1
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 88,
+                          "height": 79.6
+                        },
+                        "frame": {
+                          "left": 112,
+                          "top": 263.2,
+                          "width": 806,
+                          "height": 306.8
+                        },
+                        "children": [
+                          {
+                            "path": "0.0.2.0.0.0",
+                            "kind": "text",
+                            "name": "card-title-Understands intent faster",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fill",
+                                "value": 1
+                              },
+                              "height": {
+                                "mode": "hug"
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 0,
+                              "height": 28.8
+                            },
+                            "frame": {
+                              "left": 112,
+                              "top": 263.2,
+                              "width": 806,
+                              "height": 28.8
+                            },
+                            "snappedFrame": {
+                              "left": 112,
+                              "top": 264,
+                              "width": 806,
+                              "height": 30
+                            },
+                            "children": [],
+                            "text": "Understands intent faster",
+                            "transform": "none",
+                            "element": {
+                              "aid": "sh/gn29gr2p",
+                              "id": "6",
+                              "kind": "shape"
+                            }
+                          },
+                          {
+                            "path": "0.0.2.0.0.1",
+                            "kind": "rule",
+                            "name": "card-rule-Understands intent faster",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fixed",
+                                "value": 88
+                              },
+                              "height": {
+                                "mode": "fixed",
+                                "value": 4
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 88,
+                              "height": 4
+                            },
+                            "frame": {
+                              "left": 112,
+                              "top": 304,
+                              "width": 88,
+                              "height": 4
+                            },
+                            "snappedFrame": {
+                              "left": 112,
+                              "top": 304,
+                              "width": 88,
+                              "height": 4
+                            },
+                            "children": [],
+                            "weight": 4,
+                            "element": {
+                              "aid": "sh/58z25kb6",
+                              "id": "7",
+                              "kind": "shape"
+                            }
+                          },
+                          {
+                            "path": "0.0.2.0.0.2",
+                            "kind": "text",
+                            "name": "card-body-Understands intent faster",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fill",
+                                "value": 1
+                              },
+                              "height": {
+                                "mode": "hug"
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 0,
+                              "height": 22.8
+                            },
+                            "frame": {
+                              "left": 112,
+                              "top": 320,
+                              "width": 806,
+                              "height": 45.6
+                            },
+                            "snappedFrame": {
+                              "left": 112,
+                              "top": 320,
+                              "width": 806,
+                              "height": 46
+                            },
+                            "children": [],
+                            "text": "OpenAI says GPT-5.5 gets to the real objective sooner, even when the request is messy or multi-part.",
+                            "transform": "none",
+                            "element": {
+                              "aid": "sh/ytsvu9kn",
+                              "id": "8",
+                              "kind": "shape"
+                            }
+                          }
+                        ],
+                        "padding": {
+                          "top": 0,
+                          "right": 0,
+                          "bottom": 0,
+                          "left": 0
+                        },
+                        "gap": 12,
+                        "effectiveGap": 12,
+                        "justifyOffset": 0,
+                        "align": "start",
+                        "justify": "start",
+                        "contentFrame": {
+                          "left": 112,
+                          "top": 263.2,
+                          "width": 806,
+                          "height": 306.8
+                        },
+                        "items": [
+                          {
+                            "path": "0.0.2.0.0.0",
+                            "frame": {
+                              "left": 112,
+                              "top": 263.2,
+                              "width": 806,
+                              "height": 28.8
+                            }
+                          },
+                          {
+                            "path": "0.0.2.0.0.1",
+                            "frame": {
+                              "left": 112,
+                              "top": 304,
+                              "width": 88,
+                              "height": 4
+                            }
+                          },
+                          {
+                            "path": "0.0.2.0.0.2",
+                            "frame": {
+                              "left": 112,
+                              "top": 320,
+                              "width": 806,
+                              "height": 45.6
+                            }
+                          }
+                        ]
+                      }
+                    ],
+                    "padding": {
+                      "top": 24,
+                      "right": 24,
+                      "bottom": 24,
+                      "left": 24
+                    },
+                    "align": "start",
+                    "justify": "start",
+                    "contentFrame": {
+                      "left": 112,
+                      "top": 263.2,
+                      "width": 806,
+                      "height": 306.8
+                    },
+                    "element": {
+                      "aid": "sh/n29gr2p8",
+                      "id": "5",
+                      "kind": "shape"
+                    }
+                  },
+                  {
+                    "path": "0.0.2.1",
+                    "kind": "panel",
+                    "name": "card-Carries more work itself",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fill",
+                        "value": 1
+                      },
+                      "height": {
+                        "mode": "fill",
+                        "value": 1
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 48,
+                      "height": 48
+                    },
+                    "frame": {
+                      "left": 88,
+                      "top": 616,
+                      "width": 854,
+                      "height": 354.8
+                    },
+                    "snappedFrame": {
+                      "left": 88,
+                      "top": 616,
+                      "width": 854,
+                      "height": 354.8
+                    },
+                    "children": [
+                      {
+                        "path": "0.0.2.1.0",
+                        "kind": "column",
+                        "name": "card-col-Carries more work itself",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "fill",
+                            "value": 1
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 88,
+                          "height": 79.6
+                        },
+                        "frame": {
+                          "left": 112,
+                          "top": 640,
+                          "width": 806,
+                          "height": 306.8
+                        },
+                        "children": [
+                          {
+                            "path": "0.0.2.1.0.0",
+                            "kind": "text",
+                            "name": "card-title-Carries more work itself",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fill",
+                                "value": 1
+                              },
+                              "height": {
+                                "mode": "hug"
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 0,
+                              "height": 28.8
+                            },
+                            "frame": {
+                              "left": 112,
+                              "top": 640,
+                              "width": 806,
+                              "height": 28.8
+                            },
+                            "snappedFrame": {
+                              "left": 112,
+                              "top": 640,
+                              "width": 806,
+                              "height": 30
+                            },
+                            "children": [],
+                            "text": "Carries more work itself",
+                            "transform": "none",
+                            "element": {
+                              "aid": "sh/nap4r65w",
+                              "id": "10",
+                              "kind": "shape"
+                            }
+                          },
+                          {
+                            "path": "0.0.2.1.0.1",
+                            "kind": "rule",
+                            "name": "card-rule-Carries more work itself",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fixed",
+                                "value": 88
+                              },
+                              "height": {
+                                "mode": "fixed",
+                                "value": 4
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 88,
+                              "height": 4
+                            },
+                            "frame": {
+                              "left": 112,
+                              "top": 680.8,
+                              "width": 88,
+                              "height": 4
+                            },
+                            "snappedFrame": {
+                              "left": 112,
+                              "top": 680,
+                              "width": 88,
+                              "height": 4
+                            },
+                            "children": [],
+                            "weight": 4,
+                            "element": {
+                              "aid": "sh/upwb2hwf",
+                              "id": "11",
+                              "kind": "shape"
+                            }
+                          },
+                          {
+                            "path": "0.0.2.1.0.2",
+                            "kind": "text",
+                            "name": "card-body-Carries more work itself",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fill",
+                                "value": 1
+                              },
+                              "height": {
+                                "mode": "hug"
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 0,
+                              "height": 22.8
+                            },
+                            "frame": {
+                              "left": 112,
+                              "top": 696.8,
+                              "width": 806,
+                              "height": 45.6
+                            },
+                            "snappedFrame": {
+                              "left": 112,
+                              "top": 696,
+                              "width": 806,
+                              "height": 46
+                            },
+                            "children": [],
+                            "text": "The model is described as planning, using tools, checking its work, navigating ambiguity, and staying on task longer without step-by-step supervision.",
+                            "transform": "none",
+                            "element": {
+                              "aid": "sh/5gbq1ory",
+                              "id": "12",
+                              "kind": "shape"
+                            }
+                          }
+                        ],
+                        "padding": {
+                          "top": 0,
+                          "right": 0,
+                          "bottom": 0,
+                          "left": 0
+                        },
+                        "gap": 12,
+                        "effectiveGap": 12,
+                        "justifyOffset": 0,
+                        "align": "start",
+                        "justify": "start",
+                        "contentFrame": {
+                          "left": 112,
+                          "top": 640,
+                          "width": 806,
+                          "height": 306.8
+                        },
+                        "items": [
+                          {
+                            "path": "0.0.2.1.0.0",
+                            "frame": {
+                              "left": 112,
+                              "top": 640,
+                              "width": 806,
+                              "height": 28.8
+                            }
+                          },
+                          {
+                            "path": "0.0.2.1.0.1",
+                            "frame": {
+                              "left": 112,
+                              "top": 680.8,
+                              "width": 88,
+                              "height": 4
+                            }
+                          },
+                          {
+                            "path": "0.0.2.1.0.2",
+                            "frame": {
+                              "left": 112,
+                              "top": 696.8,
+                              "width": 806,
+                              "height": 45.6
+                            }
+                          }
+                        ]
+                      }
+                    ],
+                    "padding": {
+                      "top": 24,
+                      "right": 24,
+                      "bottom": 24,
+                      "left": 24
+                    },
+                    "align": "start",
+                    "justify": "start",
+                    "contentFrame": {
+                      "left": 112,
+                      "top": 640,
+                      "width": 806,
+                      "height": 306.8
+                    },
+                    "element": {
+                      "aid": "sh/neloj2t8",
+                      "id": "9",
+                      "kind": "shape"
+                    }
+                  }
+                ],
+                "padding": {
+                  "top": 0,
+                  "right": 0,
+                  "bottom": 0,
+                  "left": 0
+                },
+                "gap": 22,
+                "effectiveGap": 22,
+                "justifyOffset": 0,
+                "align": "start",
+                "justify": "start",
+                "contentFrame": {
+                  "left": 88,
+                  "top": 239.2,
+                  "width": 854,
+                  "height": 731.6
+                },
+                "items": [
+                  {
+                    "path": "0.0.2.0",
+                    "frame": {
+                      "left": 88,
+                      "top": 239.2,
+                      "width": 854,
+                      "height": 354.8
+                    }
+                  },
+                  {
+                    "path": "0.0.2.1",
+                    "frame": {
+                      "left": 88,
+                      "top": 616,
+                      "width": 854,
+                      "height": 354.8
+                    }
+                  }
+                ]
+              },
+              {
+                "path": "0.0.3",
+                "kind": "column",
+                "name": "thesis-right",
+                "requestedSize": {
+                  "width": {
+                    "mode": "fill",
+                    "value": 1
+                  },
+                  "height": {
+                    "mode": "fill",
+                    "value": 1
+                  }
+                },
+                "intrinsicSize": {
+                  "width": 0,
+                  "height": 22
+                },
+                "frame": {
+                  "left": 978,
+                  "top": 239.2,
+                  "width": 854,
+                  "height": 731.6
+                },
+                "children": [
+                  {
+                    "path": "0.0.3.0",
+                    "kind": "panel",
+                    "name": "card-Higher capability without slower serving",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fill",
+                        "value": 1
+                      },
+                      "height": {
+                        "mode": "fill",
+                        "value": 1
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 48,
+                      "height": 48
+                    },
+                    "frame": {
+                      "left": 978,
+                      "top": 239.2,
+                      "width": 854,
+                      "height": 354.8
+                    },
+                    "snappedFrame": {
+                      "left": 978,
+                      "top": 239.2,
+                      "width": 854,
+                      "height": 354.8
+                    },
+                    "children": [
+                      {
+                        "path": "0.0.3.0.0",
+                        "kind": "column",
+                        "name": "card-col-Higher capability without slower serving",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "fill",
+                            "value": 1
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 88,
+                          "height": 79.6
+                        },
+                        "frame": {
+                          "left": 1002,
+                          "top": 263.2,
+                          "width": 806,
+                          "height": 306.8
+                        },
+                        "children": [
+                          {
+                            "path": "0.0.3.0.0.0",
+                            "kind": "text",
+                            "name": "card-title-Higher capability without slower serving",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fill",
+                                "value": 1
+                              },
+                              "height": {
+                                "mode": "hug"
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 0,
+                              "height": 28.8
+                            },
+                            "frame": {
+                              "left": 1002,
+                              "top": 263.2,
+                              "width": 806,
+                              "height": 28.8
+                            },
+                            "snappedFrame": {
+                              "left": 1002,
+                              "top": 264,
+                              "width": 806,
+                              "height": 30
+                            },
+                            "children": [],
+                            "text": "Higher capability without slower serving",
+                            "transform": "none",
+                            "element": {
+                              "aid": "sh/nyd0z610",
+                              "id": "14",
+                              "kind": "shape"
+                            }
+                          },
+                          {
+                            "path": "0.0.3.0.0.1",
+                            "kind": "rule",
+                            "name": "card-rule-Higher capability without slower serving",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fixed",
+                                "value": 88
+                              },
+                              "height": {
+                                "mode": "fixed",
+                                "value": 4
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 88,
+                              "height": 4
+                            },
+                            "frame": {
+                              "left": 1002,
+                              "top": 304,
+                              "width": 88,
+                              "height": 4
+                            },
+                            "snappedFrame": {
+                              "left": 1002,
+                              "top": 304,
+                              "width": 88,
+                              "height": 4
+                            },
+                            "children": [],
+                            "weight": 4,
+                            "element": {
+                              "aid": "sh/udg7adsj",
+                              "id": "15",
+                              "kind": "shape"
+                            }
+                          },
+                          {
+                            "path": "0.0.3.0.0.2",
+                            "kind": "text",
+                            "name": "card-body-Higher capability without slower serving",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fill",
+                                "value": 1
+                              },
+                              "height": {
+                                "mode": "hug"
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 0,
+                              "height": 22.8
+                            },
+                            "frame": {
+                              "left": 1002,
+                              "top": 320,
+                              "width": 806,
+                              "height": 45.6
+                            },
+                            "snappedFrame": {
+                              "left": 1002,
+                              "top": 320,
+                              "width": 806,
+                              "height": 46
+                            },
+                            "children": [],
+                            "text": "The article says GPT-5.5 matches GPT-5.4 per-token latency in serving while operating at a higher intelligence level.",
+                            "transform": "none",
+                            "element": {
+                              "aid": "sh/54zidony",
+                              "id": "16",
+                              "kind": "shape"
+                            }
+                          }
+                        ],
+                        "padding": {
+                          "top": 0,
+                          "right": 0,
+                          "bottom": 0,
+                          "left": 0
+                        },
+                        "gap": 12,
+                        "effectiveGap": 12,
+                        "justifyOffset": 0,
+                        "align": "start",
+                        "justify": "start",
+                        "contentFrame": {
+                          "left": 1002,
+                          "top": 263.2,
+                          "width": 806,
+                          "height": 306.8
+                        },
+                        "items": [
+                          {
+                            "path": "0.0.3.0.0.0",
+                            "frame": {
+                              "left": 1002,
+                              "top": 263.2,
+                              "width": 806,
+                              "height": 28.8
+                            }
+                          },
+                          {
+                            "path": "0.0.3.0.0.1",
+                            "frame": {
+                              "left": 1002,
+                              "top": 304,
+                              "width": 88,
+                              "height": 4
+                            }
+                          },
+                          {
+                            "path": "0.0.3.0.0.2",
+                            "frame": {
+                              "left": 1002,
+                              "top": 320,
+                              "width": 806,
+                              "height": 45.6
+                            }
+                          }
+                        ]
+                      }
+                    ],
+                    "padding": {
+                      "top": 24,
+                      "right": 24,
+                      "bottom": 24,
+                      "left": 24
+                    },
+                    "align": "start",
+                    "justify": "start",
+                    "contentFrame": {
+                      "left": 1002,
+                      "top": 263.2,
+                      "width": 806,
+                      "height": 306.8
+                    },
+                    "element": {
+                      "aid": "sh/cvixczed",
+                      "id": "13",
+                      "kind": "shape"
+                    }
+                  },
+                  {
+                    "path": "0.0.3.1",
+                    "kind": "panel",
+                    "name": "card-Token efficiency matters",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fill",
+                        "value": 1
+                      },
+                      "height": {
+                        "mode": "fill",
+                        "value": 1
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 48,
+                      "height": 48
+                    },
+                    "frame": {
+                      "left": 978,
+                      "top": 616,
+                      "width": 854,
+                      "height": 354.8
+                    },
+                    "snappedFrame": {
+                      "left": 978,
+                      "top": 616,
+                      "width": 854,
+                      "height": 354.8
+                    },
+                    "children": [
+                      {
+                        "path": "0.0.3.1.0",
+                        "kind": "column",
+                        "name": "card-col-Token efficiency matters",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "fill",
+                            "value": 1
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 88,
+                          "height": 79.6
+                        },
+                        "frame": {
+                          "left": 1002,
+                          "top": 640,
+                          "width": 806,
+                          "height": 306.8
+                        },
+                        "children": [
+                          {
+                            "path": "0.0.3.1.0.0",
+                            "kind": "text",
+                            "name": "card-title-Token efficiency matters",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fill",
+                                "value": 1
+                              },
+                              "height": {
+                                "mode": "hug"
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 0,
+                              "height": 28.8
+                            },
+                            "frame": {
+                              "left": 1002,
+                              "top": 640,
+                              "width": 806,
+                              "height": 28.8
+                            },
+                            "snappedFrame": {
+                              "left": 1002,
+                              "top": 640,
+                              "width": 806,
+                              "height": 30
+                            },
+                            "children": [],
+                            "text": "Token efficiency matters",
+                            "transform": "none",
+                            "element": {
+                              "aid": "sh/judg7ads",
+                              "id": "18",
+                              "kind": "shape"
+                            }
+                          },
+                          {
+                            "path": "0.0.3.1.0.1",
+                            "kind": "rule",
+                            "name": "card-rule-Token efficiency matters",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fixed",
+                                "value": 88
+                              },
+                              "height": {
+                                "mode": "fixed",
+                                "value": 4
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 88,
+                              "height": 4
+                            },
+                            "frame": {
+                              "left": 1002,
+                              "top": 680.8,
+                              "width": 88,
+                              "height": 4
+                            },
+                            "snappedFrame": {
+                              "left": 1002,
+                              "top": 680,
+                              "width": 88,
+                              "height": 4
+                            },
+                            "children": [],
+                            "weight": 4,
+                            "element": {
+                              "aid": "sh/u9knih4b",
+                              "id": "19",
+                              "kind": "shape"
+                            }
+                          },
+                          {
+                            "path": "0.0.3.1.0.2",
+                            "kind": "text",
+                            "name": "card-body-Token efficiency matters",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fill",
+                                "value": 1
+                              },
+                              "height": {
+                                "mode": "hug"
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 0,
+                              "height": 22.8
+                            },
+                            "frame": {
+                              "left": 1002,
+                              "top": 696.8,
+                              "width": 806,
+                              "height": 45.6
+                            },
+                            "snappedFrame": {
+                              "left": 1002,
+                              "top": 696,
+                              "width": 806,
+                              "height": 46
+                            },
+                            "children": [],
+                            "text": "OpenAI explicitly claims GPT-5.5 uses significantly fewer tokens for the same Codex tasks, improving both cost and throughput.",
+                            "transform": "none",
+                            "element": {
+                              "aid": "sh/2hwfyxob",
+                              "id": "20",
+                              "kind": "shape"
+                            }
+                          }
+                        ],
+                        "padding": {
+                          "top": 0,
+                          "right": 0,
+                          "bottom": 0,
+                          "left": 0
+                        },
+                        "gap": 12,
+                        "effectiveGap": 12,
+                        "justifyOffset": 0,
+                        "align": "start",
+                        "justify": "start",
+                        "contentFrame": {
+                          "left": 1002,
+                          "top": 640,
+                          "width": 806,
+                          "height": 306.8
+                        },
+                        "items": [
+                          {
+                            "path": "0.0.3.1.0.0",
+                            "frame": {
+                              "left": 1002,
+                              "top": 640,
+                              "width": 806,
+                              "height": 28.8
+                            }
+                          },
+                          {
+                            "path": "0.0.3.1.0.1",
+                            "frame": {
+                              "left": 1002,
+                              "top": 680.8,
+                              "width": 88,
+                              "height": 4
+                            }
+                          },
+                          {
+                            "path": "0.0.3.1.0.2",
+                            "frame": {
+                              "left": 1002,
+                              "top": 696.8,
+                              "width": 806,
+                              "height": 45.6
+                            }
+                          }
+                        ]
+                      }
+                    ],
+                    "padding": {
+                      "top": 24,
+                      "right": 24,
+                      "bottom": 24,
+                      "left": 24
+                    },
+                    "align": "start",
+                    "justify": "start",
+                    "contentFrame": {
+                      "left": 1002,
+                      "top": 640,
+                      "width": 806,
+                      "height": 306.8
+                    },
+                    "element": {
+                      "aid": "sh/cj6tovah",
+                      "id": "17",
+                      "kind": "shape"
+                    }
+                  }
+                ],
+                "padding": {
+                  "top": 0,
+                  "right": 0,
+                  "bottom": 0,
+                  "left": 0
+                },
+                "gap": 22,
+                "effectiveGap": 22,
+                "justifyOffset": 0,
+                "align": "start",
+                "justify": "start",
+                "contentFrame": {
+                  "left": 978,
+                  "top": 239.2,
+                  "width": 854,
+                  "height": 731.6
+                },
+                "items": [
+                  {
+                    "path": "0.0.3.0",
+                    "frame": {
+                      "left": 978,
+                      "top": 239.2,
+                      "width": 854,
+                      "height": 354.8
+                    }
+                  },
+                  {
+                    "path": "0.0.3.1",
+                    "frame": {
+                      "left": 978,
+                      "top": 616,
+                      "width": 854,
+                      "height": 354.8
+                    }
+                  }
+                ]
+              },
+              {
+                "path": "0.0.4",
+                "kind": "text",
+                "name": "source-Key source statement",
+                "requestedSize": {
+                  "width": {
+                    "mode": "fill",
+                    "value": 1
+                  },
+                  "height": {
+                    "mode": "hug"
+                  }
+                },
+                "intrinsicSize": {
+                  "width": 0,
+                  "height": 13.2
+                },
+                "frame": {
+                  "left": 88,
+                  "top": 998.8,
+                  "width": 854,
+                  "height": 13.2
+                },
+                "snappedFrame": {
+                  "left": 88,
+                  "top": 998,
+                  "width": 854,
+                  "height": 14
+                },
+                "children": [],
+                "text": "Key source statements: article lines 44-49 and 189-196 on OpenAI's official release page.",
+                "transform": "none",
+                "element": {
+                  "aid": "sh/r2p8nqxs",
+                  "id": "21",
+                  "kind": "shape"
+                }
+              }
+            ],
+            "padding": {
+              "top": 68,
+              "right": 88,
+              "bottom": 68,
+              "left": 88
+            },
+            "columnGap": 36,
+            "rowGap": 28,
+            "alignItems": "stretch",
+            "justifyItems": "stretch",
+            "contentFrame": {
+              "left": 88,
+              "top": 68,
+              "width": 1744,
+              "height": 944
+            },
+            "columns": [
+              {
+                "mode": "fr",
+                "value": 1
+              },
+              {
+                "mode": "fr",
+                "value": 1
+              }
+            ],
+            "rows": [
+              "auto",
+              {
+                "mode": "fr",
+                "value": 1
+              },
+              "auto"
+            ],
+            "autoRows": "auto",
+            "resolvedRows": [
+              "auto",
+              {
+                "mode": "fr",
+                "value": 1
+              },
+              "auto"
+            ],
+            "columnSizes": [
+              854,
+              854
+            ],
+            "rowSizes": [
+              143.2,
+              731.6,
+              13.2
+            ],
+            "cells": [
+              {
+                "path": "0.0.0",
+                "column": 0,
+                "row": 0,
+                "columnSpan": 1,
+                "rowSpan": 1,
+                "cellFrame": {
+                  "left": 88,
+                  "top": 68,
+                  "width": 854,
+                  "height": 143.2
+                }
+              },
+              {
+                "path": "0.0.1",
+                "column": 1,
+                "row": 0,
+                "columnSpan": 1,
+                "rowSpan": 1,
+                "cellFrame": {
+                  "left": 978,
+                  "top": 68,
+                  "width": 854,
+                  "height": 143.2
+                }
+              },
+              {
+                "path": "0.0.2",
+                "column": 0,
+                "row": 1,
+                "columnSpan": 1,
+                "rowSpan": 1,
+                "cellFrame": {
+                  "left": 88,
+                  "top": 239.2,
+                  "width": 854,
+                  "height": 731.6
+                }
+              },
+              {
+                "path": "0.0.3",
+                "column": 1,
+                "row": 1,
+                "columnSpan": 1,
+                "rowSpan": 1,
+                "cellFrame": {
+                  "left": 978,
+                  "top": 239.2,
+                  "width": 854,
+                  "height": 731.6
+                }
+              },
+              {
+                "path": "0.0.4",
+                "column": 0,
+                "row": 2,
+                "columnSpan": 1,
+                "rowSpan": 1,
+                "cellFrame": {
+                  "left": 88,
+                  "top": 998.8,
+                  "width": 854,
+                  "height": 13.2
+                }
+              }
+            ]
+          }
+        ],
+        "padding": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "align": "start",
+        "justify": "start",
+        "contentFrame": {
+          "left": 0,
+          "top": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "element": {
+          "aid": "sh/nuxc3ylc",
+          "id": "1",
+          "kind": "shape"
+        }
+      }
+    }
+  ]
+}

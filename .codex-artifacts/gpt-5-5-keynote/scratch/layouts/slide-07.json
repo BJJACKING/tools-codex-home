@@ -1,0 +1,1926 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/289k1w",
+    "id": "289k1w",
+    "slide": 7,
+    "layoutId": "731f0c31-8cf1-4569-a1cd-0ecf88bd6e39",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "25acd4c0-cfa9-4606-a955-4ddadf1ca41d",
+    "masterLayoutName": "Master",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "+mn-lt"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "731f0c31-8cf1-4569-a1cd-0ecf88bd6e39",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "25acd4c0-cfa9-4606-a955-4ddadf1ca41d",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "25acd4c0-cfa9-4606-a955-4ddadf1ca41d",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/kre1w7mp",
+      "id": "1",
+      "name": "light-root",
+      "bbox": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0"
+      },
+      "geometry": "rect",
+      "fillColor": "#F6F3ED"
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/val87ed8",
+      "id": "2",
+      "name": "headline-Availability and pricing",
+      "bbox": [
+        88,
+        68,
+        858,
+        70
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.0.0"
+      },
+      "geometry": "rect",
+      "text": "Availability and pricing",
+      "textPreview": "Availability and pricing",
+      "resolvedFontSize": 58,
+      "resolvedTextStyle": {
+        "fontSize": 58,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Availability and pricing"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Availability and pricing",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Availability and pricing",
+              "fontSize": 58,
+              "color": "#111318",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/6psfil0r",
+      "id": "3",
+      "name": "subtitle-Availability and pricing",
+      "bbox": [
+        88,
+        154,
+        1210,
+        58
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.0.1"
+      },
+      "geometry": "rect",
+      "text": "This part changed quickly: the article was published on April 23, 2026, and updated on April 24, 2026 to note API availability.",
+      "textPreview": "This part changed quickly: the article was published on April 23, 2026, and updated on April 24, 2026 to note API availability.",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "This part changed quickly: the article was published on April 23, 2026, and updated on April 24, 2026 to note"
+          },
+          {
+            "index": 2,
+            "text": "API availability."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "This part changed quickly: the article was published on April 23, 2026, and updated on April 24, 2026 to note API availability.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "This part changed quickly: the article was published on April 23, 2026, and updated on April 24, 2026 to note API availability.",
+              "fontSize": 24,
+              "color": "#111318"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/donyd0z6",
+      "id": "4",
+      "name": "availability-kicker",
+      "bbox": [
+        974,
+        68,
+        858,
+        144
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.1"
+      },
+      "geometry": "rect",
+      "text": "What is available where",
+      "textPreview": "What is available where",
+      "resolvedFontSize": 22,
+      "resolvedTextStyle": {
+        "fontSize": 22,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "What is available where"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "What is available where",
+          "runs": [
+            {
+              "index": 1,
+              "text": "What is available where",
+              "fontSize": 22,
+              "color": "#7ED7F7",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/k3q5o7qp",
+      "id": "5",
+      "name": "card-ChatGPT",
+      "bbox": [
+        88,
+        233.2,
+        858,
+        360.8
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.2"
+      },
+      "geometry": "rect",
+      "fillColor": "#D9F5FF"
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/vixczed8",
+      "id": "6",
+      "name": "card-title-ChatGPT",
+      "bbox": [
+        112,
+        258,
+        810,
+        30
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.2.0.0"
+      },
+      "geometry": "rect",
+      "text": "ChatGPT",
+      "textPreview": "ChatGPT",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "ChatGPT"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "ChatGPT",
+          "runs": [
+            {
+              "index": 1,
+              "text": "ChatGPT",
+              "fontSize": 24,
+              "color": "#111318",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/2x4nap4r",
+      "id": "7",
+      "name": "card-rule-ChatGPT",
+      "bbox": [
+        112,
+        298,
+        88,
+        4
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.2.0.1"
+      },
+      "geometry": "rect",
+      "fillColor": "#7ED7F7",
+      "lineColor": "#7ED7F7",
+      "lineWidth": 0
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/d0z61032",
+      "id": "8",
+      "name": "card-body-ChatGPT",
+      "bbox": [
+        112,
+        314,
+        810,
+        46
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.2.0.2"
+      },
+      "geometry": "rect",
+      "text": "GPT-5.5 Thinking: Plus, Pro, Business, Enterprise.\nGPT-5.5 Pro: Pro, Business, Enterprise.",
+      "textPreview": "GPT-5.5 Thinking: Plus, Pro, Business, Enterprise. | GPT-5.5 Pro: Pro, Business, Enterprise.",
+      "resolvedFontSize": 19,
+      "resolvedTextStyle": {
+        "fontSize": 19,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "GPT-5.5 Thinking: Plus, Pro, Business, Enterprise."
+          },
+          {
+            "index": 2,
+            "text": "GPT-5.5 Pro: Pro, Business, Enterprise."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "GPT-5.5 Thinking: Plus, Pro, Business, Enterprise.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "GPT-5.5 Thinking: Plus, Pro, Business, Enterprise.",
+              "fontSize": 19,
+              "color": "#111318"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "text": "GPT-5.5 Pro: Pro, Business, Enterprise.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "GPT-5.5 Pro: Pro, Business, Enterprise.",
+              "fontSize": 19,
+              "color": "#111318"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/kf6dcbul",
+      "id": "9",
+      "name": "card-Codex",
+      "bbox": [
+        974,
+        233.2,
+        858,
+        360.8
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.3"
+      },
+      "geometry": "rect",
+      "fillColor": "#FFE2D8"
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ylc7u54z",
+      "id": "10",
+      "name": "card-title-Codex",
+      "bbox": [
+        998,
+        258,
+        810,
+        30
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.3.0.0"
+      },
+      "geometry": "rect",
+      "text": "Codex",
+      "textPreview": "Codex",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Codex"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Codex",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Codex",
+              "fontSize": 24,
+              "color": "#111318",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/r65wjudg",
+      "id": "11",
+      "name": "card-rule-Codex",
+      "bbox": [
+        998,
+        298,
+        88,
+        4
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.3.0.1"
+      },
+      "geometry": "rect",
+      "fillColor": "#FF8E6E",
+      "lineColor": "#FF8E6E",
+      "lineWidth": 0
+    },
+    {
+      "order": 12,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/gr2p8nqx",
+      "id": "12",
+      "name": "card-body-Codex",
+      "bbox": [
+        998,
+        314,
+        810,
+        70
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.3.0.2"
+      },
+      "geometry": "rect",
+      "text": "GPT-5.5: Plus, Pro, Business, Enterprise, Edu, Go.\nContext window: 400K.\nFast mode: 1.5x faster for 2.5x the cost.",
+      "textPreview": "GPT-5.5: Plus, Pro, Business, Enterprise, Edu, Go. | Context window: 400K. | Fast mode: 1.5x faster for 2.5x the cost.",
+      "resolvedFontSize": 19,
+      "resolvedTextStyle": {
+        "fontSize": 19,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 3,
+        "lines": [
+          {
+            "index": 1,
+            "text": "GPT-5.5: Plus, Pro, Business, Enterprise, Edu, Go."
+          },
+          {
+            "index": 2,
+            "text": "Context window: 400K."
+          },
+          {
+            "index": 3,
+            "text": "Fast mode: 1.5x faster for 2.5x the cost."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "GPT-5.5: Plus, Pro, Business, Enterprise, Edu, Go.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "GPT-5.5: Plus, Pro, Business, Enterprise, Edu, Go.",
+              "fontSize": 19,
+              "color": "#111318"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "text": "Context window: 400K.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Context window: 400K.",
+              "fontSize": 19,
+              "color": "#111318"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "text": "Fast mode: 1.5x faster for 2.5x the cost.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Fast mode: 1.5x faster for 2.5x the cost.",
+              "fontSize": 19,
+              "color": "#111318"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/9cvixcze",
+      "id": "13",
+      "name": "api-panel",
+      "bbox": [
+        88,
+        616,
+        1744,
+        360.8
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.4"
+      },
+      "geometry": "rect",
+      "fillColor": "#FFFFFF"
+    },
+    {
+      "order": 14,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/yxobm58z",
+      "id": "14",
+      "name": "api-title",
+      "bbox": [
+        116,
+        644,
+        1688,
+        32
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.4.0.0"
+      },
+      "geometry": "rect",
+      "text": "API",
+      "textPreview": "API",
+      "resolvedFontSize": 26,
+      "resolvedTextStyle": {
+        "fontSize": 26,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "API"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "API",
+          "runs": [
+            {
+              "index": 1,
+              "text": "API",
+              "fontSize": 26,
+              "color": "#111318",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/nih4byhg",
+      "id": "15",
+      "name": "api-copy",
+      "bbox": [
+        116,
+        690,
+        1688,
+        168
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.4.0.1"
+      },
+      "geometry": "rect",
+      "text": "Responses API and Chat Completions API. Context window: 1M.\n\ngpt-5.5: $5 per 1M input tokens, $30 per 1M output tokens.\n\ngpt-5.5-pro: $30 per 1M input tokens, $180 per 1M output tokens.\n\nBatch and Flex pricing are available at half the standard rate. Priority processing is 2.5x the standard rate.",
+      "textPreview": "Responses API and Chat Completions API. Context window: 1M. |  | gpt-5.5: $5 per 1M input tokens, $30 per 1M output tokens. |  | gpt-5.5-...",
+      "resolvedFontSize": 20,
+      "resolvedTextStyle": {
+        "fontSize": 20,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 7,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Responses API and Chat Completions API. Context window: 1M."
+          },
+          {
+            "index": 2,
+            "text": ""
+          },
+          {
+            "index": 3,
+            "text": "gpt-5.5: $5 per 1M input tokens, $30 per 1M output tokens."
+          },
+          {
+            "index": 4,
+            "text": ""
+          },
+          {
+            "index": 5,
+            "text": "gpt-5.5-pro: $30 per 1M input tokens, $180 per 1M output tokens."
+          },
+          {
+            "index": 6,
+            "text": ""
+          },
+          {
+            "index": 7,
+            "text": "Batch and Flex pricing are available at half the standard rate. Priority processing is 2.5x the standard rate."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Responses API and Chat Completions API. Context window: 1M.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Responses API and Chat Completions API. Context window: 1M.",
+              "fontSize": 20,
+              "color": "#111318"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "text": "gpt-5.5: $5 per 1M input tokens, $30 per 1M output tokens.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "gpt-5.5: $5 per 1M input tokens, $30 per 1M output tokens.",
+              "fontSize": 20,
+              "color": "#111318"
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "text": "gpt-5.5-pro: $30 per 1M input tokens, $180 per 1M output tokens.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "gpt-5.5-pro: $30 per 1M input tokens, $180 per 1M output tokens.",
+              "fontSize": 20,
+              "color": "#111318"
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "text": "Batch and Flex pricing are available at half the standard rate. Priority processing is 2.5x the standard rate.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Batch and Flex pricing are available at half the standard rate. Priority processing is 2.5x the standard rate.",
+              "fontSize": 20,
+              "color": "#111318"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/g3ex0nux",
+      "id": "16",
+      "name": "source-Availability and pri",
+      "bbox": [
+        88,
+        998,
+        858,
+        14
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.5"
+      },
+      "geometry": "rect",
+      "text": "Availability and pricing from the OpenAI release, lines 317-324, plus the dated update note on line 40.",
+      "textPreview": "Availability and pricing from the OpenAI release, lines 317-324, plus the dated update note on line 40.",
+      "resolvedFontSize": 11,
+      "resolvedTextStyle": {
+        "fontSize": 11,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Availability and pricing from the OpenAI release, lines 317-324, plus the dated update note on line 40."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Availability and pricing from the OpenAI release, lines 317-324, plus the dated update note on line 40.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Availability and pricing from the OpenAI release, lines 317-324, plus the dated update note on line 40.",
+              "fontSize": 11,
+              "color": "#5E6675"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "composeRuns": [
+    {
+      "index": 1,
+      "frame": {
+        "left": 0,
+        "top": 0,
+        "width": 1920,
+        "height": 1080
+      },
+      "baseUnit": 8,
+      "root": {
+        "path": "0",
+        "kind": "panel",
+        "name": "light-root",
+        "requestedSize": {
+          "width": {
+            "mode": "fill",
+            "value": 1
+          },
+          "height": {
+            "mode": "fill",
+            "value": 1
+          }
+        },
+        "intrinsicSize": {
+          "width": 0,
+          "height": 0
+        },
+        "frame": {
+          "left": 0,
+          "top": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "snappedFrame": {
+          "left": 0,
+          "top": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "children": [
+          {
+            "path": "0.0",
+            "kind": "grid",
+            "name": "availability-grid",
+            "requestedSize": {
+              "width": {
+                "mode": "fill",
+                "value": 1
+              },
+              "height": {
+                "mode": "fill",
+                "value": 1
+              }
+            },
+            "intrinsicSize": {
+              "width": 204,
+              "height": 358.4
+            },
+            "frame": {
+              "left": 0,
+              "top": 0,
+              "width": 1920,
+              "height": 1080
+            },
+            "children": [
+              {
+                "path": "0.0.0",
+                "kind": "column",
+                "name": "title-Availability and pricing",
+                "requestedSize": {
+                  "width": {
+                    "mode": "fill",
+                    "value": 1
+                  },
+                  "height": {
+                    "mode": "hug"
+                  }
+                },
+                "intrinsicSize": {
+                  "width": 1210.19,
+                  "height": 143.2
+                },
+                "frame": {
+                  "left": 88,
+                  "top": 68,
+                  "width": 858,
+                  "height": 143.2
+                },
+                "children": [
+                  {
+                    "path": "0.0.0.0",
+                    "kind": "text",
+                    "name": "headline-Availability and pricing",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fill",
+                        "value": 1
+                      },
+                      "height": {
+                        "mode": "hug"
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 0,
+                      "height": 69.6
+                    },
+                    "frame": {
+                      "left": 88,
+                      "top": 68,
+                      "width": 858,
+                      "height": 69.6
+                    },
+                    "snappedFrame": {
+                      "left": 88,
+                      "top": 68,
+                      "width": 858,
+                      "height": 70
+                    },
+                    "children": [],
+                    "text": "Availability and pricing",
+                    "transform": "none",
+                    "element": {
+                      "aid": "sh/val87ed8",
+                      "id": "2",
+                      "kind": "shape"
+                    }
+                  },
+                  {
+                    "path": "0.0.0.1",
+                    "kind": "text",
+                    "name": "subtitle-Availability and pricing",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "wrap",
+                        "max": 1320
+                      },
+                      "height": {
+                        "mode": "hug"
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 1210.19,
+                      "height": 57.6
+                    },
+                    "frame": {
+                      "left": 88,
+                      "top": 153.6,
+                      "width": 1210.19,
+                      "height": 57.6
+                    },
+                    "snappedFrame": {
+                      "left": 88,
+                      "top": 154,
+                      "width": 1210,
+                      "height": 58
+                    },
+                    "children": [],
+                    "text": "This part changed quickly: the article was published on April 23, 2026, and updated on April 24, 2026 to note API availability.",
+                    "transform": "none",
+                    "element": {
+                      "aid": "sh/6psfil0r",
+                      "id": "3",
+                      "kind": "shape"
+                    }
+                  }
+                ],
+                "padding": {
+                  "top": 0,
+                  "right": 0,
+                  "bottom": 0,
+                  "left": 0
+                },
+                "gap": 16,
+                "effectiveGap": 16,
+                "justifyOffset": 0,
+                "align": "start",
+                "justify": "start",
+                "contentFrame": {
+                  "left": 88,
+                  "top": 68,
+                  "width": 858,
+                  "height": 143.2
+                },
+                "items": [
+                  {
+                    "path": "0.0.0.0",
+                    "frame": {
+                      "left": 88,
+                      "top": 68,
+                      "width": 858,
+                      "height": 69.6
+                    }
+                  },
+                  {
+                    "path": "0.0.0.1",
+                    "frame": {
+                      "left": 88,
+                      "top": 153.6,
+                      "width": 1210.19,
+                      "height": 57.6
+                    }
+                  }
+                ]
+              },
+              {
+                "path": "0.0.1",
+                "kind": "text",
+                "name": "availability-kicker",
+                "requestedSize": {
+                  "width": {
+                    "mode": "fill",
+                    "value": 1
+                  },
+                  "height": {
+                    "mode": "hug"
+                  }
+                },
+                "intrinsicSize": {
+                  "width": 0,
+                  "height": 26.4
+                },
+                "frame": {
+                  "left": 974,
+                  "top": 68,
+                  "width": 858,
+                  "height": 143.2
+                },
+                "snappedFrame": {
+                  "left": 974,
+                  "top": 68,
+                  "width": 858,
+                  "height": 144
+                },
+                "children": [],
+                "text": "What is available where",
+                "transform": "none",
+                "element": {
+                  "aid": "sh/donyd0z6",
+                  "id": "4",
+                  "kind": "shape"
+                }
+              },
+              {
+                "path": "0.0.2",
+                "kind": "panel",
+                "name": "card-ChatGPT",
+                "requestedSize": {
+                  "width": {
+                    "mode": "fill",
+                    "value": 1
+                  },
+                  "height": {
+                    "mode": "fill",
+                    "value": 1
+                  }
+                },
+                "intrinsicSize": {
+                  "width": 48,
+                  "height": 48
+                },
+                "frame": {
+                  "left": 88,
+                  "top": 233.2,
+                  "width": 858,
+                  "height": 360.8
+                },
+                "snappedFrame": {
+                  "left": 88,
+                  "top": 233.2,
+                  "width": 858,
+                  "height": 360.8
+                },
+                "children": [
+                  {
+                    "path": "0.0.2.0",
+                    "kind": "column",
+                    "name": "card-col-ChatGPT",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fill",
+                        "value": 1
+                      },
+                      "height": {
+                        "mode": "fill",
+                        "value": 1
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 88,
+                      "height": 102.4
+                    },
+                    "frame": {
+                      "left": 112,
+                      "top": 257.2,
+                      "width": 810,
+                      "height": 312.8
+                    },
+                    "children": [
+                      {
+                        "path": "0.0.2.0.0",
+                        "kind": "text",
+                        "name": "card-title-ChatGPT",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "hug"
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 0,
+                          "height": 28.8
+                        },
+                        "frame": {
+                          "left": 112,
+                          "top": 257.2,
+                          "width": 810,
+                          "height": 28.8
+                        },
+                        "snappedFrame": {
+                          "left": 112,
+                          "top": 258,
+                          "width": 810,
+                          "height": 30
+                        },
+                        "children": [],
+                        "text": "ChatGPT",
+                        "transform": "none",
+                        "element": {
+                          "aid": "sh/vixczed8",
+                          "id": "6",
+                          "kind": "shape"
+                        }
+                      },
+                      {
+                        "path": "0.0.2.0.1",
+                        "kind": "rule",
+                        "name": "card-rule-ChatGPT",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fixed",
+                            "value": 88
+                          },
+                          "height": {
+                            "mode": "fixed",
+                            "value": 4
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 88,
+                          "height": 4
+                        },
+                        "frame": {
+                          "left": 112,
+                          "top": 298,
+                          "width": 88,
+                          "height": 4
+                        },
+                        "snappedFrame": {
+                          "left": 112,
+                          "top": 298,
+                          "width": 88,
+                          "height": 4
+                        },
+                        "children": [],
+                        "weight": 4,
+                        "element": {
+                          "aid": "sh/2x4nap4r",
+                          "id": "7",
+                          "kind": "shape"
+                        }
+                      },
+                      {
+                        "path": "0.0.2.0.2",
+                        "kind": "text",
+                        "name": "card-body-ChatGPT",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "hug"
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 0,
+                          "height": 45.6
+                        },
+                        "frame": {
+                          "left": 112,
+                          "top": 314,
+                          "width": 810,
+                          "height": 45.6
+                        },
+                        "snappedFrame": {
+                          "left": 112,
+                          "top": 314,
+                          "width": 810,
+                          "height": 46
+                        },
+                        "children": [],
+                        "text": "GPT-5.5 Thinking: Plus, Pro, Business, Enterprise.\nGPT-5.5 Pro: Pro, Business, Enterprise.",
+                        "transform": "none",
+                        "element": {
+                          "aid": "sh/d0z61032",
+                          "id": "8",
+                          "kind": "shape"
+                        }
+                      }
+                    ],
+                    "padding": {
+                      "top": 0,
+                      "right": 0,
+                      "bottom": 0,
+                      "left": 0
+                    },
+                    "gap": 12,
+                    "effectiveGap": 12,
+                    "justifyOffset": 0,
+                    "align": "start",
+                    "justify": "start",
+                    "contentFrame": {
+                      "left": 112,
+                      "top": 257.2,
+                      "width": 810,
+                      "height": 312.8
+                    },
+                    "items": [
+                      {
+                        "path": "0.0.2.0.0",
+                        "frame": {
+                          "left": 112,
+                          "top": 257.2,
+                          "width": 810,
+                          "height": 28.8
+                        }
+                      },
+                      {
+                        "path": "0.0.2.0.1",
+                        "frame": {
+                          "left": 112,
+                          "top": 298,
+                          "width": 88,
+                          "height": 4
+                        }
+                      },
+                      {
+                        "path": "0.0.2.0.2",
+                        "frame": {
+                          "left": 112,
+                          "top": 314,
+                          "width": 810,
+                          "height": 45.6
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "padding": {
+                  "top": 24,
+                  "right": 24,
+                  "bottom": 24,
+                  "left": 24
+                },
+                "align": "start",
+                "justify": "start",
+                "contentFrame": {
+                  "left": 112,
+                  "top": 257.2,
+                  "width": 810,
+                  "height": 312.8
+                },
+                "element": {
+                  "aid": "sh/k3q5o7qp",
+                  "id": "5",
+                  "kind": "shape"
+                }
+              },
+              {
+                "path": "0.0.3",
+                "kind": "panel",
+                "name": "card-Codex",
+                "requestedSize": {
+                  "width": {
+                    "mode": "fill",
+                    "value": 1
+                  },
+                  "height": {
+                    "mode": "fill",
+                    "value": 1
+                  }
+                },
+                "intrinsicSize": {
+                  "width": 48,
+                  "height": 48
+                },
+                "frame": {
+                  "left": 974,
+                  "top": 233.2,
+                  "width": 858,
+                  "height": 360.8
+                },
+                "snappedFrame": {
+                  "left": 974,
+                  "top": 233.2,
+                  "width": 858,
+                  "height": 360.8
+                },
+                "children": [
+                  {
+                    "path": "0.0.3.0",
+                    "kind": "column",
+                    "name": "card-col-Codex",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fill",
+                        "value": 1
+                      },
+                      "height": {
+                        "mode": "fill",
+                        "value": 1
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 88,
+                      "height": 125.2
+                    },
+                    "frame": {
+                      "left": 998,
+                      "top": 257.2,
+                      "width": 810,
+                      "height": 312.8
+                    },
+                    "children": [
+                      {
+                        "path": "0.0.3.0.0",
+                        "kind": "text",
+                        "name": "card-title-Codex",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "hug"
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 0,
+                          "height": 28.8
+                        },
+                        "frame": {
+                          "left": 998,
+                          "top": 257.2,
+                          "width": 810,
+                          "height": 28.8
+                        },
+                        "snappedFrame": {
+                          "left": 998,
+                          "top": 258,
+                          "width": 810,
+                          "height": 30
+                        },
+                        "children": [],
+                        "text": "Codex",
+                        "transform": "none",
+                        "element": {
+                          "aid": "sh/ylc7u54z",
+                          "id": "10",
+                          "kind": "shape"
+                        }
+                      },
+                      {
+                        "path": "0.0.3.0.1",
+                        "kind": "rule",
+                        "name": "card-rule-Codex",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fixed",
+                            "value": 88
+                          },
+                          "height": {
+                            "mode": "fixed",
+                            "value": 4
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 88,
+                          "height": 4
+                        },
+                        "frame": {
+                          "left": 998,
+                          "top": 298,
+                          "width": 88,
+                          "height": 4
+                        },
+                        "snappedFrame": {
+                          "left": 998,
+                          "top": 298,
+                          "width": 88,
+                          "height": 4
+                        },
+                        "children": [],
+                        "weight": 4,
+                        "element": {
+                          "aid": "sh/r65wjudg",
+                          "id": "11",
+                          "kind": "shape"
+                        }
+                      },
+                      {
+                        "path": "0.0.3.0.2",
+                        "kind": "text",
+                        "name": "card-body-Codex",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "hug"
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 0,
+                          "height": 68.4
+                        },
+                        "frame": {
+                          "left": 998,
+                          "top": 314,
+                          "width": 810,
+                          "height": 68.4
+                        },
+                        "snappedFrame": {
+                          "left": 998,
+                          "top": 314,
+                          "width": 810,
+                          "height": 70
+                        },
+                        "children": [],
+                        "text": "GPT-5.5: Plus, Pro, Business, Enterprise, Edu, Go.\nContext window: 400K.\nFast mode: 1.5x faster for 2.5x the cost.",
+                        "transform": "none",
+                        "element": {
+                          "aid": "sh/gr2p8nqx",
+                          "id": "12",
+                          "kind": "shape"
+                        }
+                      }
+                    ],
+                    "padding": {
+                      "top": 0,
+                      "right": 0,
+                      "bottom": 0,
+                      "left": 0
+                    },
+                    "gap": 12,
+                    "effectiveGap": 12,
+                    "justifyOffset": 0,
+                    "align": "start",
+                    "justify": "start",
+                    "contentFrame": {
+                      "left": 998,
+                      "top": 257.2,
+                      "width": 810,
+                      "height": 312.8
+                    },
+                    "items": [
+                      {
+                        "path": "0.0.3.0.0",
+                        "frame": {
+                          "left": 998,
+                          "top": 257.2,
+                          "width": 810,
+                          "height": 28.8
+                        }
+                      },
+                      {
+                        "path": "0.0.3.0.1",
+                        "frame": {
+                          "left": 998,
+                          "top": 298,
+                          "width": 88,
+                          "height": 4
+                        }
+                      },
+                      {
+                        "path": "0.0.3.0.2",
+                        "frame": {
+                          "left": 998,
+                          "top": 314,
+                          "width": 810,
+                          "height": 68.4
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "padding": {
+                  "top": 24,
+                  "right": 24,
+                  "bottom": 24,
+                  "left": 24
+                },
+                "align": "start",
+                "justify": "start",
+                "contentFrame": {
+                  "left": 998,
+                  "top": 257.2,
+                  "width": 810,
+                  "height": 312.8
+                },
+                "element": {
+                  "aid": "sh/kf6dcbul",
+                  "id": "9",
+                  "kind": "shape"
+                }
+              },
+              {
+                "path": "0.0.4",
+                "kind": "panel",
+                "name": "api-panel",
+                "requestedSize": {
+                  "width": {
+                    "mode": "fill",
+                    "value": 1
+                  },
+                  "height": {
+                    "mode": "fill",
+                    "value": 1
+                  }
+                },
+                "intrinsicSize": {
+                  "width": 56,
+                  "height": 56
+                },
+                "frame": {
+                  "left": 88,
+                  "top": 616,
+                  "width": 1744,
+                  "height": 360.8
+                },
+                "snappedFrame": {
+                  "left": 88,
+                  "top": 616,
+                  "width": 1744,
+                  "height": 360.8
+                },
+                "children": [
+                  {
+                    "path": "0.0.4.0",
+                    "kind": "column",
+                    "name": "api-panel-col",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fill",
+                        "value": 1
+                      },
+                      "height": {
+                        "mode": "fill",
+                        "value": 1
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 0,
+                      "height": 213.2
+                    },
+                    "frame": {
+                      "left": 116,
+                      "top": 644,
+                      "width": 1688,
+                      "height": 304.8
+                    },
+                    "children": [
+                      {
+                        "path": "0.0.4.0.0",
+                        "kind": "text",
+                        "name": "api-title",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "hug"
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 0,
+                          "height": 31.2
+                        },
+                        "frame": {
+                          "left": 116,
+                          "top": 644,
+                          "width": 1688,
+                          "height": 31.2
+                        },
+                        "snappedFrame": {
+                          "left": 116,
+                          "top": 644,
+                          "width": 1688,
+                          "height": 32
+                        },
+                        "children": [],
+                        "text": "API",
+                        "transform": "none",
+                        "element": {
+                          "aid": "sh/yxobm58z",
+                          "id": "14",
+                          "kind": "shape"
+                        }
+                      },
+                      {
+                        "path": "0.0.4.0.1",
+                        "kind": "text",
+                        "name": "api-copy",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "hug"
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 0,
+                          "height": 168
+                        },
+                        "frame": {
+                          "left": 116,
+                          "top": 689.2,
+                          "width": 1688,
+                          "height": 168
+                        },
+                        "snappedFrame": {
+                          "left": 116,
+                          "top": 690,
+                          "width": 1688,
+                          "height": 168
+                        },
+                        "children": [],
+                        "text": "Responses API and Chat Completions API. Context window: 1M.\n\ngpt-5.5: $5 per 1M input tokens, $30 per 1M output tokens.\n\ngpt-5.5-pro: $30 per 1M input tokens, $180 per 1M output tokens.\n\nBatch and Flex pricing are available at half the standard rate. Priority processing is 2.5x the standard rate.",
+                        "transform": "none",
+                        "element": {
+                          "aid": "sh/nih4byhg",
+                          "id": "15",
+                          "kind": "shape"
+                        }
+                      }
+                    ],
+                    "padding": {
+                      "top": 0,
+                      "right": 0,
+                      "bottom": 0,
+                      "left": 0
+                    },
+                    "gap": 14,
+                    "effectiveGap": 14,
+                    "justifyOffset": 0,
+                    "align": "start",
+                    "justify": "start",
+                    "contentFrame": {
+                      "left": 116,
+                      "top": 644,
+                      "width": 1688,
+                      "height": 304.8
+                    },
+                    "items": [
+                      {
+                        "path": "0.0.4.0.0",
+                        "frame": {
+                          "left": 116,
+                          "top": 644,
+                          "width": 1688,
+                          "height": 31.2
+                        }
+                      },
+                      {
+                        "path": "0.0.4.0.1",
+                        "frame": {
+                          "left": 116,
+                          "top": 689.2,
+                          "width": 1688,
+                          "height": 168
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "padding": {
+                  "top": 28,
+                  "right": 28,
+                  "bottom": 28,
+                  "left": 28
+                },
+                "align": "start",
+                "justify": "start",
+                "contentFrame": {
+                  "left": 116,
+                  "top": 644,
+                  "width": 1688,
+                  "height": 304.8
+                },
+                "element": {
+                  "aid": "sh/9cvixcze",
+                  "id": "13",
+                  "kind": "shape"
+                }
+              },
+              {
+                "path": "0.0.5",
+                "kind": "text",
+                "name": "source-Availability and pri",
+                "requestedSize": {
+                  "width": {
+                    "mode": "fill",
+                    "value": 1
+                  },
+                  "height": {
+                    "mode": "hug"
+                  }
+                },
+                "intrinsicSize": {
+                  "width": 0,
+                  "height": 13.2
+                },
+                "frame": {
+                  "left": 88,
+                  "top": 998.8,
+                  "width": 858,
+                  "height": 13.2
+                },
+                "snappedFrame": {
+                  "left": 88,
+                  "top": 998,
+                  "width": 858,
+                  "height": 14
+                },
+                "children": [],
+                "text": "Availability and pricing from the OpenAI release, lines 317-324, plus the dated update note on line 40.",
+                "transform": "none",
+                "element": {
+                  "aid": "sh/g3ex0nux",
+                  "id": "16",
+                  "kind": "shape"
+                }
+              }
+            ],
+            "padding": {
+              "top": 68,
+              "right": 88,
+              "bottom": 68,
+              "left": 88
+            },
+            "columnGap": 28,
+            "rowGap": 22,
+            "alignItems": "stretch",
+            "justifyItems": "stretch",
+            "contentFrame": {
+              "left": 88,
+              "top": 68,
+              "width": 1744,
+              "height": 944
+            },
+            "columns": [
+              {
+                "mode": "fr",
+                "value": 1
+              },
+              {
+                "mode": "fr",
+                "value": 1
+              }
+            ],
+            "rows": [
+              "auto",
+              {
+                "mode": "fr",
+                "value": 1
+              },
+              {
+                "mode": "fr",
+                "value": 1
+              },
+              "auto"
+            ],
+            "autoRows": "auto",
+            "resolvedRows": [
+              "auto",
+              {
+                "mode": "fr",
+                "value": 1
+              },
+              {
+                "mode": "fr",
+                "value": 1
+              },
+              "auto"
+            ],
+            "columnSizes": [
+              858,
+              858
+            ],
+            "rowSizes": [
+              143.2,
+              360.8,
+              360.8,
+              13.2
+            ],
+            "cells": [
+              {
+                "path": "0.0.0",
+                "column": 0,
+                "row": 0,
+                "columnSpan": 1,
+                "rowSpan": 1,
+                "cellFrame": {
+                  "left": 88,
+                  "top": 68,
+                  "width": 858,
+                  "height": 143.2
+                }
+              },
+              {
+                "path": "0.0.1",
+                "column": 1,
+                "row": 0,
+                "columnSpan": 1,
+                "rowSpan": 1,
+                "cellFrame": {
+                  "left": 974,
+                  "top": 68,
+                  "width": 858,
+                  "height": 143.2
+                }
+              },
+              {
+                "path": "0.0.2",
+                "column": 0,
+                "row": 1,
+                "columnSpan": 1,
+                "rowSpan": 1,
+                "cellFrame": {
+                  "left": 88,
+                  "top": 233.2,
+                  "width": 858,
+                  "height": 360.8
+                }
+              },
+              {
+                "path": "0.0.3",
+                "column": 1,
+                "row": 1,
+                "columnSpan": 1,
+                "rowSpan": 1,
+                "cellFrame": {
+                  "left": 974,
+                  "top": 233.2,
+                  "width": 858,
+                  "height": 360.8
+                }
+              },
+              {
+                "path": "0.0.4",
+                "column": 0,
+                "row": 2,
+                "columnSpan": 2,
+                "rowSpan": 1,
+                "cellFrame": {
+                  "left": 88,
+                  "top": 616,
+                  "width": 1744,
+                  "height": 360.8
+                }
+              },
+              {
+                "path": "0.0.5",
+                "column": 0,
+                "row": 3,
+                "columnSpan": 1,
+                "rowSpan": 1,
+                "cellFrame": {
+                  "left": 88,
+                  "top": 998.8,
+                  "width": 858,
+                  "height": 13.2
+                }
+              }
+            ]
+          }
+        ],
+        "padding": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "align": "start",
+        "justify": "start",
+        "contentFrame": {
+          "left": 0,
+          "top": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "element": {
+          "aid": "sh/kre1w7mp",
+          "id": "1",
+          "kind": "shape"
+        }
+      }
+    }
+  ]
+}

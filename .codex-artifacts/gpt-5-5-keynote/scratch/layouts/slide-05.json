@@ -1,0 +1,2373 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/3f1ror",
+    "id": "3f1ror",
+    "slide": 5,
+    "layoutId": "731f0c31-8cf1-4569-a1cd-0ecf88bd6e39",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "25acd4c0-cfa9-4606-a955-4ddadf1ca41d",
+    "masterLayoutName": "Master",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "+mn-lt"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "731f0c31-8cf1-4569-a1cd-0ecf88bd6e39",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "25acd4c0-cfa9-4606-a955-4ddadf1ca41d",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "25acd4c0-cfa9-4606-a955-4ddadf1ca41d",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/j6tovaho",
+      "id": "1",
+      "name": "dark-root",
+      "bbox": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0"
+      },
+      "geometry": "rect",
+      "fillColor": "#10151F"
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/crmhk3q5",
+      "id": "2",
+      "name": "headline-Efficiency is a headline, not a footnote",
+      "bbox": [
+        88,
+        68,
+        784,
+        140
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.0.0"
+      },
+      "geometry": "rect",
+      "text": "Efficiency is a headline, not a footnote",
+      "textPreview": "Efficiency is a headline, not a footnote",
+      "resolvedFontSize": 58,
+      "resolvedTextStyle": {
+        "fontSize": 58,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Efficiency is a headline, not"
+          },
+          {
+            "index": 2,
+            "text": "a footnote"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Efficiency is a headline, not a footnote",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Efficiency is a headline, not a footnote",
+              "fontSize": 58,
+              "color": "#F7FAFC",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/1cfa9w3m",
+      "id": "3",
+      "name": "subtitle-Efficiency is a headline, not a footnote",
+      "bbox": [
+        88,
+        224,
+        1180,
+        58
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.0.1"
+      },
+      "geometry": "rect",
+      "text": "The release spends real time on inference engineering, token efficiency, and system design because capability alone is not the whole product story.",
+      "textPreview": "The release spends real time on inference engineering, token efficiency, and system design because capability alone is not the whole prod...",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "The release spends real time on inference engineering, token efficiency, and system design because capability"
+          },
+          {
+            "index": 2,
+            "text": "alone is not the whole product story."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "The release spends real time on inference engineering, token efficiency, and system design because capability alone is not the whole product story.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "The release spends real time on inference engineering, token efficiency, and system design because capability alone is not the whole product story.",
+              "fontSize": 24,
+              "color": "#F7FAFC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/uxc3ylc7",
+      "id": "4",
+      "name": "infra-kicker",
+      "bbox": [
+        912,
+        68,
+        920,
+        214
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.1"
+      },
+      "geometry": "rect",
+      "text": "OpenAI's efficiency story",
+      "textPreview": "OpenAI's efficiency story",
+      "resolvedFontSize": 22,
+      "resolvedTextStyle": {
+        "fontSize": 22,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "OpenAI's efficiency story"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "OpenAI's efficiency story",
+          "runs": [
+            {
+              "index": 1,
+              "text": "OpenAI's efficiency story",
+              "fontSize": 22,
+              "color": "#7ED7F7",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ji5snelo",
+      "id": "5",
+      "name": "infra-main",
+      "bbox": [
+        88,
+        308.8,
+        783.84,
+        662
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.2"
+      },
+      "geometry": "rect",
+      "fillColor": "#171E2B"
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/c3ylc7u5",
+      "id": "6",
+      "name": "infra-main-title",
+      "bbox": [
+        116,
+        336,
+        728,
+        106
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.2.0.0"
+      },
+      "geometry": "rect",
+      "text": "Same latency. Higher capability. Fewer tokens.",
+      "textPreview": "Same latency. Higher capability. Fewer tokens.",
+      "resolvedFontSize": 44,
+      "resolvedTextStyle": {
+        "fontSize": 44,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Same latency. Higher capability."
+          },
+          {
+            "index": 2,
+            "text": "Fewer tokens."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Same latency. Higher capability. Fewer tokens.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Same latency. Higher capability. Fewer tokens.",
+              "fontSize": 44,
+              "color": "#F7FAFC",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/1kre1w7m",
+      "id": "7",
+      "name": "infra-main-copy",
+      "bbox": [
+        116,
+        456,
+        728,
+        88
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.2.0.1"
+      },
+      "geometry": "rect",
+      "text": "The article says GPT-5.5 matches GPT-5.4 per-token latency in real-world serving while using significantly fewer tokens on the same Codex tasks.",
+      "textPreview": "The article says GPT-5.5 matches GPT-5.4 per-token latency in real-world serving while using significantly fewer tokens on the same Codex...",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 3,
+        "lines": [
+          {
+            "index": 1,
+            "text": "The article says GPT-5.5 matches GPT-5.4 per-token latency in"
+          },
+          {
+            "index": 2,
+            "text": "real-world serving while using significantly fewer tokens on the"
+          },
+          {
+            "index": 3,
+            "text": "same Codex tasks."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "The article says GPT-5.5 matches GPT-5.4 per-token latency in real-world serving while using significantly fewer tokens on the same Codex tasks.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "The article says GPT-5.5 matches GPT-5.4 per-token latency in real-world serving while using significantly fewer tokens on the same Codex tasks.",
+              "fontSize": 24,
+              "color": "#D5DCE8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/q5o7qpg3",
+      "id": "8",
+      "name": "infra-main-copy-2",
+      "bbox": [
+        116,
+        556,
+        728,
+        52
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.2.0.2"
+      },
+      "geometry": "rect",
+      "text": "Half the cost of competitive frontier coding models on Artificial Analysis's Coding Index.",
+      "textPreview": "Half the cost of competitive frontier coding models on Artificial Analysis's Coding Index.",
+      "resolvedFontSize": 21,
+      "resolvedTextStyle": {
+        "fontSize": 21,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Half the cost of competitive frontier coding models on Artificial Analysis's"
+          },
+          {
+            "index": 2,
+            "text": "Coding Index."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Half the cost of competitive frontier coding models on Artificial Analysis's Coding Index.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Half the cost of competitive frontier coding models on Artificial Analysis's Coding Index.",
+              "fontSize": 21,
+              "color": "#7ED7F7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/jqh0fepk",
+      "id": "9",
+      "name": "card-Infrastructure co-design",
+      "bbox": [
+        911.84,
+        308.8,
+        920.16,
+        208.67
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.3.0"
+      },
+      "geometry": "rect",
+      "fillColor": "#F0F7FA"
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/fmlkjm1c",
+      "id": "10",
+      "name": "card-title-Infrastructure co-design",
+      "bbox": [
+        936,
+        332,
+        872,
+        30
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.3.0.0.0"
+      },
+      "geometry": "rect",
+      "text": "Infrastructure co-design",
+      "textPreview": "Infrastructure co-design",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Infrastructure co-design"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Infrastructure co-design",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Infrastructure co-design",
+              "fontSize": 24,
+              "color": "#111318",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/q1orytsv",
+      "id": "11",
+      "name": "card-rule-Infrastructure co-design",
+      "bbox": [
+        936,
+        374,
+        88,
+        4
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.3.0.0.1"
+      },
+      "geometry": "rect",
+      "fillColor": "#7ED7F7",
+      "lineColor": "#7ED7F7",
+      "lineWidth": 0
+    },
+    {
+      "order": 12,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/xs72x4na",
+      "id": "12",
+      "name": "card-body-Infrastructure co-design",
+      "bbox": [
+        936,
+        390,
+        872,
+        24
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.3.0.0.2"
+      },
+      "geometry": "rect",
+      "text": "GPT-5.5 was co-designed for, trained with, and served on NVIDIA GB200 and GB300 NVL72 systems.",
+      "textPreview": "GPT-5.5 was co-designed for, trained with, and served on NVIDIA GB200 and GB300 NVL72 systems.",
+      "resolvedFontSize": 19,
+      "resolvedTextStyle": {
+        "fontSize": 19,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "GPT-5.5 was co-designed for, trained with, and served on NVIDIA GB200 and GB300 NVL72 systems."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "GPT-5.5 was co-designed for, trained with, and served on NVIDIA GB200 and GB300 NVL72 systems.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "GPT-5.5 was co-designed for, trained with, and served on NVIDIA GB200 and GB300 NVL72 systems.",
+              "fontSize": 19,
+              "color": "#111318"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/87ed8bat",
+      "id": "13",
+      "name": "card-Model helps build the system",
+      "bbox": [
+        911.84,
+        535.47,
+        920.16,
+        208.67
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.3.1"
+      },
+      "geometry": "rect",
+      "fillColor": "#FAF1EE"
+    },
+    {
+      "order": 14,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/je9cvixc",
+      "id": "14",
+      "name": "card-title-Model helps build the system",
+      "bbox": [
+        936,
+        560,
+        872,
+        30
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.3.1.0.0"
+      },
+      "geometry": "rect",
+      "text": "Model helps build the system",
+      "textPreview": "Model helps build the system",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Model helps build the system"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Model helps build the system",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Model helps build the system",
+              "fontSize": 24,
+              "color": "#111318",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/qtcj6tov",
+      "id": "15",
+      "name": "card-rule-Model helps build the system",
+      "bbox": [
+        936,
+        600,
+        88,
+        4
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.3.1.0.1"
+      },
+      "geometry": "rect",
+      "fillColor": "#FF8E6E",
+      "lineColor": "#FF8E6E",
+      "lineWidth": 0
+    },
+    {
+      "order": 16,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/1gvy90je",
+      "id": "16",
+      "name": "card-body-Model helps build the system",
+      "bbox": [
+        936,
+        616,
+        872,
+        46
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.3.1.0.2"
+      },
+      "geometry": "rect",
+      "text": "OpenAI says Codex and GPT-5.5 helped identify and implement stack improvements that increased token generation speed by more than 20%.",
+      "textPreview": "OpenAI says Codex and GPT-5.5 helped identify and implement stack improvements that increased token generation speed by more than 20%.",
+      "resolvedFontSize": 19,
+      "resolvedTextStyle": {
+        "fontSize": 19,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "OpenAI says Codex and GPT-5.5 helped identify and implement stack improvements that increased"
+          },
+          {
+            "index": 2,
+            "text": "token generation speed by more than 20%."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "OpenAI says Codex and GPT-5.5 helped identify and implement stack improvements that increased token generation speed by more than 20%.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "OpenAI says Codex and GPT-5.5 helped identify and implement stack improvements that increased token generation speed by more than 20%.",
+              "fontSize": 19,
+              "color": "#111318"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/8z25kb6x",
+      "id": "17",
+      "name": "card-Fast mode in Codex",
+      "bbox": [
+        911.84,
+        762.13,
+        920.16,
+        208.67
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.3.2"
+      },
+      "geometry": "rect",
+      "fillColor": "#F3F8EC"
+    },
+    {
+      "order": 18,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/fa9w3m94",
+      "id": "18",
+      "name": "card-title-Fast mode in Codex",
+      "bbox": [
+        936,
+        786,
+        872,
+        30
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.3.2.0.0"
+      },
+      "geometry": "rect",
+      "text": "Fast mode in Codex",
+      "textPreview": "Fast mode in Codex",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "+mn-lt",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Fast mode in Codex"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Fast mode in Codex",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Fast mode in Codex",
+              "fontSize": 24,
+              "color": "#111318",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 19,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/qpg3ex0n",
+      "id": "19",
+      "name": "card-rule-Fast mode in Codex",
+      "bbox": [
+        936,
+        826,
+        88,
+        4
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.3.2.0.1"
+      },
+      "geometry": "rect",
+      "fillColor": "#B7E36A",
+      "lineColor": "#B7E36A",
+      "lineWidth": 0
+    },
+    {
+      "order": 20,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ytsvu9kn",
+      "id": "20",
+      "name": "card-body-Fast mode in Codex",
+      "bbox": [
+        936,
+        842,
+        872,
+        24
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.3.2.0.2"
+      },
+      "geometry": "rect",
+      "text": "GPT-5.5 is also offered in Fast mode in Codex, generating tokens 1.5x faster for 2.5x the cost.",
+      "textPreview": "GPT-5.5 is also offered in Fast mode in Codex, generating tokens 1.5x faster for 2.5x the cost.",
+      "resolvedFontSize": 19,
+      "resolvedTextStyle": {
+        "fontSize": 19,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "GPT-5.5 is also offered in Fast mode in Codex, generating tokens 1.5x faster for 2.5x the cost."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "GPT-5.5 is also offered in Fast mode in Codex, generating tokens 1.5x faster for 2.5x the cost.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "GPT-5.5 is also offered in Fast mode in Codex, generating tokens 1.5x faster for 2.5x the cost.",
+              "fontSize": 19,
+              "color": "#111318"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 21,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/neloj2t8",
+      "id": "21",
+      "name": "source-Sources: release lin",
+      "bbox": [
+        88,
+        998,
+        784,
+        14
+      ],
+      "composeSource": {
+        "run": 1,
+        "path": "0.0.4"
+      },
+      "geometry": "rect",
+      "text": "Sources: release lines 46-47, 190-196, 297-301, and 322-324.",
+      "textPreview": "Sources: release lines 46-47, 190-196, 297-301, and 322-324.",
+      "resolvedFontSize": 11,
+      "resolvedTextStyle": {
+        "fontSize": 11,
+        "typeface": "+mn-lt",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Sources: release lines 46-47, 190-196, 297-301, and 322-324."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Sources: release lines 46-47, 190-196, 297-301, and 322-324.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Sources: release lines 46-47, 190-196, 297-301, and 322-324.",
+              "fontSize": 11,
+              "color": "#93A0B5"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "composeRuns": [
+    {
+      "index": 1,
+      "frame": {
+        "left": 0,
+        "top": 0,
+        "width": 1920,
+        "height": 1080
+      },
+      "baseUnit": 8,
+      "root": {
+        "path": "0",
+        "kind": "panel",
+        "name": "dark-root",
+        "requestedSize": {
+          "width": {
+            "mode": "fill",
+            "value": 1
+          },
+          "height": {
+            "mode": "fill",
+            "value": 1
+          }
+        },
+        "intrinsicSize": {
+          "width": 0,
+          "height": 0
+        },
+        "frame": {
+          "left": 0,
+          "top": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "snappedFrame": {
+          "left": 0,
+          "top": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "children": [
+          {
+            "path": "0.0",
+            "kind": "grid",
+            "name": "infra-grid",
+            "requestedSize": {
+              "width": {
+                "mode": "fill",
+                "value": 1
+              },
+              "height": {
+                "mode": "fill",
+                "value": 1
+              }
+            },
+            "intrinsicSize": {
+              "width": 216,
+              "height": 348.4
+            },
+            "frame": {
+              "left": 0,
+              "top": 0,
+              "width": 1920,
+              "height": 1080
+            },
+            "children": [
+              {
+                "path": "0.0.0",
+                "kind": "column",
+                "name": "title-Efficiency is a headline, not a footnote",
+                "requestedSize": {
+                  "width": {
+                    "mode": "fill",
+                    "value": 1
+                  },
+                  "height": {
+                    "mode": "hug"
+                  }
+                },
+                "intrinsicSize": {
+                  "width": 1179.48,
+                  "height": 143.2
+                },
+                "frame": {
+                  "left": 88,
+                  "top": 68,
+                  "width": 783.84,
+                  "height": 212.8
+                },
+                "children": [
+                  {
+                    "path": "0.0.0.0",
+                    "kind": "text",
+                    "name": "headline-Efficiency is a headline, not a footnote",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fill",
+                        "value": 1
+                      },
+                      "height": {
+                        "mode": "hug"
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 0,
+                      "height": 69.6
+                    },
+                    "frame": {
+                      "left": 88,
+                      "top": 68,
+                      "width": 783.84,
+                      "height": 139.2
+                    },
+                    "snappedFrame": {
+                      "left": 88,
+                      "top": 68,
+                      "width": 784,
+                      "height": 140
+                    },
+                    "children": [],
+                    "text": "Efficiency is a headline, not a footnote",
+                    "transform": "none",
+                    "element": {
+                      "aid": "sh/crmhk3q5",
+                      "id": "2",
+                      "kind": "shape"
+                    }
+                  },
+                  {
+                    "path": "0.0.0.1",
+                    "kind": "text",
+                    "name": "subtitle-Efficiency is a headline, not a footnote",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "wrap",
+                        "max": 1180
+                      },
+                      "height": {
+                        "mode": "hug"
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 1179.48,
+                      "height": 57.6
+                    },
+                    "frame": {
+                      "left": 88,
+                      "top": 223.2,
+                      "width": 1179.48,
+                      "height": 57.6
+                    },
+                    "snappedFrame": {
+                      "left": 88,
+                      "top": 224,
+                      "width": 1180,
+                      "height": 58
+                    },
+                    "children": [],
+                    "text": "The release spends real time on inference engineering, token efficiency, and system design because capability alone is not the whole product story.",
+                    "transform": "none",
+                    "element": {
+                      "aid": "sh/1cfa9w3m",
+                      "id": "3",
+                      "kind": "shape"
+                    }
+                  }
+                ],
+                "padding": {
+                  "top": 0,
+                  "right": 0,
+                  "bottom": 0,
+                  "left": 0
+                },
+                "gap": 16,
+                "effectiveGap": 16,
+                "justifyOffset": 0,
+                "align": "start",
+                "justify": "start",
+                "contentFrame": {
+                  "left": 88,
+                  "top": 68,
+                  "width": 783.84,
+                  "height": 212.8
+                },
+                "items": [
+                  {
+                    "path": "0.0.0.0",
+                    "frame": {
+                      "left": 88,
+                      "top": 68,
+                      "width": 783.84,
+                      "height": 139.2
+                    }
+                  },
+                  {
+                    "path": "0.0.0.1",
+                    "frame": {
+                      "left": 88,
+                      "top": 223.2,
+                      "width": 1179.48,
+                      "height": 57.6
+                    }
+                  }
+                ]
+              },
+              {
+                "path": "0.0.1",
+                "kind": "text",
+                "name": "infra-kicker",
+                "requestedSize": {
+                  "width": {
+                    "mode": "fill",
+                    "value": 1
+                  },
+                  "height": {
+                    "mode": "hug"
+                  }
+                },
+                "intrinsicSize": {
+                  "width": 0,
+                  "height": 26.4
+                },
+                "frame": {
+                  "left": 911.84,
+                  "top": 68,
+                  "width": 920.16,
+                  "height": 212.8
+                },
+                "snappedFrame": {
+                  "left": 912,
+                  "top": 68,
+                  "width": 920,
+                  "height": 214
+                },
+                "children": [],
+                "text": "OpenAI's efficiency story",
+                "transform": "none",
+                "element": {
+                  "aid": "sh/uxc3ylc7",
+                  "id": "4",
+                  "kind": "shape"
+                }
+              },
+              {
+                "path": "0.0.2",
+                "kind": "panel",
+                "name": "infra-main",
+                "requestedSize": {
+                  "width": {
+                    "mode": "fill",
+                    "value": 1
+                  },
+                  "height": {
+                    "mode": "fill",
+                    "value": 1
+                  }
+                },
+                "intrinsicSize": {
+                  "width": 56,
+                  "height": 56
+                },
+                "frame": {
+                  "left": 88,
+                  "top": 308.8,
+                  "width": 783.84,
+                  "height": 662
+                },
+                "snappedFrame": {
+                  "left": 88,
+                  "top": 308.8,
+                  "width": 783.84,
+                  "height": 662
+                },
+                "children": [
+                  {
+                    "path": "0.0.2.0",
+                    "kind": "column",
+                    "name": "infra-main-col",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fill",
+                        "value": 1
+                      },
+                      "height": {
+                        "mode": "fill",
+                        "value": 1
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 0,
+                      "height": 134.8
+                    },
+                    "frame": {
+                      "left": 116,
+                      "top": 336.8,
+                      "width": 727.84,
+                      "height": 606
+                    },
+                    "children": [
+                      {
+                        "path": "0.0.2.0.0",
+                        "kind": "text",
+                        "name": "infra-main-title",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "hug"
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 0,
+                          "height": 52.8
+                        },
+                        "frame": {
+                          "left": 116,
+                          "top": 336.8,
+                          "width": 727.84,
+                          "height": 105.6
+                        },
+                        "snappedFrame": {
+                          "left": 116,
+                          "top": 336,
+                          "width": 728,
+                          "height": 106
+                        },
+                        "children": [],
+                        "text": "Same latency. Higher capability. Fewer tokens.",
+                        "transform": "none",
+                        "element": {
+                          "aid": "sh/c3ylc7u5",
+                          "id": "6",
+                          "kind": "shape"
+                        }
+                      },
+                      {
+                        "path": "0.0.2.0.1",
+                        "kind": "text",
+                        "name": "infra-main-copy",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "hug"
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 0,
+                          "height": 28.8
+                        },
+                        "frame": {
+                          "left": 116,
+                          "top": 456.4,
+                          "width": 727.84,
+                          "height": 86.4
+                        },
+                        "snappedFrame": {
+                          "left": 116,
+                          "top": 456,
+                          "width": 728,
+                          "height": 88
+                        },
+                        "children": [],
+                        "text": "The article says GPT-5.5 matches GPT-5.4 per-token latency in real-world serving while using significantly fewer tokens on the same Codex tasks.",
+                        "transform": "none",
+                        "element": {
+                          "aid": "sh/1kre1w7m",
+                          "id": "7",
+                          "kind": "shape"
+                        }
+                      },
+                      {
+                        "path": "0.0.2.0.2",
+                        "kind": "text",
+                        "name": "infra-main-copy-2",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "hug"
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 0,
+                          "height": 25.2
+                        },
+                        "frame": {
+                          "left": 116,
+                          "top": 556.8,
+                          "width": 727.84,
+                          "height": 50.4
+                        },
+                        "snappedFrame": {
+                          "left": 116,
+                          "top": 556,
+                          "width": 728,
+                          "height": 52
+                        },
+                        "children": [],
+                        "text": "Half the cost of competitive frontier coding models on Artificial Analysis's Coding Index.",
+                        "transform": "none",
+                        "element": {
+                          "aid": "sh/q5o7qpg3",
+                          "id": "8",
+                          "kind": "shape"
+                        }
+                      }
+                    ],
+                    "padding": {
+                      "top": 0,
+                      "right": 0,
+                      "bottom": 0,
+                      "left": 0
+                    },
+                    "gap": 14,
+                    "effectiveGap": 14,
+                    "justifyOffset": 0,
+                    "align": "start",
+                    "justify": "start",
+                    "contentFrame": {
+                      "left": 116,
+                      "top": 336.8,
+                      "width": 727.84,
+                      "height": 606
+                    },
+                    "items": [
+                      {
+                        "path": "0.0.2.0.0",
+                        "frame": {
+                          "left": 116,
+                          "top": 336.8,
+                          "width": 727.84,
+                          "height": 105.6
+                        }
+                      },
+                      {
+                        "path": "0.0.2.0.1",
+                        "frame": {
+                          "left": 116,
+                          "top": 456.4,
+                          "width": 727.84,
+                          "height": 86.4
+                        }
+                      },
+                      {
+                        "path": "0.0.2.0.2",
+                        "frame": {
+                          "left": 116,
+                          "top": 556.8,
+                          "width": 727.84,
+                          "height": 50.4
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "padding": {
+                  "top": 28,
+                  "right": 28,
+                  "bottom": 28,
+                  "left": 28
+                },
+                "align": "start",
+                "justify": "start",
+                "contentFrame": {
+                  "left": 116,
+                  "top": 336.8,
+                  "width": 727.84,
+                  "height": 606
+                },
+                "element": {
+                  "aid": "sh/ji5snelo",
+                  "id": "5",
+                  "kind": "shape"
+                }
+              },
+              {
+                "path": "0.0.3",
+                "kind": "column",
+                "name": "infra-right",
+                "requestedSize": {
+                  "width": {
+                    "mode": "fill",
+                    "value": 1
+                  },
+                  "height": {
+                    "mode": "fill",
+                    "value": 1
+                  }
+                },
+                "intrinsicSize": {
+                  "width": 0,
+                  "height": 36
+                },
+                "frame": {
+                  "left": 911.84,
+                  "top": 308.8,
+                  "width": 920.16,
+                  "height": 662
+                },
+                "children": [
+                  {
+                    "path": "0.0.3.0",
+                    "kind": "panel",
+                    "name": "card-Infrastructure co-design",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fill",
+                        "value": 1
+                      },
+                      "height": {
+                        "mode": "fill",
+                        "value": 1
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 48,
+                      "height": 48
+                    },
+                    "frame": {
+                      "left": 911.84,
+                      "top": 308.8,
+                      "width": 920.16,
+                      "height": 208.67
+                    },
+                    "snappedFrame": {
+                      "left": 911.84,
+                      "top": 308.8,
+                      "width": 920.16,
+                      "height": 208.67
+                    },
+                    "children": [
+                      {
+                        "path": "0.0.3.0.0",
+                        "kind": "column",
+                        "name": "card-col-Infrastructure co-design",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "fill",
+                            "value": 1
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 88,
+                          "height": 79.6
+                        },
+                        "frame": {
+                          "left": 935.84,
+                          "top": 332.8,
+                          "width": 872.16,
+                          "height": 160.67
+                        },
+                        "children": [
+                          {
+                            "path": "0.0.3.0.0.0",
+                            "kind": "text",
+                            "name": "card-title-Infrastructure co-design",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fill",
+                                "value": 1
+                              },
+                              "height": {
+                                "mode": "hug"
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 0,
+                              "height": 28.8
+                            },
+                            "frame": {
+                              "left": 935.84,
+                              "top": 332.8,
+                              "width": 872.16,
+                              "height": 28.8
+                            },
+                            "snappedFrame": {
+                              "left": 936,
+                              "top": 332,
+                              "width": 872,
+                              "height": 30
+                            },
+                            "children": [],
+                            "text": "Infrastructure co-design",
+                            "transform": "none",
+                            "element": {
+                              "aid": "sh/fmlkjm1c",
+                              "id": "10",
+                              "kind": "shape"
+                            }
+                          },
+                          {
+                            "path": "0.0.3.0.0.1",
+                            "kind": "rule",
+                            "name": "card-rule-Infrastructure co-design",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fixed",
+                                "value": 88
+                              },
+                              "height": {
+                                "mode": "fixed",
+                                "value": 4
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 88,
+                              "height": 4
+                            },
+                            "frame": {
+                              "left": 935.84,
+                              "top": 373.6,
+                              "width": 88,
+                              "height": 4
+                            },
+                            "snappedFrame": {
+                              "left": 936,
+                              "top": 374,
+                              "width": 88,
+                              "height": 4
+                            },
+                            "children": [],
+                            "weight": 4,
+                            "element": {
+                              "aid": "sh/q1orytsv",
+                              "id": "11",
+                              "kind": "shape"
+                            }
+                          },
+                          {
+                            "path": "0.0.3.0.0.2",
+                            "kind": "text",
+                            "name": "card-body-Infrastructure co-design",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fill",
+                                "value": 1
+                              },
+                              "height": {
+                                "mode": "hug"
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 0,
+                              "height": 22.8
+                            },
+                            "frame": {
+                              "left": 935.84,
+                              "top": 389.6,
+                              "width": 872.16,
+                              "height": 22.8
+                            },
+                            "snappedFrame": {
+                              "left": 936,
+                              "top": 390,
+                              "width": 872,
+                              "height": 24
+                            },
+                            "children": [],
+                            "text": "GPT-5.5 was co-designed for, trained with, and served on NVIDIA GB200 and GB300 NVL72 systems.",
+                            "transform": "none",
+                            "element": {
+                              "aid": "sh/xs72x4na",
+                              "id": "12",
+                              "kind": "shape"
+                            }
+                          }
+                        ],
+                        "padding": {
+                          "top": 0,
+                          "right": 0,
+                          "bottom": 0,
+                          "left": 0
+                        },
+                        "gap": 12,
+                        "effectiveGap": 12,
+                        "justifyOffset": 0,
+                        "align": "start",
+                        "justify": "start",
+                        "contentFrame": {
+                          "left": 935.84,
+                          "top": 332.8,
+                          "width": 872.16,
+                          "height": 160.67
+                        },
+                        "items": [
+                          {
+                            "path": "0.0.3.0.0.0",
+                            "frame": {
+                              "left": 935.84,
+                              "top": 332.8,
+                              "width": 872.16,
+                              "height": 28.8
+                            }
+                          },
+                          {
+                            "path": "0.0.3.0.0.1",
+                            "frame": {
+                              "left": 935.84,
+                              "top": 373.6,
+                              "width": 88,
+                              "height": 4
+                            }
+                          },
+                          {
+                            "path": "0.0.3.0.0.2",
+                            "frame": {
+                              "left": 935.84,
+                              "top": 389.6,
+                              "width": 872.16,
+                              "height": 22.8
+                            }
+                          }
+                        ]
+                      }
+                    ],
+                    "padding": {
+                      "top": 24,
+                      "right": 24,
+                      "bottom": 24,
+                      "left": 24
+                    },
+                    "align": "start",
+                    "justify": "start",
+                    "contentFrame": {
+                      "left": 935.84,
+                      "top": 332.8,
+                      "width": 872.16,
+                      "height": 160.67
+                    },
+                    "element": {
+                      "aid": "sh/jqh0fepk",
+                      "id": "9",
+                      "kind": "shape"
+                    }
+                  },
+                  {
+                    "path": "0.0.3.1",
+                    "kind": "panel",
+                    "name": "card-Model helps build the system",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fill",
+                        "value": 1
+                      },
+                      "height": {
+                        "mode": "fill",
+                        "value": 1
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 48,
+                      "height": 48
+                    },
+                    "frame": {
+                      "left": 911.84,
+                      "top": 535.47,
+                      "width": 920.16,
+                      "height": 208.67
+                    },
+                    "snappedFrame": {
+                      "left": 911.84,
+                      "top": 535.47,
+                      "width": 920.16,
+                      "height": 208.67
+                    },
+                    "children": [
+                      {
+                        "path": "0.0.3.1.0",
+                        "kind": "column",
+                        "name": "card-col-Model helps build the system",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "fill",
+                            "value": 1
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 88,
+                          "height": 79.6
+                        },
+                        "frame": {
+                          "left": 935.84,
+                          "top": 559.47,
+                          "width": 872.16,
+                          "height": 160.67
+                        },
+                        "children": [
+                          {
+                            "path": "0.0.3.1.0.0",
+                            "kind": "text",
+                            "name": "card-title-Model helps build the system",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fill",
+                                "value": 1
+                              },
+                              "height": {
+                                "mode": "hug"
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 0,
+                              "height": 28.8
+                            },
+                            "frame": {
+                              "left": 935.84,
+                              "top": 559.47,
+                              "width": 872.16,
+                              "height": 28.8
+                            },
+                            "snappedFrame": {
+                              "left": 936,
+                              "top": 560,
+                              "width": 872,
+                              "height": 30
+                            },
+                            "children": [],
+                            "text": "Model helps build the system",
+                            "transform": "none",
+                            "element": {
+                              "aid": "sh/je9cvixc",
+                              "id": "14",
+                              "kind": "shape"
+                            }
+                          },
+                          {
+                            "path": "0.0.3.1.0.1",
+                            "kind": "rule",
+                            "name": "card-rule-Model helps build the system",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fixed",
+                                "value": 88
+                              },
+                              "height": {
+                                "mode": "fixed",
+                                "value": 4
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 88,
+                              "height": 4
+                            },
+                            "frame": {
+                              "left": 935.84,
+                              "top": 600.27,
+                              "width": 88,
+                              "height": 4
+                            },
+                            "snappedFrame": {
+                              "left": 936,
+                              "top": 600,
+                              "width": 88,
+                              "height": 4
+                            },
+                            "children": [],
+                            "weight": 4,
+                            "element": {
+                              "aid": "sh/qtcj6tov",
+                              "id": "15",
+                              "kind": "shape"
+                            }
+                          },
+                          {
+                            "path": "0.0.3.1.0.2",
+                            "kind": "text",
+                            "name": "card-body-Model helps build the system",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fill",
+                                "value": 1
+                              },
+                              "height": {
+                                "mode": "hug"
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 0,
+                              "height": 22.8
+                            },
+                            "frame": {
+                              "left": 935.84,
+                              "top": 616.27,
+                              "width": 872.16,
+                              "height": 45.6
+                            },
+                            "snappedFrame": {
+                              "left": 936,
+                              "top": 616,
+                              "width": 872,
+                              "height": 46
+                            },
+                            "children": [],
+                            "text": "OpenAI says Codex and GPT-5.5 helped identify and implement stack improvements that increased token generation speed by more than 20%.",
+                            "transform": "none",
+                            "element": {
+                              "aid": "sh/1gvy90je",
+                              "id": "16",
+                              "kind": "shape"
+                            }
+                          }
+                        ],
+                        "padding": {
+                          "top": 0,
+                          "right": 0,
+                          "bottom": 0,
+                          "left": 0
+                        },
+                        "gap": 12,
+                        "effectiveGap": 12,
+                        "justifyOffset": 0,
+                        "align": "start",
+                        "justify": "start",
+                        "contentFrame": {
+                          "left": 935.84,
+                          "top": 559.47,
+                          "width": 872.16,
+                          "height": 160.67
+                        },
+                        "items": [
+                          {
+                            "path": "0.0.3.1.0.0",
+                            "frame": {
+                              "left": 935.84,
+                              "top": 559.47,
+                              "width": 872.16,
+                              "height": 28.8
+                            }
+                          },
+                          {
+                            "path": "0.0.3.1.0.1",
+                            "frame": {
+                              "left": 935.84,
+                              "top": 600.27,
+                              "width": 88,
+                              "height": 4
+                            }
+                          },
+                          {
+                            "path": "0.0.3.1.0.2",
+                            "frame": {
+                              "left": 935.84,
+                              "top": 616.27,
+                              "width": 872.16,
+                              "height": 45.6
+                            }
+                          }
+                        ]
+                      }
+                    ],
+                    "padding": {
+                      "top": 24,
+                      "right": 24,
+                      "bottom": 24,
+                      "left": 24
+                    },
+                    "align": "start",
+                    "justify": "start",
+                    "contentFrame": {
+                      "left": 935.84,
+                      "top": 559.47,
+                      "width": 872.16,
+                      "height": 160.67
+                    },
+                    "element": {
+                      "aid": "sh/87ed8bat",
+                      "id": "13",
+                      "kind": "shape"
+                    }
+                  },
+                  {
+                    "path": "0.0.3.2",
+                    "kind": "panel",
+                    "name": "card-Fast mode in Codex",
+                    "requestedSize": {
+                      "width": {
+                        "mode": "fill",
+                        "value": 1
+                      },
+                      "height": {
+                        "mode": "fill",
+                        "value": 1
+                      }
+                    },
+                    "intrinsicSize": {
+                      "width": 48,
+                      "height": 48
+                    },
+                    "frame": {
+                      "left": 911.84,
+                      "top": 762.13,
+                      "width": 920.16,
+                      "height": 208.67
+                    },
+                    "snappedFrame": {
+                      "left": 911.84,
+                      "top": 762.13,
+                      "width": 920.16,
+                      "height": 208.67
+                    },
+                    "children": [
+                      {
+                        "path": "0.0.3.2.0",
+                        "kind": "column",
+                        "name": "card-col-Fast mode in Codex",
+                        "requestedSize": {
+                          "width": {
+                            "mode": "fill",
+                            "value": 1
+                          },
+                          "height": {
+                            "mode": "fill",
+                            "value": 1
+                          }
+                        },
+                        "intrinsicSize": {
+                          "width": 88,
+                          "height": 79.6
+                        },
+                        "frame": {
+                          "left": 935.84,
+                          "top": 786.13,
+                          "width": 872.16,
+                          "height": 160.67
+                        },
+                        "children": [
+                          {
+                            "path": "0.0.3.2.0.0",
+                            "kind": "text",
+                            "name": "card-title-Fast mode in Codex",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fill",
+                                "value": 1
+                              },
+                              "height": {
+                                "mode": "hug"
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 0,
+                              "height": 28.8
+                            },
+                            "frame": {
+                              "left": 935.84,
+                              "top": 786.13,
+                              "width": 872.16,
+                              "height": 28.8
+                            },
+                            "snappedFrame": {
+                              "left": 936,
+                              "top": 786,
+                              "width": 872,
+                              "height": 30
+                            },
+                            "children": [],
+                            "text": "Fast mode in Codex",
+                            "transform": "none",
+                            "element": {
+                              "aid": "sh/fa9w3m94",
+                              "id": "18",
+                              "kind": "shape"
+                            }
+                          },
+                          {
+                            "path": "0.0.3.2.0.1",
+                            "kind": "rule",
+                            "name": "card-rule-Fast mode in Codex",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fixed",
+                                "value": 88
+                              },
+                              "height": {
+                                "mode": "fixed",
+                                "value": 4
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 88,
+                              "height": 4
+                            },
+                            "frame": {
+                              "left": 935.84,
+                              "top": 826.93,
+                              "width": 88,
+                              "height": 4
+                            },
+                            "snappedFrame": {
+                              "left": 936,
+                              "top": 826,
+                              "width": 88,
+                              "height": 4
+                            },
+                            "children": [],
+                            "weight": 4,
+                            "element": {
+                              "aid": "sh/qpg3ex0n",
+                              "id": "19",
+                              "kind": "shape"
+                            }
+                          },
+                          {
+                            "path": "0.0.3.2.0.2",
+                            "kind": "text",
+                            "name": "card-body-Fast mode in Codex",
+                            "requestedSize": {
+                              "width": {
+                                "mode": "fill",
+                                "value": 1
+                              },
+                              "height": {
+                                "mode": "hug"
+                              }
+                            },
+                            "intrinsicSize": {
+                              "width": 0,
+                              "height": 22.8
+                            },
+                            "frame": {
+                              "left": 935.84,
+                              "top": 842.93,
+                              "width": 872.16,
+                              "height": 22.8
+                            },
+                            "snappedFrame": {
+                              "left": 936,
+                              "top": 842,
+                              "width": 872,
+                              "height": 24
+                            },
+                            "children": [],
+                            "text": "GPT-5.5 is also offered in Fast mode in Codex, generating tokens 1.5x faster for 2.5x the cost.",
+                            "transform": "none",
+                            "element": {
+                              "aid": "sh/ytsvu9kn",
+                              "id": "20",
+                              "kind": "shape"
+                            }
+                          }
+                        ],
+                        "padding": {
+                          "top": 0,
+                          "right": 0,
+                          "bottom": 0,
+                          "left": 0
+                        },
+                        "gap": 12,
+                        "effectiveGap": 12,
+                        "justifyOffset": 0,
+                        "align": "start",
+                        "justify": "start",
+                        "contentFrame": {
+                          "left": 935.84,
+                          "top": 786.13,
+                          "width": 872.16,
+                          "height": 160.67
+                        },
+                        "items": [
+                          {
+                            "path": "0.0.3.2.0.0",
+                            "frame": {
+                              "left": 935.84,
+                              "top": 786.13,
+                              "width": 872.16,
+                              "height": 28.8
+                            }
+                          },
+                          {
+                            "path": "0.0.3.2.0.1",
+                            "frame": {
+                              "left": 935.84,
+                              "top": 826.93,
+                              "width": 88,
+                              "height": 4
+                            }
+                          },
+                          {
+                            "path": "0.0.3.2.0.2",
+                            "frame": {
+                              "left": 935.84,
+                              "top": 842.93,
+                              "width": 872.16,
+                              "height": 22.8
+                            }
+                          }
+                        ]
+                      }
+                    ],
+                    "padding": {
+                      "top": 24,
+                      "right": 24,
+                      "bottom": 24,
+                      "left": 24
+                    },
+                    "align": "start",
+                    "justify": "start",
+                    "contentFrame": {
+                      "left": 935.84,
+                      "top": 786.13,
+                      "width": 872.16,
+                      "height": 160.67
+                    },
+                    "element": {
+                      "aid": "sh/8z25kb6x",
+                      "id": "17",
+                      "kind": "shape"
+                    }
+                  }
+                ],
+                "padding": {
+                  "top": 0,
+                  "right": 0,
+                  "bottom": 0,
+                  "left": 0
+                },
+                "gap": 18,
+                "effectiveGap": 18,
+                "justifyOffset": 0,
+                "align": "start",
+                "justify": "start",
+                "contentFrame": {
+                  "left": 911.84,
+                  "top": 308.8,
+                  "width": 920.16,
+                  "height": 662
+                },
+                "items": [
+                  {
+                    "path": "0.0.3.0",
+                    "frame": {
+                      "left": 911.84,
+                      "top": 308.8,
+                      "width": 920.16,
+                      "height": 208.67
+                    }
+                  },
+                  {
+                    "path": "0.0.3.1",
+                    "frame": {
+                      "left": 911.84,
+                      "top": 535.47,
+                      "width": 920.16,
+                      "height": 208.67
+                    }
+                  },
+                  {
+                    "path": "0.0.3.2",
+                    "frame": {
+                      "left": 911.84,
+                      "top": 762.13,
+                      "width": 920.16,
+                      "height": 208.67
+                    }
+                  }
+                ]
+              },
+              {
+                "path": "0.0.4",
+                "kind": "text",
+                "name": "source-Sources: release lin",
+                "requestedSize": {
+                  "width": {
+                    "mode": "fill",
+                    "value": 1
+                  },
+                  "height": {
+                    "mode": "hug"
+                  }
+                },
+                "intrinsicSize": {
+                  "width": 0,
+                  "height": 13.2
+                },
+                "frame": {
+                  "left": 88,
+                  "top": 998.8,
+                  "width": 783.84,
+                  "height": 13.2
+                },
+                "snappedFrame": {
+                  "left": 88,
+                  "top": 998,
+                  "width": 784,
+                  "height": 14
+                },
+                "children": [],
+                "text": "Sources: release lines 46-47, 190-196, 297-301, and 322-324.",
+                "transform": "none",
+                "element": {
+                  "aid": "sh/neloj2t8",
+                  "id": "21",
+                  "kind": "shape"
+                }
+              }
+            ],
+            "padding": {
+              "top": 68,
+              "right": 88,
+              "bottom": 68,
+              "left": 88
+            },
+            "columnGap": 40,
+            "rowGap": 28,
+            "alignItems": "stretch",
+            "justifyItems": "stretch",
+            "contentFrame": {
+              "left": 88,
+              "top": 68,
+              "width": 1744,
+              "height": 944
+            },
+            "columns": [
+              {
+                "mode": "fr",
+                "value": 0.92
+              },
+              {
+                "mode": "fr",
+                "value": 1.08
+              }
+            ],
+            "rows": [
+              "auto",
+              {
+                "mode": "fr",
+                "value": 1
+              },
+              "auto"
+            ],
+            "autoRows": "auto",
+            "resolvedRows": [
+              "auto",
+              {
+                "mode": "fr",
+                "value": 1
+              },
+              "auto"
+            ],
+            "columnSizes": [
+              783.84,
+              920.16
+            ],
+            "rowSizes": [
+              212.8,
+              662,
+              13.2
+            ],
+            "cells": [
+              {
+                "path": "0.0.0",
+                "column": 0,
+                "row": 0,
+                "columnSpan": 1,
+                "rowSpan": 1,
+                "cellFrame": {
+                  "left": 88,
+                  "top": 68,
+                  "width": 783.84,
+                  "height": 212.8
+                }
+              },
+              {
+                "path": "0.0.1",
+                "column": 1,
+                "row": 0,
+                "columnSpan": 1,
+                "rowSpan": 1,
+                "cellFrame": {
+                  "left": 911.84,
+                  "top": 68,
+                  "width": 920.16,
+                  "height": 212.8
+                }
+              },
+              {
+                "path": "0.0.2",
+                "column": 0,
+                "row": 1,
+                "columnSpan": 1,
+                "rowSpan": 1,
+                "cellFrame": {
+                  "left": 88,
+                  "top": 308.8,
+                  "width": 783.84,
+                  "height": 662
+                }
+              },
+              {
+                "path": "0.0.3",
+                "column": 1,
+                "row": 1,
+                "columnSpan": 1,
+                "rowSpan": 1,
+                "cellFrame": {
+                  "left": 911.84,
+                  "top": 308.8,
+                  "width": 920.16,
+                  "height": 662
+                }
+              },
+              {
+                "path": "0.0.4",
+                "column": 0,
+                "row": 2,
+                "columnSpan": 1,
+                "rowSpan": 1,
+                "cellFrame": {
+                  "left": 88,
+                  "top": 998.8,
+                  "width": 783.84,
+                  "height": 13.2
+                }
+              }
+            ]
+          }
+        ],
+        "padding": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "align": "start",
+        "justify": "start",
+        "contentFrame": {
+          "left": 0,
+          "top": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "element": {
+          "aid": "sh/j6tovaho",
+          "id": "1",
+          "kind": "shape"
+        }
+      }
+    }
+  ]
+}
