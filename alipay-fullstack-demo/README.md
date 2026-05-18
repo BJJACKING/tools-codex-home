@@ -111,6 +111,79 @@ SDK 来源：
 - 当前接入方式：本地 `android/app/libs/*.aar`
 - SDK 二进制已加入 `.gitignore`，默认不提交仓库
 
+### Android 模拟器实测流程
+
+先启动后端，并确认使用 `local` profile 读取沙箱配置：
+
+```bash
+cd backend
+mvn spring-boot:run -Dspring-boot.run.profiles=local
+```
+
+启动 Android 模拟器后，构建并安装 APK：
+
+```bash
+cd android
+./gradlew assembleDebug
+adb install -r app/build/outputs/apk/debug/app-debug.apk
+adb shell monkey -p com.example.alipaydemo.androidapp -c android.intent.category.LAUNCHER 1
+```
+
+App 页面会显示：
+
+```text
+Backend: http://10.0.2.2:8080
+```
+
+点击 `CREATE AND PAY` 后，预期流程是：
+
+1. App 调用后端 `POST /api/alipay/app-pay` 创建 App 支付 `orderInfo`。
+2. 支付宝沙箱 App 打开 `Payment details` 页面。
+3. 页面展示金额 `¥0.01`、商品 `Android Alipay Demo Order`、付款方式 `Account Balance`。
+4. 点击 `Pay now`，输入沙箱支付密码。
+5. 支付宝显示 `Payment Successful`。
+6. 点击 `Done` 回到 Demo App。
+7. App 自动调用后端 `GET /api/alipay/query/{outTradeNo}` 查询最终状态。
+
+支付宝沙箱付款详情页：
+
+![Android 支付宝沙箱付款详情页](docs/assets/app-alipay/android/payment-details.png)
+
+支付宝沙箱支付成功页：
+
+![Android 支付宝沙箱支付成功页](docs/assets/app-alipay/android/payment-success.png)
+
+一次模拟器实测成功后的 App 页面结果示例：
+
+```text
+Payment successful
+Sandbox payment completed and confirmed by backend.
+
+Order no: ANDROID202605182152064170
+Alipay trade no: 2026051822001401440508282744
+Status: TRADE_SUCCESS
+Amount: 0.01
+```
+
+也可以直接用后端接口复核：
+
+```bash
+curl http://127.0.0.1:8080/api/alipay/query/ANDROID202605182152064170
+```
+
+成功响应示例：
+
+```json
+{
+  "outTradeNo": "ANDROID202605182152064170",
+  "tradeNo": "2026051822001401440508282744",
+  "tradeStatus": "TRADE_SUCCESS",
+  "totalAmount": "0.01"
+}
+```
+
+这说明 Android SDK 调起、支付宝沙箱收银台、支付成功回跳、后端主动查询确认这条链路是通的。
+
 ## 联调流程
 
 1. 在支付宝开放平台沙箱中获取应用 ID、应用私钥、支付宝公钥。
@@ -121,6 +194,8 @@ SDK 来源：
 6. Web 会跳转到支付宝沙箱收银台；Android 会调用支付宝 SDK。
 7. Android SDK 的同步返回只用于界面提示，最终仍以后端订单查询或异步通知为准。
 8. 支付完成后使用订单查询功能查看支付宝侧交易状态。
+
+当前 demo 的 `notify-url` 默认可以为空。为空时仍可完成 Web/App 拉起支付和主动查询验证，但不能验证支付宝异步通知。要验证完整生产链路，需要配置公网可访问的 `ALIPAY_NOTIFY_URL`，并确保支付宝能访问到 `POST /api/alipay/notify`。
 
 ### Android 真机联调
 
