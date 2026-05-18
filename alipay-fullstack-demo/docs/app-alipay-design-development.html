@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>App 支付宝支付设计与开发说明</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #f5f7fa;
+      --surface: #ffffff;
+      --border: #e2e8f0;
+      --text: #1a202c;
+      --text-secondary: #4a5568;
+      --muted: #64748b;
+      --accent: #1677ff;
+      --accent-light: #e8f0fe;
+      --success: #16a34a;
+      --success-light: #dcfce7;
+      --warning: #d97706;
+      --warning-light: #fef3c7;
+      --danger: #dc2626;
+      --danger-light: #fee2e2;
+      --code-bg: #1e293b;
+      --code-text: #e2e8f0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+    }
+
+    header {
+      background: linear-gradient(135deg, #0f172a 0%, #0958d9 100%);
+      color: #fff;
+      padding: 48px 24px 40px;
+      text-align: center;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      border: 1px solid rgba(255,255,255,.32);
+      background: rgba(255,255,255,.14);
+      border-radius: 20px;
+      padding: 4px 14px;
+      font-size: 12px;
+      letter-spacing: .4px;
+      margin-bottom: 16px;
+    }
+    header h1 {
+      font-size: clamp(22px, 4vw, 32px);
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    header p {
+      max-width: 660px;
+      margin: 0 auto;
+      font-size: 15px;
+      opacity: .86;
+    }
+
+    main {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 40px 20px 80px;
+    }
+
+    .summary {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      margin-bottom: 32px;
+    }
+    @media (max-width: 720px) {
+      .summary { grid-template-columns: 1fr 1fr; }
+    }
+    .summary-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
+      text-align: center;
+    }
+    .summary-card strong {
+      display: block;
+      font-size: 26px;
+      line-height: 1;
+      margin-bottom: 6px;
+      color: var(--accent);
+    }
+    .summary-card span {
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      margin-bottom: 28px;
+      overflow: hidden;
+    }
+    .section-header {
+      display: flex;
+      gap: 14px;
+      align-items: center;
+      padding: 20px 24px;
+      background: #fafbfc;
+      border-bottom: 1px solid var(--border);
+    }
+    .step {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: var(--accent);
+      color: #fff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      font-weight: 700;
+      flex: 0 0 auto;
+    }
+    .section-header h2 { font-size: 17px; font-weight: 600; }
+    .section-body { padding: 22px 24px; }
+    p { color: var(--text-secondary); font-size: 14.5px; margin-bottom: 12px; }
+    p:last-child { margin-bottom: 0; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      margin: 16px 0 4px;
+    }
+    @media (max-width: 720px) {
+      .grid { grid-template-columns: 1fr; }
+    }
+    .tile {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
+      background: #fbfdff;
+    }
+    .tile h3 {
+      font-size: 14px;
+      margin-bottom: 8px;
+      color: var(--text);
+    }
+    .tile p { font-size: 13.5px; }
+
+    .flow {
+      display: grid;
+      gap: 10px;
+      margin: 16px 0;
+    }
+    .flow-row {
+      display: grid;
+      grid-template-columns: 28px 1fr;
+      gap: 12px;
+      align-items: start;
+    }
+    .dot {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--accent-light);
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      font-weight: 700;
+      margin-top: 1px;
+    }
+    .flow-row strong {
+      display: block;
+      font-size: 14px;
+      margin-bottom: 2px;
+    }
+    .flow-row span {
+      color: var(--text-secondary);
+      font-size: 13.5px;
+    }
+
+    .callout {
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin: 16px 0;
+      font-size: 14px;
+      border-left: 4px solid;
+    }
+    .callout.success {
+      background: var(--success-light);
+      border-color: var(--success);
+      color: #14532d;
+    }
+    .callout.warning {
+      background: var(--warning-light);
+      border-color: var(--warning);
+      color: #78350f;
+    }
+    .callout.info {
+      background: var(--accent-light);
+      border-color: var(--accent);
+      color: #1e3a8a;
+    }
+
+    .visual {
+      margin: 18px 0 22px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      background: #fff;
+      box-shadow: 0 10px 30px rgba(15, 23, 42, .06);
+    }
+    .visual img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .visual figcaption {
+      border-top: 1px solid var(--border);
+      padding: 10px 14px;
+      color: var(--muted);
+      font-size: 12.5px;
+      background: #fafbfc;
+    }
+
+    .code-block {
+      background: var(--code-bg);
+      border-radius: 8px;
+      margin: 14px 0;
+      overflow: hidden;
+    }
+    .code-title {
+      color: #94a3b8;
+      border-bottom: 1px solid rgba(255,255,255,.08);
+      background: rgba(255,255,255,.06);
+      padding: 8px 14px;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: .5px;
+    }
+    pre {
+      padding: 16px;
+      overflow-x: auto;
+      font-size: 13px;
+      line-height: 1.65;
+    }
+    code {
+      font-family: "JetBrains Mono", "Fira Code", "Cascadia Code", monospace;
+      color: var(--code-text);
+    }
+    :not(pre) > code {
+      background: #eef2ff;
+      color: #1e3a8a;
+      padding: 1px 5px;
+      border-radius: 4px;
+      font-size: .92em;
+    }
+    .hl-cmd { color: #7dd3fc; }
+    .hl-str { color: #86efac; }
+    .hl-key { color: #f0abfc; }
+    .hl-comment { color: #94a3b8; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 14px;
+      font-size: 13.5px;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: #f8fafc;
+      font-weight: 600;
+    }
+    td { color: var(--text-secondary); }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 12px;
+      padding: 26px 20px 36px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="badge">alipay-fullstack-demo · Android App Pay</div>
+    <h1>App 支付宝支付设计与开发说明</h1>
+    <p>记录 Android App Pay 的架构设计、端到端调用链路、关键代码、构建策略、沙箱环境配置以及真机/模拟器联调结果。</p>
+  </header>
+
+  <main>
+    <div class="summary">
+      <div class="summary-card"><strong>2</strong><span>客户端构建目标</span></div>
+      <div class="summary-card"><strong>4</strong><span>核心接口/模块</span></div>
+      <div class="summary-card"><strong>9000</strong><span>SDK 成功状态</span></div>
+      <div class="summary-card"><strong>TRADE_SUCCESS</strong><span>后端确认状态</span></div>
+    </div>
+
+    <section class="section">
+      <div class="section-header">
+        <div class="step">1</div>
+        <h2>整体设计目标</h2>
+      </div>
+      <div class="section-body">
+        <p>Android 端只负责展示订单输入、请求后端创建 App Pay 订单、调用支付宝 SDK、展示 SDK 同步结果，并在成功或处理中状态下主动查询后端确认最终交易状态。</p>
+        <p>后端负责保存敏感配置、调用支付宝开放平台生成 <code>orderInfo</code>、处理查询接口，并统一返回客户端可读的错误信息。私钥、支付宝公钥、App ID 等敏感配置不进入 Android 包。</p>
+        <div class="grid">
+          <div class="tile">
+            <h3>Android 侧边界</h3>
+            <p>持有后端 base URL、订单表单、SDK 调起逻辑和查询结果展示。不保存支付宝私钥，不直接调用支付宝 OpenAPI。</p>
+          </div>
+          <div class="tile">
+            <h3>后端侧边界</h3>
+            <p>读取沙箱配置，调用 <code>alipay.trade.app.pay</code> 生成签名后的 <code>orderInfo</code>，并用 <code>alipay.trade.query</code> 查询交易状态。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <div class="step">2</div>
+        <h2>端到端支付链路</h2>
+      </div>
+      <div class="section-body">
+        <figure class="visual">
+          <img src="assets/app-alipay/payment-flow.png" alt="Android App、后端和支付宝沙箱之间的 App Pay 支付链路示意图" />
+          <figcaption>App 只拿后端生成的 orderInfo 调起 SDK；最终成功状态以后端查询到 TRADE_SUCCESS 为准。</figcaption>
+        </figure>
+        <div class="flow">
+          <div class="flow-row">
+            <div class="dot">1</div>
+            <div><strong>用户点击 Create and Pay</strong><span>Android 端校验订单号、商品标题和金额，默认金额为沙箱可用的 <code>0.01</code>。</span></div>
+          </div>
+          <div class="flow-row">
+            <div class="dot">2</div>
+            <div><strong>Android 调用后端创建订单</strong><span><code>POST /api/alipay/app-pay</code> 返回签名后的 <code>orderInfo</code> 字符串。</span></div>
+          </div>
+          <div class="flow-row">
+            <div class="dot">3</div>
+            <div><strong>Android 调起支付宝 SDK</strong><span>调用 <code>PayTask(activity).payV2(orderInfo, false)</code>，进入沙箱支付宝收银台。</span></div>
+          </div>
+          <div class="flow-row">
+            <div class="dot">4</div>
+            <div><strong>用户完成沙箱支付</strong><span>沙箱账号完成支付后，SDK 返回 <code>resultStatus</code> 和支付响应体。</span></div>
+          </div>
+          <div class="flow-row">
+            <div class="dot">5</div>
+            <div><strong>App 查询后端确认最终状态</strong><span><code>9000</code> / <code>8000</code> / <code>6004</code> 时调用 <code>GET /api/alipay/query/{outTradeNo}</code>，以后端查询到的 <code>TRADE_SUCCESS</code> 作为最终成功依据。</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <div class="step">3</div>
+        <h2>Android 端关键实现</h2>
+      </div>
+      <div class="section-body">
+        <p>Android App 的核心入口在 <code>android/app/src/main/java/com/example/alipaydemo/androidapp/MainActivity.kt</code>。支付 SDK 封装在 <code>AlipayPaymentLauncher.kt</code>，后端 HTTP 调用封装在 <code>AlipayDemoApi.kt</code>。</p>
+
+        <div class="code-block">
+          <div class="code-title">AlipayPaymentLauncher.kt</div>
+          <pre><code><span class="hl-key">import</span> com.alipay.sdk.app.EnvUtils
+<span class="hl-key">import</span> com.alipay.sdk.app.PayTask
+
+<span class="hl-key">class</span> AlipayPaymentLauncher {
+    <span class="hl-key">init</span> {
+        EnvUtils.setEnv(EnvUtils.EnvEnum.SANDBOX)
+    }
+
+    <span class="hl-key">fun</span> pay(activity: Activity, orderInfo: String): PayResultData {
+        <span class="hl-key">val</span> result = PayTask(activity).payV2(orderInfo, false)
+        <span class="hl-key">return</span> PayResultData(
+            resultStatus = result[<span class="hl-str">"resultStatus"</span>].orEmpty(),
+            memo = result[<span class="hl-str">"memo"</span>].orEmpty(),
+            result = result[<span class="hl-str">"result"</span>].orEmpty()
+        )
+    }
+}</code></pre>
+        </div>
+
+        <div class="callout warning">
+          <strong>关键点：</strong>沙箱 App Pay 必须调用 <code>EnvUtils.setEnv(EnvUtils.EnvEnum.SANDBOX)</code>。缺少这一步时，真机会出现“商家订单参数异常，请重新发起付款”，模拟器也可能返回 <code>4000</code> 或无法进入正确收银台。
+        </div>
+
+        <table>
+          <thead>
+            <tr><th>模块</th><th>职责</th><th>文件</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>页面与状态</td><td>订单号生成、按钮状态、支付结果展示、查询结果展示</td><td><code>MainActivity.kt</code></td></tr>
+            <tr><td>后端 API</td><td>创建 App Pay 订单、查询订单状态、解析错误 message</td><td><code>AlipayDemoApi.kt</code></td></tr>
+            <tr><td>SDK 调用</td><td>设置沙箱环境、调用 <code>payV2</code>、转换 SDK 返回结构</td><td><code>AlipayPaymentLauncher.kt</code></td></tr>
+            <tr><td>构建配置</td><td>通过 <code>-PapiBaseUrl</code> 注入不同运行环境的后端地址</td><td><code>android/app/build.gradle</code></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <div class="step">4</div>
+        <h2>后端接口设计</h2>
+      </div>
+      <div class="section-body">
+        <p>Android 不直接持有支付宝私钥。后端使用沙箱配置生成订单信息，并把 SDK 需要的 <code>orderInfo</code> 返回给 App。</p>
+
+        <div class="grid">
+          <div class="tile">
+            <h3>创建 App Pay 订单</h3>
+            <p><code>POST /api/alipay/app-pay</code></p>
+            <p>返回：<code>{"orderInfo":"app_id=...&amp;method=alipay.trade.app.pay&amp;..."}</code></p>
+          </div>
+          <div class="tile">
+            <h3>查询订单状态</h3>
+            <p><code>GET /api/alipay/query/{outTradeNo}</code></p>
+            <p>返回：<code>outTradeNo</code>、<code>tradeNo</code>、<code>tradeStatus</code>、<code>totalAmount</code>。</p>
+          </div>
+        </div>
+
+        <div class="code-block">
+          <div class="code-title">AlipayService.java - App Pay 核心字段</div>
+          <pre><code>model.setOutTradeNo(payRequest.outTradeNo());
+model.setSubject(payRequest.subject());
+model.setTotalAmount(payRequest.totalAmount().setScale(2, RoundingMode.HALF_UP).toPlainString());
+model.setProductCode(<span class="hl-str">"QUICK_MSECURITY_PAY"</span>);
+
+AlipayTradeAppPayResponse response = alipayClient.sdkExecute(request);
+<span class="hl-key">return</span> response.getBody();</code></pre>
+        </div>
+
+        <div class="callout info">
+          <strong>最终状态确认：</strong>SDK 同步返回 <code>9000</code> 代表客户端支付流程完成，但 App 仍会查询后端。后端通过支付宝 OpenAPI 返回 <code>TRADE_SUCCESS</code> 后，才展示最终成功状态。
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <div class="step">5</div>
+        <h2>构建与环境区分</h2>
+      </div>
+      <div class="section-body">
+        <p>模拟器访问宿主机使用 <code>10.0.2.2</code>；真机访问开发机使用同一 Wi-Fi 或热点下的局域网 IP。本项目通过 Gradle 属性注入后端地址，避免直接改源码。</p>
+
+        <figure class="visual">
+          <img src="assets/app-alipay/environment-targets.png" alt="模拟器和真机访问本地后端的地址差异示意图" />
+          <figcaption>模拟器使用 10.0.2.2 访问宿主机；真机使用开发机在同一网络下的局域网 IP。</figcaption>
+        </figure>
+
+        <div class="code-block">
+          <div class="code-title">模拟器 APK</div>
+          <pre><code><span class="hl-cmd">cd</span> android
+<span class="hl-cmd">./gradlew</span> clean assembleDebug \
+  <span class="hl-key">-PapiBaseUrl=</span><span class="hl-str">http://10.0.2.2:8080</span></code></pre>
+        </div>
+
+        <div class="code-block">
+          <div class="code-title">真机 APK</div>
+          <pre><code><span class="hl-cmd">cd</span> android
+<span class="hl-cmd">./gradlew</span> clean assembleDebug \
+  <span class="hl-key">-PapiBaseUrl=</span><span class="hl-str">http://172.20.10.2:8080</span></code></pre>
+        </div>
+
+        <table>
+          <thead>
+            <tr><th>环境</th><th>App 内显示</th><th>适用场景</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>模拟器</td><td><code>Backend: http://10.0.2.2:8080</code></td><td>Android Emulator 访问宿主机 Spring Boot 服务</td></tr>
+            <tr><td>真机</td><td><code>Backend: http://172.20.10.2:8080</code></td><td>手机和电脑处于同一网络，手机访问开发机局域网 IP</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <div class="step">6</div>
+        <h2>联调结果与验收标准</h2>
+      </div>
+      <div class="section-body">
+        <p>本轮已在真机和模拟器分别完成沙箱支付联调。两端均能进入沙箱支付宝收银台，完成支付，并由后端查询到 <code>TRADE_SUCCESS</code>。</p>
+
+        <table>
+          <thead>
+            <tr><th>验证项</th><th>真机结果</th><th>模拟器结果</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>App 访问后端</td><td>通过，连接 <code>172.20.10.2:8080</code></td><td>通过，连接 <code>10.0.2.2:8080</code></td></tr>
+            <tr><td>沙箱支付宝收银台</td><td>成功进入</td><td>成功进入</td></tr>
+            <tr><td>SDK 同步返回</td><td><code>resultStatus: 9000</code></td><td><code>resultStatus: 9000</code></td></tr>
+            <tr><td>后端查询状态</td><td><code>TRADE_SUCCESS</code></td><td><code>TRADE_SUCCESS</code></td></tr>
+            <tr><td>金额</td><td><code>0.01</code></td><td><code>0.01</code></td></tr>
+          </tbody>
+        </table>
+
+        <div class="callout success">
+          <strong>验收结论：</strong>Android App Pay 沙箱链路已打通。验收条件是 SDK 返回 <code>9000</code>，且后端查询返回 <code>TRADE_SUCCESS</code>，两者同时满足。
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <div class="step">7</div>
+        <h2>问题排查记录</h2>
+      </div>
+      <div class="section-body">
+        <figure class="visual">
+          <img src="assets/app-alipay/sandbox-fix.png" alt="通过设置支付宝 SDK 沙箱环境修复订单参数异常的示意图" />
+          <figcaption>关键修复是让客户端 SDK 进入沙箱环境，否则沙箱订单会被错误地按生产环境校验。</figcaption>
+        </figure>
+
+        <table>
+          <thead>
+            <tr><th>现象</th><th>原因</th><th>处理方式</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>Failed to connect to /172.20.10.2:8080</code></td>
+              <td>后端未启动，或手机无法访问开发机局域网地址。</td>
+              <td>启动后端并确认 <code>http://172.20.10.2:8080/api/alipay/app-pay</code> 可访问。</td>
+            </tr>
+            <tr>
+              <td>商家订单参数异常，请重新发起付款</td>
+              <td>Android SDK 未切换到沙箱环境，沙箱订单被按生产环境校验。</td>
+              <td>在支付启动器中添加 <code>EnvUtils.setEnv(EnvUtils.EnvEnum.SANDBOX)</code>。</td>
+            </tr>
+            <tr>
+              <td><code>resultStatus: 4000</code> 或 <code>TRADE_NOT_EXIST</code></td>
+              <td>支付未真正进入支付宝交易侧，常见于模拟器环境或沙箱环境配置不完整。</td>
+              <td>确认沙箱支付宝已登录、App SDK 已设为沙箱、后端返回 <code>QUICK_MSECURITY_PAY</code>。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    alipay-fullstack-demo · App 支付宝支付设计与开发说明 · 2026-05-12
+  </footer>
+</body>
+</html>

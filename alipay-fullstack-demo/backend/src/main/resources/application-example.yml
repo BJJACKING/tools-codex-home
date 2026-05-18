@@ -1,0 +1,15 @@
+app:
+  frontend-base-url: http://localhost:5173
+  cors:
+    allowed-origins: http://localhost:5173
+
+alipay:
+  gateway-url: https://openapi-sandbox.dl.alipaydev.com/gateway.do
+  app-id: ${ALIPAY_APP_ID:your-sandbox-app-id}
+  merchant-private-key: ${ALIPAY_MERCHANT_PRIVATE_KEY:your-application-private-key}
+  alipay-public-key: ${ALIPAY_PUBLIC_KEY:your-alipay-public-key}
+  notify-url: ${ALIPAY_NOTIFY_URL:}
+  return-url: ${ALIPAY_RETURN_URL:http://localhost:8080/api/alipay/return}
+  sign-type: RSA2
+  charset: UTF-8
+  format: json

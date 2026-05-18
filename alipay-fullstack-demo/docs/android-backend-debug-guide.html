@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Android + 后端联调流程</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #f5f7fa;
+      --surface: #ffffff;
+      --border: #e2e8f0;
+      --text: #1a202c;
+      --text-secondary: #4a5568;
+      --accent: #1677ff;
+      --accent-light: #e8f0fe;
+      --success: #16a34a;
+      --success-light: #dcfce7;
+      --warning: #d97706;
+      --warning-light: #fef3c7;
+      --danger: #dc2626;
+      --danger-light: #fee2e2;
+      --code-bg: #1e293b;
+      --code-text: #e2e8f0;
+      --step-size: 32px;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+
+    /* ── Header ── */
+    header {
+      background: linear-gradient(135deg, #1677ff 0%, #0958d9 100%);
+      color: #fff;
+      padding: 48px 24px 40px;
+      text-align: center;
+    }
+    header .badge {
+      display: inline-block;
+      background: rgba(255,255,255,0.2);
+      border: 1px solid rgba(255,255,255,0.35);
+      border-radius: 20px;
+      padding: 4px 14px;
+      font-size: 12px;
+      letter-spacing: .5px;
+      margin-bottom: 16px;
+    }
+    header h1 { font-size: clamp(22px, 4vw, 32px); font-weight: 700; margin-bottom: 10px; }
+    header p  { font-size: 15px; opacity: .85; max-width: 560px; margin: 0 auto; }
+
+    /* ── Layout ── */
+    main {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 40px 20px 80px;
+    }
+
+    /* ── Section card ── */
+    .section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      margin-bottom: 28px;
+      overflow: hidden;
+    }
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 20px 24px;
+      border-bottom: 1px solid var(--border);
+      background: #fafbfc;
+    }
+    .step-badge {
+      width: var(--step-size);
+      height: var(--step-size);
+      border-radius: 50%;
+      background: var(--accent);
+      color: #fff;
+      font-size: 14px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .section-header h2 { font-size: 17px; font-weight: 600; }
+    .section-body { padding: 22px 24px; }
+
+    p { margin-bottom: 12px; color: var(--text-secondary); font-size: 14.5px; }
+    p:last-child { margin-bottom: 0; }
+
+    /* ── Code blocks ── */
+    .code-block {
+      background: var(--code-bg);
+      border-radius: 8px;
+      margin: 14px 0;
+      overflow: hidden;
+    }
+    .code-block-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 8px 14px;
+      background: rgba(255,255,255,0.06);
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    .code-lang {
+      font-size: 11px;
+      color: #94a3b8;
+      text-transform: uppercase;
+      letter-spacing: .5px;
+    }
+    .copy-btn {
+      background: none;
+      border: 1px solid rgba(255,255,255,0.2);
+      border-radius: 4px;
+      color: #94a3b8;
+      font-size: 11px;
+      padding: 2px 10px;
+      cursor: pointer;
+      transition: all .15s;
+    }
+    .copy-btn:hover { background: rgba(255,255,255,0.1); color: #e2e8f0; }
+    .copy-btn.copied { color: #4ade80; border-color: #4ade80; }
+    pre {
+      padding: 16px;
+      overflow-x: auto;
+      font-size: 13px;
+      line-height: 1.65;
+    }
+    code { font-family: "JetBrains Mono", "Fira Code", "Cascadia Code", monospace; color: var(--code-text); }
+    .hl-comment { color: #64748b; }
+    .hl-cmd     { color: #7dd3fc; }
+    .hl-string  { color: #86efac; }
+    .hl-flag    { color: #fcd34d; }
+
+    /* inline code */
+    p code, li code {
+      background: #eef2ff;
+      color: #3730a3;
+      border-radius: 4px;
+      padding: 1px 6px;
+      font-size: 13px;
+      font-family: "JetBrains Mono", monospace;
+    }
+
+    /* ── Callout boxes ── */
+    .callout {
+      display: flex;
+      gap: 12px;
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin: 14px 0;
+      font-size: 14px;
+    }
+    .callout-icon { font-size: 18px; flex-shrink: 0; line-height: 1.4; }
+    .callout-body { color: var(--text-secondary); line-height: 1.6; }
+    .callout-body strong { color: var(--text); }
+    .callout.info    { background: var(--accent-light); border-left: 3px solid var(--accent); }
+    .callout.success { background: var(--success-light); border-left: 3px solid var(--success); }
+    .callout.warning { background: var(--warning-light); border-left: 3px solid var(--warning); }
+    .callout.danger  { background: var(--danger-light);  border-left: 3px solid var(--danger);  }
+
+    /* ── Flow diagram ── */
+    .flow {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+      margin: 16px 0;
+    }
+    .flow-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .flow-line {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      flex-shrink: 0;
+      width: 28px;
+    }
+    .flow-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: var(--accent);
+      border: 2px solid var(--accent-light);
+      flex-shrink: 0;
+      margin-top: 4px;
+    }
+    .flow-connector {
+      width: 2px;
+      flex: 1;
+      background: #cbd5e1;
+      min-height: 24px;
+    }
+    .flow-content {
+      padding-bottom: 20px;
+      flex: 1;
+    }
+    .flow-content strong { font-size: 14px; color: var(--text); display: block; margin-bottom: 2px; }
+    .flow-content span   { font-size: 13px; color: var(--text-secondary); }
+    .flow-item:last-child .flow-connector { display: none; }
+
+    /* ── Error table ── */
+    .error-table { width: 100%; border-collapse: collapse; font-size: 13.5px; margin-top: 12px; }
+    .error-table th {
+      background: #f1f5f9;
+      text-align: left;
+      padding: 10px 14px;
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: .4px;
+      color: var(--text-secondary);
+      border-bottom: 2px solid var(--border);
+    }
+    .error-table td {
+      padding: 11px 14px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+      color: var(--text-secondary);
+    }
+    .error-table tr:last-child td { border-bottom: none; }
+    .error-table tr:hover td { background: #f8fafc; }
+    .tag {
+      display: inline-block;
+      border-radius: 4px;
+      padding: 2px 8px;
+      font-size: 11.5px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    .tag-red    { background: var(--danger-light);  color: var(--danger);  }
+    .tag-yellow { background: var(--warning-light); color: var(--warning); }
+    .tag-green  { background: var(--success-light); color: var(--success); }
+
+    /* ── Two-col grid ── */
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 14px 0; }
+    @media (max-width: 600px) { .grid-2 { grid-template-columns: 1fr; } }
+    .grid-card {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 16px;
+    }
+    .grid-card h4 { font-size: 13px; font-weight: 600; margin-bottom: 8px; }
+    .grid-card p  { font-size: 13px; margin: 0; }
+
+    /* ── Footer ── */
+    footer {
+      text-align: center;
+      font-size: 12.5px;
+      color: #94a3b8;
+      padding: 32px 20px;
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="badge">alipay-fullstack-demo</div>
+  <h1>Android + 后端联调流程</h1>
+  <p>从后端启动到 App 完成真实沙箱支付的完整操作指南</p>
+</header>
+
+<main>
+
+  <!-- ── 概览 ── -->
+  <div class="section">
+    <div class="section-header">
+      <div class="step-badge">📋</div>
+      <h2>联调架构概览</h2>
+    </div>
+    <div class="section-body">
+      <div class="flow">
+        <div class="flow-item">
+          <div class="flow-line"><div class="flow-dot"></div><div class="flow-connector"></div></div>
+          <div class="flow-content">
+            <strong>① Android App → POST /api/alipay/app-pay</strong>
+            <span>传入订单号、标题、金额，后端调支付宝沙箱网关生成签名串 orderInfo</span>
+          </div>
+        </div>
+        <div class="flow-item">
+          <div class="flow-line"><div class="flow-dot"></div><div class="flow-connector"></div></div>
+          <div class="flow-content">
+            <strong>② Android App 调起支付宝 SDK</strong>
+            <span>用 orderInfo 调用 <code>PayTask.payV2()</code>，唤起沙箱版支付宝完成支付</span>
+          </div>
+        </div>
+        <div class="flow-item">
+          <div class="flow-line"><div class="flow-dot"></div><div class="flow-connector"></div></div>
+          <div class="flow-content">
+            <strong>③ SDK 同步返回 resultStatus</strong>
+            <span><code>9000</code> 支付完成 / <code>6001</code> 用户取消 / <code>8000</code> 结果未知</span>
+          </div>
+        </div>
+        <div class="flow-item">
+          <div class="flow-line"><div class="flow-dot"></div><div class="flow-connector"></div></div>
+          <div class="flow-content">
+            <strong>④ Android App → GET /api/alipay/query/{outTradeNo}</strong>
+            <span>resultStatus 为 9000 / 8000 / 6004 时自动查询后端，确认支付宝侧最终状态</span>
+          </div>
+        </div>
+        <div class="flow-item">
+          <div class="flow-line"><div class="flow-dot"></div></div>
+          <div class="flow-content">
+            <strong>⑤ 展示最终结果</strong>
+            <span>显示 tradeStatus（TRADE_SUCCESS / WAIT_BUYER_PAY 等）</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Step 1 ── -->
+  <div class="section">
+    <div class="section-header">
+      <div class="step-badge">1</div>
+      <h2>配置并启动后端</h2>
+    </div>
+    <div class="section-body">
+      <p>复制示例配置，填写沙箱应用参数：</p>
+      <div class="code-block">
+        <div class="code-block-header"><span class="code-lang">bash</span><button class="copy-btn" onclick="copyCode(this)">复制</button></div>
+        <pre><code><span class="hl-cmd">cd</span> backend
+<span class="hl-cmd">cp</span> src/main/resources/application-example.yml \
+   src/main/resources/application-local.yml</code></pre>
+      </div>
+
+      <p>编辑 <code>application-local.yml</code>，填入沙箱参数（在支付宝开放平台 → 沙箱应用 中获取）：</p>
+      <div class="code-block">
+        <div class="code-block-header"><span class="code-lang">yaml</span><button class="copy-btn" onclick="copyCode(this)">复制</button></div>
+        <pre><code>alipay:
+  app-id: <span class="hl-string">9021000xxxxxxxxx</span>          <span class="hl-comment"># 沙箱应用 ID</span>
+  merchant-private-key: <span class="hl-string">MIIEv...</span>  <span class="hl-comment"># PKCS8 格式应用私钥，单行不带头尾</span>
+  alipay-public-key: <span class="hl-string">MIIBIj...</span>    <span class="hl-comment"># 支付宝公钥（非应用公钥）</span>
+  notify-url:                       <span class="hl-comment"># 本地调试留空即可</span>
+  return-url: <span class="hl-string">http://localhost:8080/api/alipay/return</span></code></pre>
+      </div>
+
+      <p>启动后端，使用 <code>local</code> profile：</p>
+      <div class="code-block">
+        <div class="code-block-header"><span class="code-lang">bash</span><button class="copy-btn" onclick="copyCode(this)">复制</button></div>
+        <pre><code><span class="hl-cmd">mvn</span> spring-boot:run <span class="hl-flag">-Dspring-boot.run.profiles=local</span></code></pre>
+      </div>
+
+      <p>看到 <code>Started AlipayDemoApplication</code> 后，用 curl 快速验证：</p>
+      <div class="code-block">
+        <div class="code-block-header"><span class="code-lang">bash</span><button class="copy-btn" onclick="copyCode(this)">复制</button></div>
+        <pre><code><span class="hl-cmd">curl</span> <span class="hl-flag">-s -X POST</span> http://localhost:8080/api/alipay/app-pay \
+  <span class="hl-flag">-H</span> <span class="hl-string">"Content-Type: application/json"</span> \
+  <span class="hl-flag">-d</span> <span class="hl-string">'{"outTradeNo":"TEST123456","subject":"测试","totalAmount":"0.01"}'</span>
+
+<span class="hl-comment"># 期望返回: {"orderInfo":"app_id=...&biz_content=...&sign=..."}</span></code></pre>
+      </div>
+
+      <div class="callout warning">
+        <div class="callout-icon">⚠️</div>
+        <div class="callout-body">
+          <strong>私钥格式注意：</strong>
+          <code>merchant-private-key</code> 必须是 PKCS8 格式的单行字符串，不含
+          <code>-----BEGIN PRIVATE KEY-----</code> 头尾行。如果含有换行符，用 <code>\n</code> 转义写成一行。
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Step 2 ── -->
+  <div class="section">
+    <div class="section-header">
+      <div class="step-badge">2</div>
+      <h2>模拟器联调（最简路径）</h2>
+    </div>
+    <div class="section-body">
+      <p>模拟器通过 <code>10.0.2.2</code> 访问宿主机，<code>build.gradle</code> 默认值正好是它，<strong>无需任何额外配置</strong>，直接编译安装即可：</p>
+      <div class="code-block">
+        <div class="code-block-header"><span class="code-lang">bash</span><button class="copy-btn" onclick="copyCode(this)">复制</button></div>
+        <pre><code><span class="hl-cmd">cd</span> android
+<span class="hl-cmd">./gradlew</span> assembleDebug
+
+<span class="hl-comment"># 安装到已启动的模拟器</span>
+<span class="hl-cmd">adb</span> install app/build/outputs/apk/debug/app-debug.apk</code></pre>
+      </div>
+
+      <div class="callout success">
+        <div class="callout-icon">✅</div>
+        <div class="callout-body">
+          App 界面顶部会显示 <strong>Backend: http://10.0.2.2:8080</strong>，确认地址正确即可开始测试。
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Step 3 ── -->
+  <div class="section">
+    <div class="section-header">
+      <div class="step-badge">3</div>
+      <h2>真机联调</h2>
+    </div>
+    <div class="section-body">
+      <p>真机无法使用 <code>10.0.2.2</code>，需要两步：</p>
+
+      <div class="grid-2">
+        <div class="grid-card">
+          <h4>① 查开发机局域网 IP</h4>
+          <div class="code-block" style="margin:8px 0 0;">
+            <div class="code-block-header"><span class="code-lang">mac</span><button class="copy-btn" onclick="copyCode(this)">复制</button></div>
+            <pre><code><span class="hl-cmd">ifconfig</span> en0 | grep inet</code></pre>
+          </div>
+        </div>
+        <div class="grid-card">
+          <h4>② 构建时注入 IP</h4>
+          <div class="code-block" style="margin:8px 0 0;">
+            <div class="code-block-header"><span class="code-lang">bash</span><button class="copy-btn" onclick="copyCode(this)">复制</button></div>
+            <pre><code><span class="hl-cmd">./gradlew</span> assembleDebug \
+  <span class="hl-flag">-PapiBaseUrl=</span><span class="hl-string">http://192.168.x.x:8080</span></code></pre>
+          </div>
+        </div>
+      </div>
+
+      <div class="callout info">
+        <div class="callout-icon">💡</div>
+        <div class="callout-body">
+          <strong>确保手机和电脑在同一 Wi-Fi 下。</strong>
+          后端无需任何改动，Spring Boot 默认监听 <code>0.0.0.0:8080</code>，局域网内可达。
+        </div>
+      </div>
+
+      <p>安装并启动：</p>
+      <div class="code-block">
+        <div class="code-block-header"><span class="code-lang">bash</span><button class="copy-btn" onclick="copyCode(this)">复制</button></div>
+        <pre><code><span class="hl-cmd">adb</span> install app/build/outputs/apk/debug/app-debug.apk</code></pre>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Step 4 ── -->
+  <div class="section">
+    <div class="section-header">
+      <div class="step-badge">4</div>
+      <h2>安装沙箱版支付宝</h2>
+    </div>
+    <div class="section-body">
+      <p>真机联调必须安装<strong>沙箱版支付宝</strong>（不是生产版），否则 SDK 无法完成支付：</p>
+      <div class="callout info">
+        <div class="callout-icon">📦</div>
+        <div class="callout-body">
+          下载地址：<strong>支付宝开放平台 → 开发工具 → 沙箱工具</strong><br/>
+          或直接访问：<code>https://opendocs.alipay.com/open/04km1h</code>
+        </div>
+      </div>
+      <p>安装后用<strong>沙箱买家账号</strong>登录（账号在开放平台 → 沙箱账号 页面查看）。账号格式通常为 <code>sandbox_xxx@test.com</code>，支付密码默认为 <code>111111</code>。</p>
+
+      <div class="callout warning">
+        <div class="callout-icon">⚠️</div>
+        <div class="callout-body">
+          <strong>模拟器注意：</strong>沙箱版支付宝 APK 需要手动 adb 安装到模拟器，不支持从 Google Play 下载。
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Step 5 ── -->
+  <div class="section">
+    <div class="section-header">
+      <div class="step-badge">5</div>
+      <h2>执行完整支付流程</h2>
+    </div>
+    <div class="section-body">
+      <p>App 内按以下顺序操作：</p>
+      <div class="flow">
+        <div class="flow-item">
+          <div class="flow-line"><div class="flow-dot"></div><div class="flow-connector"></div></div>
+          <div class="flow-content">
+            <strong>订单号自动生成</strong>
+            <span>格式 <code>ANDROIDyyyyMMddHHmmssXXXX</code>，点 <strong>Regenerate</strong> 可重新生成</span>
+          </div>
+        </div>
+        <div class="flow-item">
+          <div class="flow-line"><div class="flow-dot"></div><div class="flow-connector"></div></div>
+          <div class="flow-content">
+            <strong>填写金额</strong>
+            <span>沙箱最小金额 <code>0.01</code>，建议直接用默认值</span>
+          </div>
+        </div>
+        <div class="flow-item">
+          <div class="flow-line"><div class="flow-dot"></div><div class="flow-connector"></div></div>
+          <div class="flow-content">
+            <strong>点击 Create and Pay</strong>
+            <span>App 调后端创建订单 → 拿到 orderInfo → 唤起支付宝 SDK</span>
+          </div>
+        </div>
+        <div class="flow-item">
+          <div class="flow-line"><div class="flow-dot"></div><div class="flow-connector"></div></div>
+          <div class="flow-content">
+            <strong>在沙箱支付宝中完成支付</strong>
+            <span>使用沙箱买家账号，支付密码 <code>111111</code></span>
+          </div>
+        </div>
+        <div class="flow-item">
+          <div class="flow-line"><div class="flow-dot"></div><div class="flow-connector"></div></div>
+          <div class="flow-content">
+            <strong>返回 App，查看 resultStatus</strong>
+            <span><code>9000</code> → App 自动查询后端确认最终状态</span>
+          </div>
+        </div>
+        <div class="flow-item">
+          <div class="flow-line"><div class="flow-dot"></div></div>
+          <div class="flow-content">
+            <strong>查看 Query Result</strong>
+            <span>显示 <code>tradeStatus: TRADE_SUCCESS</code> 即为联调成功</span>
+          </div>
+        </div>
+      </div>
+
+      <p style="margin-top:8px;">也可以随时点击 <strong>Query Order</strong> 按钮主动查询当前订单状态。</p>
+    </div>
+  </div>
+
+  <!-- ── 错误排查 ── -->
+  <div class="section">
+    <div class="section-header">
+      <div class="step-badge">🔍</div>
+      <h2>常见错误排查</h2>
+    </div>
+    <div class="section-body">
+      <table class="error-table">
+        <thead>
+          <tr>
+            <th>现象</th>
+            <th>原因</th>
+            <th>解法</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="tag tag-red">HTTP 502</span><br/>Request failed with HTTP 502</td>
+            <td>后端收到请求，但支付宝网关拒绝</td>
+            <td>检查 <code>app-id</code>、私钥、公钥是否与沙箱应用匹配</td>
+          </tr>
+          <tr>
+            <td><span class="tag tag-red">HTTP 500</span><br/>Internal server error</td>
+            <td>后端未处理的异常</td>
+            <td>查后端控制台日志，已有兜底 handler 会输出详细堆栈</td>
+          </tr>
+          <tr>
+            <td><span class="tag tag-red">连接超时</span><br/>Connection refused</td>
+            <td>App 无法到达后端</td>
+            <td>模拟器用 <code>10.0.2.2</code>，真机需传 <code>-PapiBaseUrl</code> 并确认同一 Wi-Fi</td>
+          </tr>
+          <tr>
+            <td><span class="tag tag-yellow">SDK loading 一直转</span></td>
+            <td>未安装沙箱版支付宝，或用了生产版</td>
+            <td>安装沙箱版支付宝并用沙箱账号登录</td>
+          </tr>
+          <tr>
+            <td><span class="tag tag-yellow">9000 但 WAIT_BUYER_PAY</span></td>
+            <td>沙箱支付异步处理有延迟</td>
+            <td>稍等几秒后手动点 <strong>Query Order</strong> 重新查询</td>
+          </tr>
+          <tr>
+            <td><span class="tag tag-yellow">InvalidKeyException</span></td>
+            <td>私钥格式错误（含头尾行或多余换行）</td>
+            <td>确认是 PKCS8 单行格式，<code>AlipayProperties</code> 会自动处理 <code>\n</code> 转义</td>
+          </tr>
+          <tr>
+            <td><span class="tag tag-red">400 Bad Request</span></td>
+            <td>请求字段校验失败</td>
+            <td>订单号须 6-64 位字母数字，金额须 ≥ 0.01</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- ── 异步通知 ── -->
+  <div class="section">
+    <div class="section-header">
+      <div class="step-badge">📡</div>
+      <h2>异步通知（notify_url）说明</h2>
+    </div>
+    <div class="section-body">
+      <div class="callout info">
+        <div class="callout-icon">ℹ️</div>
+        <div class="callout-body">
+          本项目 <code>notify-url</code> 默认为空，支付宝沙箱无法回调到 <code>localhost</code>。
+          <strong>这不影响 App 支付流程</strong>——App 的成功确认走的是 SDK 同步返回 + 主动查询，不依赖异步通知。
+        </div>
+      </div>
+      <p>如需测试异步通知，使用 <code>ngrok</code> 将本地端口暴露到公网：</p>
+      <div class="code-block">
+        <div class="code-block-header"><span class="code-lang">bash</span><button class="copy-btn" onclick="copyCode(this)">复制</button></div>
+        <pre><code><span class="hl-comment"># 暴露本地 8080</span>
+<span class="hl-cmd">ngrok</span> http 8080
+
+<span class="hl-comment"># 将输出的公网地址填入 application-local.yml</span>
+<span class="hl-comment"># notify-url: https://xxxx.ngrok.io/api/alipay/notify</span></code></pre>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<footer>
+  alipay-fullstack-demo · 沙箱环境仅供开发测试，不含真实订单系统
+</footer>
+
+<script>
+  function copyCode(btn) {
+    const pre = btn.closest('.code-block').querySelector('pre');
+    const text = pre.innerText;
+    navigator.clipboard.writeText(text).then(() => {
+      btn.textContent = '已复制 ✓';
+      btn.classList.add('copied');
+      setTimeout(() => {
+        btn.textContent = '复制';
+        btn.classList.remove('copied');
+      }, 2000);
+    });
+  }
+</script>
+
+</body>
+</html>

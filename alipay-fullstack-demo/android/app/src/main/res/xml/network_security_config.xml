@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    base-config already permits cleartext for all hosts, so no per-domain
+    entries are needed here. To point the app at a physical-device backend,
+    pass -PapiBaseUrl=http://<your-lan-ip>:8080 at build time instead of
+    editing this file.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>

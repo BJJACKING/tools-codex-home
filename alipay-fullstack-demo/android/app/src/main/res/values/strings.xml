@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Alipay Android Demo</string>
+    <string name="app_title">Alipay App Pay Demo</string>
+    <string name="backend_info">Backend: %1$s</string>
+    <string name="order_no_hint">Order number</string>
+    <string name="subject_hint">Order subject</string>
+    <string name="amount_hint">Amount</string>
+    <string name="regenerate_order_no">Regenerate Order No</string>
+    <string name="pay_now">Create and Pay</string>
+    <string name="query_order">Query Order</string>
+    <string name="ready_status">Ready.</string>
+    <string name="payment_success_title">Payment successful</string>
+    <string name="payment_success_message">Sandbox payment completed and confirmed by backend.</string>
+    <string name="sdk_payment_accepted">Alipay SDK accepted the payment. Confirming backend status...</string>
+    <string name="pay_result_template">SDK resultStatus: %1$s\nmemo: %2$s</string>
+    <string name="query_result_template">Order no: %1$s\nAlipay trade no: %2$s\nStatus: %3$s\nAmount: %4$s</string>
+    <string name="sdk_source_note">Official Alipay SDK is loaded from android/app/libs for local integration testing.</string>
+</resources>

@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>代码修复记录 · alipay-fullstack-demo</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #f5f7fa;
+      --surface: #ffffff;
+      --border: #e2e8f0;
+      --text: #1a202c;
+      --text-muted: #64748b;
+      --accent: #1677ff;
+      --accent-light: #e8f0fe;
+      --success: #16a34a;
+      --success-light: #dcfce7;
+      --warning: #d97706;
+      --warning-light: #fef3c7;
+      --danger: #dc2626;
+      --danger-light: #fee2e2;
+      --del-bg: #fff1f2;
+      --del-line: #fca5a5;
+      --del-text: #991b1b;
+      --add-bg: #f0fdf4;
+      --add-line: #86efac;
+      --add-text: #166534;
+      --code-bg: #1e293b;
+      --code-text: #e2e8f0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    /* ── Header ── */
+    header {
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 100%);
+      color: #fff;
+      padding: 52px 24px 44px;
+      text-align: center;
+    }
+    .header-meta {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 18px;
+      flex-wrap: wrap;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.22);
+      border-radius: 20px;
+      padding: 4px 12px;
+      font-size: 12px;
+      letter-spacing: .4px;
+    }
+    header h1 { font-size: clamp(20px, 4vw, 30px); font-weight: 700; margin-bottom: 10px; }
+    header p  { font-size: 14.5px; opacity: .78; max-width: 520px; margin: 0 auto; }
+
+    /* ── Layout ── */
+    main { max-width: 900px; margin: 0 auto; padding: 40px 20px 80px; }
+
+    /* ── Summary bar ── */
+    .summary {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      margin-bottom: 36px;
+    }
+    @media (max-width: 600px) { .summary { grid-template-columns: 1fr 1fr; } }
+    .summary-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
+      text-align: center;
+    }
+    .summary-card .num  { font-size: 28px; font-weight: 700; line-height: 1; margin-bottom: 4px; }
+    .summary-card .lbl  { font-size: 12px; color: var(--text-muted); }
+    .summary-card.fixes .num { color: var(--accent); }
+    .summary-card.files .num { color: var(--success); }
+    .summary-card.del   .num { color: var(--danger); }
+    .summary-card.add   .num { color: var(--success); }
+
+    /* ── Fix card ── */
+    .fix-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      margin-bottom: 28px;
+      overflow: hidden;
+    }
+    .fix-header {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      padding: 20px 24px;
+      border-bottom: 1px solid var(--border);
+      background: #fafbfc;
+    }
+    .fix-num {
+      width: 30px; height: 30px;
+      border-radius: 50%;
+      background: var(--accent);
+      color: #fff;
+      font-size: 13px;
+      font-weight: 700;
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .fix-title-block h2 { font-size: 16px; font-weight: 600; margin-bottom: 4px; }
+    .fix-title-block p  { font-size: 13px; color: var(--text-muted); margin: 0; }
+    .severity {
+      margin-left: auto;
+      flex-shrink: 0;
+      border-radius: 6px;
+      padding: 4px 10px;
+      font-size: 11.5px;
+      font-weight: 600;
+    }
+    .severity.high   { background: var(--danger-light);  color: var(--danger);  }
+    .severity.medium { background: var(--warning-light); color: var(--warning); }
+    .severity.low    { background: var(--success-light); color: var(--success); }
+
+    .fix-body { padding: 22px 24px; }
+
+    /* ── File tag ── */
+    .file-list { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+    .file-tag {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: #f1f5f9;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 4px 10px;
+      font-size: 12px;
+      font-family: "JetBrains Mono", monospace;
+      color: #334155;
+    }
+    .file-tag .dot {
+      width: 7px; height: 7px; border-radius: 50%;
+    }
+    .dot-kt  { background: #7c3aed; }
+    .dot-java{ background: #d97706; }
+    .dot-xml { background: #0891b2; }
+    .dot-props{ background: #64748b; }
+
+    /* ── Description ── */
+    .desc { font-size: 14px; color: var(--text-muted); margin-bottom: 18px; line-height: 1.7; }
+    .desc strong { color: var(--text); }
+
+    /* ── Diff block ── */
+    .diff-section { margin-bottom: 20px; }
+    .diff-section:last-child { margin-bottom: 0; }
+    .diff-file-label {
+      display: flex; align-items: center; gap: 8px;
+      font-size: 12px;
+      font-family: "JetBrains Mono", monospace;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+      padding: 0 2px;
+    }
+    .diff-file-label::before {
+      content: '';
+      display: inline-block;
+      width: 3px; height: 14px;
+      background: var(--accent);
+      border-radius: 2px;
+    }
+    .diff {
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      font-size: 13px;
+      font-family: "JetBrains Mono", "Fira Code", monospace;
+    }
+    .diff-hunk {
+      background: #e0f2fe;
+      color: #0369a1;
+      padding: 5px 14px;
+      font-size: 11.5px;
+      border-bottom: 1px solid #bae6fd;
+    }
+    .diff-line {
+      display: flex;
+      line-height: 1.6;
+    }
+    .diff-gutter {
+      width: 42px;
+      text-align: center;
+      padding: 2px 0;
+      flex-shrink: 0;
+      font-size: 11px;
+      user-select: none;
+      border-right: 1px solid var(--border);
+    }
+    .diff-content {
+      padding: 2px 14px;
+      white-space: pre;
+      overflow-x: auto;
+      flex: 1;
+    }
+    .line-del  { background: var(--del-bg); }
+    .line-del .diff-gutter  { background: #fecdd3; color: var(--del-text); border-color: var(--del-line); }
+    .line-del .diff-content { color: var(--del-text); }
+    .line-del .diff-content::before { content: '− '; opacity: .6; }
+    .line-add  { background: var(--add-bg); }
+    .line-add .diff-gutter  { background: #bbf7d0; color: var(--add-text); border-color: var(--add-line); }
+    .line-add .diff-content { color: var(--add-text); }
+    .line-add .diff-content::before { content: '+ '; opacity: .6; }
+    .line-ctx .diff-gutter  { background: #f8fafc; color: #94a3b8; }
+    .line-ctx .diff-content { color: #475569; }
+    .line-ctx .diff-content::before { content: '  '; }
+
+    /* callout */
+    .callout {
+      display: flex; gap: 11px;
+      border-radius: 8px; padding: 13px 15px;
+      margin: 14px 0; font-size: 13.5px;
+    }
+    .callout-icon { font-size: 17px; flex-shrink: 0; line-height: 1.4; }
+    .callout-body { color: var(--text-muted); line-height: 1.6; }
+    .callout-body strong { color: var(--text); }
+    .callout.info    { background: var(--accent-light);  border-left: 3px solid var(--accent);  }
+    .callout.warning { background: var(--warning-light); border-left: 3px solid var(--warning); }
+    .callout.success { background: var(--success-light); border-left: 3px solid var(--success); }
+
+    /* inline code */
+    p code, li code, .desc code {
+      background: #eef2ff; color: #3730a3;
+      border-radius: 4px; padding: 1px 5px;
+      font-size: 12.5px; font-family: "JetBrains Mono", monospace;
+    }
+
+    footer {
+      text-align: center; font-size: 12px;
+      color: #94a3b8; padding: 28px 20px;
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="header-meta">
+    <span class="badge">alipay-fullstack-demo</span>
+    <span class="badge">2026-05-12</span>
+    <span class="badge">联调排查修复</span>
+  </div>
+  <h1>代码修复记录</h1>
+  <p>前后端联调排查过程中发现并修复的 4 个问题，涵盖 Android 配置、后端异常处理、接口设计与测试质量</p>
+</header>
+
+<main>
+
+  <!-- summary -->
+  <div class="summary">
+    <div class="summary-card fixes"><div class="num">4</div><div class="lbl">修复项</div></div>
+    <div class="summary-card files"><div class="num">6</div><div class="lbl">涉及文件</div></div>
+    <div class="summary-card del"  ><div class="num">−14</div><div class="lbl">删除行</div></div>
+    <div class="summary-card add"  ><div class="num">+47</div><div class="lbl">新增行</div></div>
+  </div>
+
+  <!-- ══════════════════════════════════════════════
+       Fix 1
+  ══════════════════════════════════════════════ -->
+  <div class="fix-card">
+    <div class="fix-header">
+      <div class="fix-num">1</div>
+      <div class="fix-title-block">
+        <h2>Android 真机联调 IP 配置</h2>
+        <p>移除 network_security_config.xml 中硬编码的局域网 IP，改为在构建时注入后端地址</p>
+      </div>
+      <span class="severity high">高</span>
+    </div>
+    <div class="fix-body">
+      <div class="file-list">
+        <span class="file-tag"><span class="dot dot-xml"></span>android/app/src/main/res/xml/network_security_config.xml</span>
+        <span class="file-tag"><span class="dot dot-props"></span>android/gradle.properties</span>
+      </div>
+
+      <p class="desc">
+        <code>network_security_config.xml</code> 中原本写死了 <code>192.168.31.184</code>，换网络环境就要重新改文件再编译。
+        实际上 <code>&lt;base-config cleartextTrafficPermitted="true"/&gt;</code> 已经允许所有 IP 的明文流量，
+        <code>domain-config</code> 完全冗余。<br/><br/>
+        <strong>真正需要配置的是构建时的后端地址</strong>，通过 <code>-PapiBaseUrl</code> 传入，不需要改任何源文件。
+        在 <code>gradle.properties</code> 中添加注释引导开发者。
+      </p>
+
+      <div class="diff-section">
+        <div class="diff-file-label">network_security_config.xml</div>
+        <div class="diff">
+          <div class="diff-hunk">@@ -1,9 +1,8 @@</div>
+          <div class="diff-line line-ctx"><span class="diff-gutter">1</span><span class="diff-content">&lt;?xml version="1.0" encoding="utf-8"?&gt;</span></div>
+          <div class="diff-line line-add"><span class="diff-gutter">+</span><span class="diff-content">&lt;!-- base-config already permits cleartext for all hosts, so no per-domain</span></div>
+          <div class="diff-line line-add"><span class="diff-gutter">+</span><span class="diff-content">     entries are needed here. To point the app at a physical-device backend,</span></div>
+          <div class="diff-line line-add"><span class="diff-gutter">+</span><span class="diff-content">     pass -PapiBaseUrl=http://&lt;your-lan-ip&gt;:8080 at build time instead of</span></div>
+          <div class="diff-line line-add"><span class="diff-gutter">+</span><span class="diff-content">     editing this file. --&gt;</span></div>
+          <div class="diff-line line-ctx"><span class="diff-gutter">2</span><span class="diff-content">&lt;network-security-config&gt;</span></div>
+          <div class="diff-line line-ctx"><span class="diff-gutter">3</span><span class="diff-content">    &lt;base-config cleartextTrafficPermitted="true" /&gt;</span></div>
+          <div class="diff-line line-del"><span class="diff-gutter">−</span><span class="diff-content">    &lt;domain-config cleartextTrafficPermitted="true"&gt;</span></div>
+          <div class="diff-line line-del"><span class="diff-gutter">−</span><span class="diff-content">        &lt;domain includeSubdomains="true"&gt;10.0.2.2&lt;/domain&gt;</span></div>
+          <div class="diff-line line-del"><span class="diff-gutter">−</span><span class="diff-content">        &lt;domain includeSubdomains="true"&gt;192.168.31.184&lt;/domain&gt;</span></div>
+          <div class="diff-line line-del"><span class="diff-gutter">−</span><span class="diff-content">        &lt;domain includeSubdomains="true"&gt;localhost&lt;/domain&gt;</span></div>
+          <div class="diff-line line-del"><span class="diff-gutter">−</span><span class="diff-content">    &lt;/domain-config&gt;</span></div>
+          <div class="diff-line line-ctx"><span class="diff-gutter">4</span><span class="diff-content">&lt;/network-security-config&gt;</span></div>
+        </div>
+      </div>
+
+      <div class="diff-section">
+        <div class="diff-file-label">android/gradle.properties</div>
+        <div class="diff">
+          <div class="diff-hunk">@@ -4,0 +5,7 @@</div>
+          <div class="diff-line line-ctx"><span class="diff-gutter">4</span><span class="diff-content">kotlin.code.style=official</span></div>
+          <div class="diff-line line-add"><span class="diff-gutter">+</span><span class="diff-content"></span></div>
+          <div class="diff-line line-add"><span class="diff-gutter">+</span><span class="diff-content"># Backend base URL used by the app at runtime.</span></div>
+          <div class="diff-line line-add"><span class="diff-gutter">+</span><span class="diff-content"># Default (10.0.2.2) works for the Android emulator accessing the host machine.</span></div>
+          <div class="diff-line line-add"><span class="diff-gutter">+</span><span class="diff-content"># For a physical device, override this with your development machine's LAN IP:</span></div>
+          <div class="diff-line line-add"><span class="diff-gutter">+</span><span class="diff-content">#   ./gradlew assembleDebug -PapiBaseUrl=http://192.168.x.x:8080</span></div>
+          <div class="diff-line line-add"><span class="diff-gutter">+</span><span class="diff-content"># or uncomment and edit the line below:</span></div>
+          <div class="diff-line line-add"><span class="diff-gutter">+</span><span class="diff-content"># apiBaseUrl=http://10.0.2.2:8080</span></div>
+        </div>
+      </div>
+
+      <div class="callout info">
+        <div class="callout-icon">💡</div>
+        <div class="callout-body">
+          真机联调时只需在构建命令加参数：
+          <code>./gradlew assembleDebug -PapiBaseUrl=http://192.168.x.x:8080</code>，无需修改任何源文件，也不需要重新配置 network_security_config.xml。
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════════
+       Fix 2
+  ══════════════════════════════════════════════ -->
+  <div class="fix-card">
+    <div class="fix-header">
+      <div class="fix-num">2</div>
+      <div class="fix-title-block">
+        <h2>ApiExceptionHandler 添加兜底异常处理器</h2>
+        <p>补充 Exception.class 全局兜底，确保任何未预期异常都返回统一 ErrorResponse 格式</p>
+      </div>
+      <span class="severity medium">中</span>
+    </div>
+    <div class="fix-body">
+      <div class="file-list">
+        <span class="file-tag"><span class="dot dot-java"></span>controller/ApiExceptionHandler.java</span>
+      </div>
+
+      <p class="desc">
+        原 handler 只覆盖了 4 种特定异常类型。一旦后端抛出未覆盖的异常（如 <code>NullPointerException</code>），
+        Spring Boot 默认返回 <code>{"timestamp":…,"status":500,"error":"…"}</code>，没有 <code>message</code> 字段。
+        Android 端 <code>responseJson.optString("message")</code> 得到空字符串，只显示 "Request failed with HTTP 500"，
+        <strong>完全看不到根因</strong>，排查极为困难。<br/><br/>
+        修复后所有未处理异常均返回 <code>{"message":"Internal server error: …"}</code>，同时记录完整堆栈日志。
+      </p>
+
+      <div class="diff-section">
+        <div class="diff-file-label">controller/ApiExceptionHandler.java</div>
+        <div class="diff">
+          <div class="diff-hunk">@@ -4,6 +4,9 @@</div>
+          <div class="diff-line line-ctx"><span class="diff-gutter"> </span><span class="diff-content">import com.alipay.api.AlipayApiException;</span></div>
+          <div class="diff-line line-ctx"><span class="diff-gutter"> </span><span class="diff-content">import com.example.alipaydemo.dto.ErrorResponse;</span></div>
+          <div class="diff-line line-ctx"><span class="diff-gutter"> </span><span class="diff-content">import jakarta.validation.ConstraintViolationException;</span></div>
+          <div class="diff-line line-add"><span class="diff-gutter">+</span><span class="diff-content">import org.slf4j.Logger;</span></div>
+          <div class="diff-line line-add"><span class="diff-gutter">+</span><span class="diff-content">import org.slf4j.LoggerFactory;</span></div>
+          <div class="diff-line line-ctx"><span class="diff-gutter"> </span><span class="diff-content">import org.springframework.http.HttpStatus;</span></div>
+
+          <div class="diff-hunk">@@ -13,6 +16,10 @@ public class ApiExceptionHandler {</div>
+          <div class="diff-line line-add"><span class="diff-gutter">+</span><span class="diff-content">    private static final Logger log =</span></div>
+          <div class="diff-line line-add"><span class="diff-gutter">+</span><span class="diff-content">            LoggerFactory.getLogger(ApiExceptionHandler.class);</span></div>
+          <div class="diff-line line-ctx"><span class="diff-gutter"> </span><span class="diff-content"></span></div>
+          <div class="diff-line line-ctx"><span class="diff-gutter"> </span><span class="diff-content">    @ExceptionHandler(MethodArgumentNotValidException.class)</span></div>
+
+          <div class="diff-hunk">@@ -35,3 +42,10 @@</div>
+          <div class="diff-line line-ctx"><span class="diff-gutter"> </span><span class="diff-content">    @ExceptionHandler(IllegalStateException.class)</span></div>
+          <div class="diff-line line-ctx"><span class="diff-gutter"> </span><span class="diff-content">    ResponseEntity&lt;ErrorResponse&gt; handleIllegalState(…) { … }</span></div>
+          <div class="diff-line line-ctx"><span class="diff-gutter"> </span><span class="diff-content"></span></div>
+          <div class="diff-line line-add"><span class="diff-gutter">+</span><span class="diff-content">    @ExceptionHandler(Exception.class)</span></div>
+          <div class="diff-line line-add"><span class="diff-gutter">+</span><span class="diff-content">    ResponseEntity&lt;ErrorResponse&gt; handleUnexpected(Exception exception) {</span></div>
+          <div class="diff-line line-add"><span class="diff-gutter">+</span><span class="diff-content">        log.error("Unexpected error", exception);</span></div>
+          <div class="diff-line line-add"><span class="diff-gutter">+</span><span class="diff-content">        return ResponseEntity.status(HttpStatus.INTERNAL_SERVER_ERROR)</span></div>
+          <div class="diff-line line-add"><span class="diff-gutter">+</span><span class="diff-content">                .body(new ErrorResponse("Internal server error: " + exception.getMessage()));</span></div>
+          <div class="diff-line line-add"><span class="diff-gutter">+</span><span class="diff-content">    }</span></div>
+        </div>
+      </div>
+
+      <div class="callout warning">
+        <div class="callout-icon">⚠️</div>
+        <div class="callout-body">
+          Spring 的 <code>@ExceptionHandler</code> 按精确类型优先匹配，
+          <code>Exception.class</code> 只在其他所有 handler 均未命中时才触发，不影响已有逻辑。
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════════
+       Fix 3
+  ══════════════════════════════════════════════ -->
+  <div class="fix-card">
+    <div class="fix-header">
+      <div class="fix-num">3</div>
+      <div class="fix-title-block">
+        <h2>QueryResponse 移除 rawBody 字段</h2>
+        <p>不对外暴露支付宝原始响应体，同步更新 AlipayService 构造调用</p>
+      </div>
+      <span class="severity medium">中</span>
+    </div>
+    <div class="fix-body">
+      <div class="file-list">
+        <span class="file-tag"><span class="dot dot-java"></span>dto/QueryResponse.java</span>
+        <span class="file-tag"><span class="dot dot-java"></span>service/AlipayService.java</span>
+      </div>
+
+      <p class="desc">
+        原 <code>QueryResponse</code> 含 <code>rawBody</code> 字段，把支付宝 SDK 的完整原始 JSON 响应
+        （包含签名字段 <code>sign</code>）透传给了客户端。客户端不需要这个字段，
+        且将含签名的原始报文对外暴露存在轻微安全隐患。
+        Android 端本来就不读它，删除后接口更简洁，响应体也变小。
+      </p>
+
+      <div class="diff-section">
+        <div class="diff-file-label">dto/QueryResponse.java</div>
+        <div class="diff">
+          <div class="diff-hunk">@@ -3,7 +3,6 @@</div>
+          <div class="diff-line line-ctx"><span class="diff-gutter"> </span><span class="diff-content">public record QueryResponse(</span></div>
+          <div class="diff-line line-ctx"><span class="diff-gutter"> </span><span class="diff-content">        String outTradeNo,</span></div>
+          <div class="diff-line line-ctx"><span class="diff-gutter"> </span><span class="diff-content">        String tradeNo,</span></div>
+          <div class="diff-line line-ctx"><span class="diff-gutter"> </span><span class="diff-content">        String tradeStatus,</span></div>
+          <div class="diff-line line-ctx"><span class="diff-gutter"> </span><span class="diff-content">        String totalAmount,</span></div>
+          <div class="diff-line line-del"><span class="diff-gutter">−</span><span class="diff-content">        String rawBody</span></div>
+          <div class="diff-line line-ctx"><span class="diff-gutter"> </span><span class="diff-content">) { }</span></div>
+        </div>
+      </div>
+
+      <div class="diff-section">
+        <div class="diff-file-label">service/AlipayService.java — query()</div>
+        <div class="diff">
+          <div class="diff-hunk">@@ -118,7 +118,6 @@</div>
+          <div class="diff-line line-ctx"><span class="diff-gutter"> </span><span class="diff-content">        return new QueryResponse(</span></div>
+          <div class="diff-line line-ctx"><span class="diff-gutter"> </span><span class="diff-content">                response.getOutTradeNo(),</span></div>
+          <div class="diff-line line-ctx"><span class="diff-gutter"> </span><span class="diff-content">                response.getTradeNo(),</span></div>
+          <div class="diff-line line-ctx"><span class="diff-gutter"> </span><span class="diff-content">                response.getTradeStatus(),</span></div>
+          <div class="diff-line line-ctx"><span class="diff-gutter"> </span><span class="diff-content">                response.getTotalAmount(),</span></div>
+          <div class="diff-line line-del"><span class="diff-gutter">−</span><span class="diff-content">                response.getBody()</span></div>
+          <div class="diff-line line-ctx"><span class="diff-gutter"> </span><span class="diff-content">        );</span></div>
+        </div>
+      </div>
+
+      <div class="callout success">
+        <div class="callout-icon">✅</div>
+        <div class="callout-body">
+          Android 端 <code>AlipayDemoApi.queryOrder()</code> 使用 <code>optString()</code> 读取各字段，
+          多余字段本来就被忽略，因此 Android 侧<strong>无需任何改动</strong>。
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════════
+       Fix 4
+  ══════════════════════════════════════════════ -->
+  <div class="fix-card">
+    <div class="fix-header">
+      <div class="fix-num">4</div>
+      <div class="fix-title-block">
+        <h2>AlipayServiceTest 替换 null AlipayClient</h2>
+        <p>用明确抛错的 stub 替代 null，意外调用时报错信息更清晰；补充 @PostConstruct 绕过说明</p>
+      </div>
+      <span class="severity low">低</span>
+    </div>
+    <div class="fix-body">
+      <div class="file-list">
+        <span class="file-tag"><span class="dot dot-java"></span>test/AlipayServiceTest.java</span>
+      </div>
+
+      <p class="desc">
+        类级别的 <code>service</code> 字段传入 <code>null</code> 作为 <code>AlipayClient</code>。
+        虽然 <code>isPaidTradeStatus</code> 测试本身不调用 client，但一旦有人误用这个 service 调用 SDK 方法，
+        会抛 <code>NullPointerException</code>，堆栈指向 Spring 内部，难以定位。<br/><br/>
+        替换为 <code>neverCalledClient()</code> stub：任何方法被调用时直接抛
+        <code>UnsupportedOperationException("AlipayClient should not be called in this test: &lt;method&gt;")</code>，
+        报错信息一目了然。同时补充注释说明 <code>@PostConstruct</code> 在单元测试中被有意绕过的原因。
+      </p>
+
+      <div class="diff-section">
+        <div class="diff-file-label">test/AlipayServiceTest.java</div>
+        <div class="diff">
+          <div class="diff-hunk">@@ -17,4 +17,12 @@</div>
+          <div class="diff-line line-del"><span class="diff-gutter">−</span><span class="diff-content">    private final AlipayService service = new AlipayService(null, new AlipayProperties());</span></div>
+          <div class="diff-line line-add"><span class="diff-gutter">+</span><span class="diff-content">    // neverCalledClient() is used for tests that only exercise pure-logic methods</span></div>
+          <div class="diff-line line-add"><span class="diff-gutter">+</span><span class="diff-content">    // (e.g. isPaidTradeStatus) and never reach the Alipay SDK.</span></div>
+          <div class="diff-line line-add"><span class="diff-gutter">+</span><span class="diff-content">    // Note: AlipayProperties is constructed directly (not via Spring), so its</span></div>
+          <div class="diff-line line-add"><span class="diff-gutter">+</span><span class="diff-content">    // @PostConstruct validation is intentionally bypassed for these unit tests.</span></div>
+          <div class="diff-line line-add"><span class="diff-gutter">+</span><span class="diff-content">    private final AlipayService service = new AlipayService(neverCalledClient(), new AlipayProperties());</span></div>
+
+          <div class="diff-hunk">@@ -62,0 +70,13 @@</div>
+          <div class="diff-line line-add"><span class="diff-gutter">+</span><span class="diff-content">    private static AlipayClient neverCalledClient() {</span></div>
+          <div class="diff-line line-add"><span class="diff-gutter">+</span><span class="diff-content">        return (AlipayClient) Proxy.newProxyInstance(</span></div>
+          <div class="diff-line line-add"><span class="diff-gutter">+</span><span class="diff-content">                AlipayClient.class.getClassLoader(),</span></div>
+          <div class="diff-line line-add"><span class="diff-gutter">+</span><span class="diff-content">                new Class&lt;?&gt;[]{AlipayClient.class},</span></div>
+          <div class="diff-line line-add"><span class="diff-gutter">+</span><span class="diff-content">                (proxy, method, args) -&gt; {</span></div>
+          <div class="diff-line line-add"><span class="diff-gutter">+</span><span class="diff-content">                    throw new UnsupportedOperationException(</span></div>
+          <div class="diff-line line-add"><span class="diff-gutter">+</span><span class="diff-content">                            "AlipayClient should not be called in this test: " + method.getName());</span></div>
+          <div class="diff-line line-add"><span class="diff-gutter">+</span><span class="diff-content">                }</span></div>
+          <div class="diff-line line-add"><span class="diff-gutter">+</span><span class="diff-content">        );</span></div>
+          <div class="diff-line line-add"><span class="diff-gutter">+</span><span class="diff-content">    }</span></div>
+        </div>
+      </div>
+
+      <div class="callout info">
+        <div class="callout-icon">💡</div>
+        <div class="callout-body">
+          已有的 <code>clientReturning(response)</code> 对陌生方法也抛 <code>UnsupportedOperationException</code>，
+          两者风格一致。<code>neverCalledClient()</code> 的区别是<strong>所有方法</strong>都不允许调用，
+          语义更明确。
+        </div>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<footer>
+  alipay-fullstack-demo · 代码修复记录 · 2026-05-12
+</footer>
+
+</body>
+</html>
