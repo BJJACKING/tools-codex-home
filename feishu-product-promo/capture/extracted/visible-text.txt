@@ -1,0 +1,43 @@
+[span] 简体中文
+[div] 语言设置
+[span] 简体中文
+[span] 繁體中文（中國香港）
+[span] 繁體中文（中國台灣）
+[span] English
+[span] 日本語
+[span] Bahasa Indonesia
+[span] Bahasa Melayu
+[span] Deutsch
+[span] Español
+[span] Français
+[span] Italiano
+[span] Português (Brasil)
+[span] Русский
+[span] Tiếng Việt
+[span] ภาษาไทย
+[span] 한국어
+[div] 扫码登录
+[div] 请使用飞书移动端扫描二维码
+[a] 切换至Lark登录
+[span] 还没有账号？
+[button] 立即注册
+[span] 简体中文
+[div] 语言设置
+[span] 简体中文
+[span] 繁體中文（中國香港）
+[span] 繁體中文（中國台灣）
+[span] English
+[span] 日本語
+[span] Bahasa Indonesia
+[span] Bahasa Melayu
+[span] Deutsch
+[span] Español
+[span] Français
+[span] Italiano
+[span] Português (Brasil)
+[span] Русский
+[span] Tiếng Việt
+[span] ภาษาไทย
+[span] 한국어
+[div] 先进团队 先用飞书
+[div] 字节跳动旗下 AI 工作平台
