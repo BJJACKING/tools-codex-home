@@ -2,6 +2,7 @@ package com.example.alipaydemo.controller;
 
 import com.alipay.api.AlipayApiException;
 import com.example.alipaydemo.dto.AppPayResponse;
+import com.example.alipaydemo.dto.NotifyResult;
 import com.example.alipaydemo.dto.PayRequest;
 import com.example.alipaydemo.dto.PayResponse;
 import com.example.alipaydemo.dto.QueryResponse;
@@ -23,12 +24,20 @@ import org.springframework.web.servlet.view.RedirectView;
 import org.springframework.web.util.UriComponentsBuilder;
 
 import java.util.HashMap;
+import java.util.Set;
 import java.util.Map;
 
 @Validated
 @RestController
 @RequestMapping("/api/alipay")
 public class AlipayController {
+
+    private static final Set<String> RETURN_PARAM_ALLOWLIST = Set.of(
+            "out_trade_no",
+            "trade_no",
+            "total_amount",
+            "trade_status"
+    );
 
     private final AlipayService alipayService;
     private final String frontendBaseUrl;
@@ -52,7 +61,8 @@ public class AlipayController {
     @PostMapping(value = "/notify", produces = MediaType.TEXT_PLAIN_VALUE)
     public String notify(HttpServletRequest request) throws AlipayApiException {
         Map<String, String> params = extractSingleValueParams(request);
-        return alipayService.verifyNotify(params) ? "success" : "failure";
+        NotifyResult result = alipayService.verifyNotify(params);
+        return result.accepted() ? "success" : "failure";
     }
 
     @GetMapping("/return")
@@ -61,7 +71,11 @@ public class AlipayController {
                 .fromHttpUrl(frontendBaseUrl)
                 .path("/payment-result");
 
-        extractSingleValueParams(request).forEach(builder::queryParam);
+        extractSingleValueParams(request).forEach((key, value) -> {
+            if (RETURN_PARAM_ALLOWLIST.contains(key)) {
+                builder.queryParam(key, value);
+            }
+        });
         return new RedirectView(builder.encode().build().toUriString());
     }
 
