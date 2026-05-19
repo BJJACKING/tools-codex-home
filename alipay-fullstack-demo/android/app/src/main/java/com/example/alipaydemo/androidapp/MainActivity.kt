@@ -13,6 +13,7 @@ import com.example.alipaydemo.androidapp.payment.AlipayPaymentLauncher
 import com.example.alipaydemo.androidapp.payment.PayResultData
 import java.time.LocalDateTime
 import java.time.format.DateTimeFormatter
+import java.util.UUID
 import java.util.concurrent.ExecutorService
 import java.util.concurrent.Executors
 
@@ -180,8 +181,8 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun generateOrderNo(): String {
-        val timestamp = LocalDateTime.now().format(DateTimeFormatter.ofPattern("yyyyMMddHHmmss"))
-        val suffix = (1000..9999).random()
+        val timestamp = LocalDateTime.now().format(DateTimeFormatter.ofPattern("yyyyMMddHHmmssSSS"))
+        val suffix = UUID.randomUUID().toString().replace("-", "").take(12).uppercase()
         return "ANDROID$timestamp$suffix"
     }
 }

@@ -1,13 +1,18 @@
 package com.example.alipaydemo.androidapp.payment
 
 import android.app.Activity
+import com.example.alipaydemo.androidapp.BuildConfig
 import com.alipay.sdk.app.EnvUtils
 import com.alipay.sdk.app.PayTask
 
 class AlipayPaymentLauncher {
 
     init {
-        EnvUtils.setEnv(EnvUtils.EnvEnum.SANDBOX)
+        if (BuildConfig.ALIPAY_SANDBOX) {
+            EnvUtils.setEnv(EnvUtils.EnvEnum.SANDBOX)
+        } else {
+            EnvUtils.setEnv(EnvUtils.EnvEnum.ONLINE)
+        }
     }
 
     fun pay(activity: Activity, orderInfo: String): PayResultData {

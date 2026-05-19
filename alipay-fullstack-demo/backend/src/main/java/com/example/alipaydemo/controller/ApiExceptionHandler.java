@@ -44,6 +44,6 @@ public class ApiExceptionHandler {
     ResponseEntity<ErrorResponse> handleUnexpected(Exception exception) {
         log.error("Unexpected error", exception);
         return ResponseEntity.status(HttpStatus.INTERNAL_SERVER_ERROR)
-                .body(new ErrorResponse("Internal server error: " + exception.getMessage()));
+                .body(new ErrorResponse("Internal server error"));
     }
 }

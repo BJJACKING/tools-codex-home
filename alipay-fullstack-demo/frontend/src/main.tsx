@@ -1,6 +1,7 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
 import './styles.css';
+import { submitAlipayForm } from './alipayForm';
 
 const API_BASE_URL = import.meta.env.VITE_API_BASE_URL ?? 'http://localhost:8080';
 
@@ -24,25 +25,6 @@ function generateTradeNo() {
 
 function getReturnParams() {
   return Object.fromEntries(new URLSearchParams(window.location.search).entries());
-}
-
-function submitAlipayForm(formHtml: string) {
-  if (formHtml.startsWith('http://') || formHtml.startsWith('https://')) {
-    window.location.assign(formHtml);
-    return;
-  }
-
-  const container = document.createElement('div');
-  container.innerHTML = formHtml;
-  container.style.display = 'none';
-  document.body.appendChild(container);
-
-  const form = container.querySelector('form');
-  if (!form) {
-    document.body.removeChild(container);
-    throw new Error('支付宝返回内容中没有可提交的支付表单');
-  }
-  form.submit();
 }
 
 function App() {

@@ -1,10 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-    base-config already permits cleartext for all hosts, so no per-domain
-    entries are needed here. To point the app at a physical-device backend,
-    pass -PapiBaseUrl=http://<your-lan-ip>:8080 at build time instead of
-    editing this file.
+    Release builds do not permit cleartext traffic. Debug builds override this
+    file from src/debug so the emulator can reach a local HTTP backend.
 -->
 <network-security-config>
-    <base-config cleartextTrafficPermitted="true" />
+    <base-config cleartextTrafficPermitted="false" />
 </network-security-config>
