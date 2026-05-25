@@ -1,4 +1,4 @@
-# Anthropic financial-services 项目图文介绍
+# 金融智能体工具箱：Anthropic financial-services 如何重塑分析师工作流
 
 > 资料来源：[anthropics/financial-services](https://github.com/anthropics/financial-services)，访问日期：2026-05-17。该仓库页面显示约 24k stars、3.3k forks。本文为项目解读，不构成投资、法律、税务或会计建议。
 
